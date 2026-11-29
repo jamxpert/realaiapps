@@ -312,5 +312,70 @@
     "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "invideo",
+    "name": "invideo AI",
+    "website": "https://invideo.io",
+    "affiliateUrl": "",
+    "shortDescription": "Turns a text prompt into a finished video with script, voice-over, footage and music.",
+    "bestFor": "Making YouTube, social and explainer videos from a simple text idea",
+    "about": [
+      "invideo AI makes a full video from a short text prompt. It writes the script, picks stock footage or makes AI clips, adds a voice-over, subtitles and music.",
+      "You can then change the video by typing what you want, for example \"make it shorter\" or \"change the voice to a female voice\"."
+    ],
+    "useCases": [
+      "YouTube videos and Shorts",
+      "Instagram and TikTok videos",
+      "Explainer and product videos",
+      "Turning a blog post into a video"
+    ],
+    "features": [
+      "Prompt to full video",
+      "AI voice-overs in many languages",
+      "Automatic subtitles",
+      "Large stock media library",
+      "Edit by typing commands"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Go to invideo.io and make a free account."
+      },
+      {
+        "title": "Describe your video",
+        "text": "Type what the video is about, how long it should be, and where you'll post it."
+      },
+      {
+        "title": "Check the draft",
+        "text": "invideo makes a first version. Watch it and read the script."
+      },
+      {
+        "title": "Fix it by typing",
+        "text": "Type changes, like \"replace the second clip\" or \"make the voice slower\", then export."
+      }
+    ],
+    "tips": [
+      "Give details in your prompt: audience, length, tone and platform. You'll get a much better first draft.",
+      "Free exports carry a watermark, so test on the free plan before you pay."
+    ],
+    "examplePrompt": "Make a 60-second YouTube Short about 5 tips to save money as a student. Friendly tone, male voice-over, subtitles on.",
+    "limitations": [
+      "Free videos have an invideo watermark.",
+      "AI-made clips use a lot of credits, so heavy use needs a costly plan.",
+      "Stock footage can look generic."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "10 minutes of video generation and 4 exports per week, with a watermark.",
+    "cheapestPaidPlan": "Plus — about $20/month",
+    "otherPlans": [
+      "Max — about $100/month",
+      "Generative — about $200/month",
+      "Cheaper per month if you pay yearly"
+    ],
+    "pricingNote": "US prices. Each plan gives a set number of credits per month, and AI-generated clips use more credits than stock footage.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
   }
 ]

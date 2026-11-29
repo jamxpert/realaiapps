@@ -314,5 +314,69 @@
     "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "mistral-vibe",
+    "name": "Mistral Vibe (Le Chat)",
+    "website": "https://chat.mistral.ai",
+    "affiliateUrl": "",
+    "shortDescription": "Mistral's chatbot, called Le Chat until 2026. A fast European alternative to ChatGPT.",
+    "bestFor": "A quick everyday assistant from a European company, with a generous free plan",
+    "about": [
+      "Mistral Vibe is the AI assistant from Mistral AI, a French company. It was called Le Chat until Mistral renamed it in 2026. It is still at the same web address.",
+      "It can chat, search the web, make images, read files and help with code. It has a Chat mode for questions and a Work mode for longer tasks."
+    ],
+    "useCases": [
+      "Everyday questions and writing",
+      "Searching the web for current answers",
+      "Summarising documents",
+      "Help with code"
+    ],
+    "features": [
+      "Web search",
+      "Image generation",
+      "File and document reading",
+      "Chat and Work modes",
+      "Web, iPhone and Android apps"
+    ],
+    "howToUse": [
+      {
+        "title": "Open Mistral Vibe",
+        "text": "Go to chat.mistral.ai or open the app on your phone."
+      },
+      {
+        "title": "Sign in",
+        "text": "Make a free account with Google, Apple or email."
+      },
+      {
+        "title": "Pick a mode",
+        "text": "Use Chat for quick questions, or Work for longer tasks with several steps."
+      },
+      {
+        "title": "Ask your question",
+        "text": "Type your question. Turn on web search when you need current information."
+      }
+    ],
+    "tips": [
+      "If you used Le Chat before, your account and chat history are still there.",
+      "Ask it to show its sources when it searches the web, then open them to check."
+    ],
+    "examplePrompt": "Explain in simple words how a credit card's interest works. Give one example with numbers.",
+    "limitations": [
+      "The free plan has a daily message limit, and Mistral doesn't say the exact number.",
+      "Fewer extra features and integrations than ChatGPT."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free with limits: chat, web search, image generation and the latest models, with a daily message cap.",
+    "cheapestPaidPlan": "Pro — $14.99/month",
+    "otherPlans": [
+      "Team — $24.99/user/month",
+      "Enterprise — custom price",
+      "Student discount on Pro for verified students"
+    ],
+    "pricingNote": "US prices before tax. Paying yearly saves about 20%.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
   }
 ]
