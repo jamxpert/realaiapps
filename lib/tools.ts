@@ -16,6 +16,17 @@ const text = z.string().trim().min(1, "Must not be empty");
 const list = (min: number, max: number) =>
   z.array(text).min(min, `Add at least ${min}`).max(max, `Use at most ${max}`);
 
+// An AI agent inside a tool: something that works through several steps on its own.
+const agentSchema = z.strictObject({
+  name: text.max(80),
+  description: text,
+  howItWorks: list(2, 6),
+  /** Which plans include it, for example "Free and paid plans" or "Pro and above". */
+  plans: text.max(140),
+  /** A task to try with this agent. */
+  example: text.optional(),
+});
+
 // strictObject: a misspelled key (for example "freeplan") fails the build
 // instead of being silently ignored.
 const toolSchema = z
@@ -37,6 +48,16 @@ const toolSchema = z
     tips: list(1, 6),
     examplePrompt: text.optional(),
     limitations: list(1, 5),
+    // More detail. All optional: a section is shown only when it has content.
+    agents: z.array(agentSchema).max(6, "Use at most 6 agents").default([]),
+    howItWorks: list(1, 4).optional(),
+    platforms: list(1, 10).optional(),
+    integrations: list(1, 12).optional(),
+    privacy: list(1, 5).optional(),
+    faq: z
+      .array(z.strictObject({ question: text.max(150), answer: text }))
+      .max(8, "Use at most 8 questions")
+      .default([]),
     // Pricing and facts.
     freePlan: z.boolean(),
     freePlanDetails: text,

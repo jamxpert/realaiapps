@@ -54,6 +54,28 @@
       "No free plan and no free trial.",
       "On the cheaper plans, your images are public in the gallery."
     ],
+    "howItWorks": [
+      "Midjourney's image model is a diffusion model. It starts from random noise and removes the noise step by step, guided by your prompt, until a picture appears that matches your words.",
+      "Midjourney is known for its artistic, polished style. Settings like --ar (shape), --stylize and style references let you control the look. It can also turn images into short videos."
+    ],
+    "platforms": [
+      "Web (midjourney.com)",
+      "Discord"
+    ],
+    "privacy": [
+      "Your images are public in the Midjourney gallery by default.",
+      "Stealth mode keeps them private, but only on the Pro and Mega plans."
+    ],
+    "faq": [
+      {
+        "question": "Is Midjourney free?",
+        "answer": "No. You need a paid plan from Basic at $10/month."
+      },
+      {
+        "question": "Can I use Midjourney images commercially?",
+        "answer": "Paid subscribers can use their images commercially. Companies earning over $1 million a year need the Pro or Mega plan."
+      }
+    ],
     "freePlan": false,
     "freePlanDetails": "No free plan and no free trial.",
     "cheapestPaidPlan": "Basic — $10/month",
@@ -111,6 +133,24 @@
     "limitations": [
       "Free images are public, and the best models cost more tokens.",
       "Plan names and token prices change often."
+    ],
+    "howItWorks": [
+      "Leonardo's image model is a diffusion model. It starts from random noise and removes the noise step by step, guided by your prompt, until a picture appears that matches your words.",
+      "Leonardo lets you choose between several models, including its own and others, and offers tools to edit images, make consistent characters and create short videos."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android"
+    ],
+    "privacy": [
+      "On the free plan, your images are public. Paid plans let you keep them private."
+    ],
+    "faq": [
+      {
+        "question": "Is Leonardo AI free?",
+        "answer": "Yes. You get free tokens every day to make images. Paid plans give more tokens and private images."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "150 tokens per day.",
@@ -170,6 +210,26 @@
       "Images made on the free plan are public.",
       "Urdu text inside images is not reliable yet."
     ],
+    "howItWorks": [
+      "Ideogram's image model is a diffusion model. It starts from random noise and removes the noise step by step, guided by your prompt, until a picture appears that matches your words.",
+      "Ideogram is especially good at writing clear, correctly spelled text inside images, so it works well for posters, logos and social posts."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone"
+    ],
+    "integrations": [
+      "API for developers"
+    ],
+    "privacy": [
+      "Free images are public. Paid plans let you make images privately."
+    ],
+    "faq": [
+      {
+        "question": "Why use Ideogram instead of Midjourney?",
+        "answer": "Ideogram is better when you need readable text in the image, like a poster headline or a logo name."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Limited slow generations each week. Images are public.",
     "cheapestPaidPlan": "Plus — $20/month ($15/month yearly)",
@@ -227,6 +287,48 @@
     "limitations": [
       "Premium features such as video use credits, and the free amount is small.",
       "Partner models may not have the same commercial-use protection as Adobe's own."
+    ],
+    "agents": [
+      {
+        "name": "Firefly AI Assistant",
+        "description": "Adobe's creative agent. You describe the result you want, and it does multi-step work across Firefly, Photoshop, Premiere, Lightroom, Express and Illustrator.",
+        "howItWorks": [
+          "Describe the outcome, like \"make 5 Instagram versions of this product photo with different backgrounds\".",
+          "The assistant plans the steps and picks the right Adobe apps and tools.",
+          "It does the work, and you can step in and edit at any point."
+        ],
+        "plans": "Paid Firefly plans and Creative Cloud Pro. In beta since April 2026."
+      }
+    ],
+    "howItWorks": [
+      "Adobe Firefly's image model is a diffusion model. It starts from random noise and removes the noise step by step, guided by your prompt, until a picture appears that matches your words.",
+      "Adobe trained its own Firefly models on licensed content, such as Adobe Stock, and public-domain images, so Adobe says they're safe for commercial use. Firefly also lets you use partner models from other companies.",
+      "Firefly makes images, video, audio and vectors, and powers features like Generative Fill in Photoshop."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android",
+      "Photoshop, Illustrator, Premiere and Express"
+    ],
+    "integrations": [
+      "Adobe Creative Cloud apps",
+      "Adobe Express",
+      "Adobe Stock"
+    ],
+    "privacy": [
+      "Adobe says it doesn't train Firefly on your own content stored in Creative Cloud.",
+      "Images made with Firefly carry Content Credentials, a label showing AI was used."
+    ],
+    "faq": [
+      {
+        "question": "Is Adobe Firefly free?",
+        "answer": "You get a small number of free credits. Paid Firefly plans start at $9.99/month."
+      },
+      {
+        "question": "Is Firefly safe for commercial use?",
+        "answer": "Adobe says images from its own Firefly models are safe for commercial use. Partner models may have different terms."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "A small number of free credits with an Adobe account.",
@@ -289,6 +391,29 @@
     "limitations": [
       "Images made on the free plan may be public and have limited commercial rights.",
       "Credits don't roll over to the next month."
+    ],
+    "howItWorks": [
+      "Recraft makes images and also vector graphics, which you can resize without losing quality. That makes it good for logos, icons and illustrations.",
+      "You can set a style once and keep all your images in the same brand look."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android"
+    ],
+    "integrations": [
+      "Export to SVG, PNG and PDF",
+      "Figma plugin",
+      "API for developers"
+    ],
+    "privacy": [
+      "On the free plan, images are public and you don't own full commercial rights. Paid plans give you ownership and private images."
+    ],
+    "faq": [
+      {
+        "question": "Can Recraft make SVG files?",
+        "answer": "Yes. Recraft can make vector images and export them as SVG for logos, icons and print."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Free daily credits, with limits on commercial use.",

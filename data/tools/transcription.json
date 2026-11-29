@@ -48,6 +48,26 @@
       "Free files are limited to 30 minutes each and 3 per day.",
       "Mixed Urdu and English speech can have more mistakes."
     ],
+    "howItWorks": [
+      "TurboScribe uses Whisper, OpenAI's speech recognition model, to turn audio and video into text.",
+      "It can tell different speakers apart, and translate transcripts into many languages."
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "integrations": [
+      "Upload from your computer, Google Drive, Dropbox or YouTube links",
+      "Export to Word, PDF, subtitles (SRT) and more"
+    ],
+    "privacy": [
+      "TurboScribe says files are encrypted and you can delete them at any time."
+    ],
+    "faq": [
+      {
+        "question": "Can TurboScribe transcribe Urdu?",
+        "answer": "Whisper supports Urdu, so TurboScribe can try. Accuracy depends on audio quality and accents, so check the transcript."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "3 files per day, up to 30 minutes each.",
     "cheapestPaidPlan": "Unlimited — $20/month or $10/month yearly",
@@ -104,6 +124,47 @@
     "limitations": [
       "Works best in English. Other languages are limited.",
       "Free conversations are limited to 30 minutes."
+    ],
+    "agents": [
+      {
+        "name": "Otter meeting agent",
+        "description": "Otter's AI joins your meetings, writes live notes, and can answer questions during and after the meeting.",
+        "howItWorks": [
+          "Connect your calendar. Otter's assistant joins Zoom, Google Meet and Teams meetings.",
+          "It writes a live transcript and notes while people talk.",
+          "Ask it questions during the meeting, like \"what did we decide about the budget?\".",
+          "After the meeting it sends a summary and action items."
+        ],
+        "plans": "Free (limited minutes) and paid plans."
+      }
+    ],
+    "howItWorks": [
+      "Otter records speech and turns it into text in real time, labelling who said what. Its AI then summarises the conversation.",
+      "Otter AI Chat can answer questions across all your past meetings."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone and iPad",
+      "Android",
+      "Mac and Windows (desktop recording)",
+      "Chrome extension"
+    ],
+    "integrations": [
+      "Zoom, Google Meet and Microsoft Teams",
+      "Google and Outlook calendars",
+      "Slack",
+      "Salesforce and HubSpot",
+      "ChatGPT and Claude (through MCP)"
+    ],
+    "privacy": [
+      "Tell people when a meeting is being recorded. In many places recording without consent is illegal.",
+      "Check Otter's privacy settings to control who can see your recordings and notes."
+    ],
+    "faq": [
+      {
+        "question": "Does Otter work for Urdu meetings?",
+        "answer": "Otter supports only a few languages, such as English, French and Spanish. For Urdu, try tools that support more languages, like Notta or TurboScribe."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "300 minutes per month, up to 30 minutes per conversation.",
@@ -162,6 +223,55 @@
       "AI features on the paid plan use credits.",
       "The free plan has limited storage and summaries."
     ],
+    "agents": [
+      {
+        "name": "AskFred",
+        "description": "AskFred is Fireflies' AI assistant. It answers questions about one meeting or all your past meetings.",
+        "howItWorks": [
+          "Fireflies records and transcribes your meetings.",
+          "Ask AskFred a question, like \"what did the client say about the deadline?\".",
+          "It searches the transcripts, and optionally the web, and answers with links to the moment in the meeting."
+        ],
+        "plans": "Free (limited) and paid plans."
+      },
+      {
+        "name": "Live Assist",
+        "description": "Live Assist helps you during a meeting with notes and suggested talking points.",
+        "howItWorks": [
+          "Turn on Live Assist before a meeting.",
+          "It follows the conversation in real time.",
+          "It shows notes and suggestions while you talk."
+        ],
+        "plans": "Paid plans."
+      }
+    ],
+    "howItWorks": [
+      "Fireflies' notetaker, Fred, joins your online meetings, records them and turns speech into text in 100+ languages. AI then writes summaries, action items and topics."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android",
+      "Chrome extension",
+      "Desktop app"
+    ],
+    "integrations": [
+      "Zoom, Google Meet and Microsoft Teams",
+      "Slack",
+      "HubSpot and Salesforce",
+      "Notion, Asana and Trello",
+      "Zapier"
+    ],
+    "privacy": [
+      "Tell people when a meeting is being recorded. In many places recording without consent is illegal.",
+      "Check who in your team can see recordings before connecting your calendar."
+    ],
+    "faq": [
+      {
+        "question": "Is Fireflies free?",
+        "answer": "Yes. The free plan includes transcription with limited storage and AI features. Pro costs about $10/month billed yearly."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Free transcription with limited storage and AI summaries.",
     "cheapestPaidPlan": "Pro — $18/month or $10/month yearly",
@@ -218,6 +328,44 @@
     "limitations": [
       "The free plan limits each recording to a few minutes.",
       "Accuracy drops with noisy audio or mixed languages."
+    ],
+    "agents": [
+      {
+        "name": "Notta Brain",
+        "description": "Notta Brain answers questions across all your meetings and can create documents from them.",
+        "howItWorks": [
+          "Notta records and transcribes your meetings.",
+          "Ask Notta Brain a question about past meetings.",
+          "It answers from your transcripts, and can turn them into documents like reports or slides."
+        ],
+        "plans": "Paid plans."
+      }
+    ],
+    "howItWorks": [
+      "Notta turns speech into text in 58 languages and can translate transcripts. It also handles bilingual meetings, where people switch between two languages.",
+      "It can join online meetings with a bot, or record from your computer without a bot."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android",
+      "Chrome extension",
+      "Windows and Mac"
+    ],
+    "integrations": [
+      "Zoom, Google Meet and Microsoft Teams",
+      "Google and Outlook calendars",
+      "Notion and Slack",
+      "Salesforce and HubSpot"
+    ],
+    "privacy": [
+      "Tell people when a meeting is being recorded. In many places recording without consent is illegal."
+    ],
+    "faq": [
+      {
+        "question": "Does Notta support Urdu?",
+        "answer": "Notta supports 58 languages. Check its language list for Urdu, and test accuracy with a short recording first."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "120 minutes a month, up to 3 minutes per recording.",

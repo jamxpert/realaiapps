@@ -1,0 +1,440 @@
+[
+  {
+    "slug": "manus",
+    "name": "Manus",
+    "website": "https://manus.im",
+    "affiliateUrl": "",
+    "shortDescription": "A general AI agent that does whole tasks on its own cloud computer: research, documents, slides, websites and data.",
+    "bestFor": "Handing off a full task, like research plus a report or a simple website, and getting a finished result",
+    "about": [
+      "Manus is one of the best-known general AI agents. Instead of chatting, you give it a task and it works on its own computer in the cloud: it browses the web, writes and runs code, and creates files.",
+      "Meta agreed to buy Manus in December 2025, but the deal was withdrawn in 2026 and Manus runs independently again."
+    ],
+    "useCases": [
+      "Research reports with sources",
+      "Making slide decks and documents",
+      "Building simple websites and apps",
+      "Comparing products, prices or places",
+      "Cleaning and charting data"
+    ],
+    "features": [
+      "Works on its own cloud computer",
+      "Web browsing and code",
+      "Creates documents, slides, sites and charts",
+      "Runs several tasks at once on paid plans",
+      "Shows each step it takes"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Go to manus.im and make an account."
+      },
+      {
+        "title": "Describe the task",
+        "text": "Explain the result you want, who it's for and the format, like \"a 10-slide deck\" or \"a spreadsheet\"."
+      },
+      {
+        "title": "Watch or leave it",
+        "text": "Manus works step by step. You can watch its screen, add instructions, or come back later."
+      },
+      {
+        "title": "Check the result",
+        "text": "Open the files it made, check the facts and ask for changes."
+      }
+    ],
+    "tips": [
+      "Be specific about the output format and length.",
+      "Big tasks use many credits, so start with a small test task.",
+      "Ask it to list its sources so you can check them."
+    ],
+    "examplePrompt": "Compare the 5 most popular online courses for learning data analysis. Make a table with price, length, certificate and reviews, then a one-page summary of which to choose.",
+    "limitations": [
+      "You can't know a task's cost in credits before it runs.",
+      "Long tasks can fail halfway or take a wrong turn.",
+      "Agents can make mistakes. Check the result before you send, post or pay for anything."
+    ],
+    "agents": [
+      {
+        "name": "Manus agent",
+        "description": "Manus is an agent from top to bottom: every task is planned and carried out by the AI on its own virtual computer.",
+        "howItWorks": [
+          "You give a task. Manus writes a plan with steps.",
+          "It opens a browser, searches, reads pages, and writes and runs code on its cloud computer.",
+          "It saves files as it goes and updates the plan when it learns something new.",
+          "It delivers the finished files and a summary."
+        ],
+        "plans": "Free with daily credits (one task at a time). Paid plans give more credits and parallel tasks.",
+        "example": "Plan a 5-day trip to Turkey on a $1,500 budget with flights from Lahore, hotels and a daily schedule."
+      }
+    ],
+    "howItWorks": [
+      "Manus uses several AI models together with tools: a web browser, a code runner, a file system and more. A main agent plans the work and uses these tools step by step, like a person working on a computer.",
+      "Every task uses credits. Longer or harder tasks use more."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android"
+    ],
+    "integrations": [
+      "Gmail and Google Calendar",
+      "Google Drive and Notion",
+      "Slack",
+      "Custom connectors (MCP)"
+    ],
+    "privacy": [
+      "Tasks run on Manus's cloud computers. Don't give it passwords or private documents you wouldn't share.",
+      "Shared task links can be seen by anyone with the link."
+    ],
+    "faq": [
+      {
+        "question": "Is Manus free?",
+        "answer": "Yes. The free plan gives daily credits for small tasks, one at a time. Pro plans start at about $20/month."
+      },
+      {
+        "question": "What is the difference between Manus and ChatGPT?",
+        "answer": "ChatGPT is mainly a chat assistant with some agent features. Manus is built only for agent work: you hand it a whole task and it works on its own until it's done."
+      }
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Daily free credits for small tasks, one task at a time.",
+    "cheapestPaidPlan": "Pro — about $20/month (4,000 credits)",
+    "otherPlans": [
+      "Pro — about $40/month (8,000 credits)",
+      "Pro — about $200/month (40,000 credits)",
+      "Team — from about $20/seat/month"
+    ],
+    "pricingNote": "US prices. Paying yearly saves about 17%. New-account bonus credits differ by country.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "genspark",
+    "name": "Genspark",
+    "website": "https://www.genspark.ai",
+    "affiliateUrl": "",
+    "shortDescription": "An all-in-one AI workspace whose Super Agent makes slides, sheets, docs, websites and media, and can even make phone calls.",
+    "bestFor": "Making slides, spreadsheets and reports quickly with one agent that does many kinds of work",
+    "about": [
+      "Genspark is an AI workspace built around Super Agent, an agent that can research, create files and use many tools for you.",
+      "It has special agents for slides, sheets, docs, websites, images, video and music, all paid for from one credit balance."
+    ],
+    "useCases": [
+      "Making presentations",
+      "Building spreadsheets and dashboards",
+      "Writing research reports",
+      "Creating simple websites",
+      "Calling a business to ask or book something"
+    ],
+    "features": [
+      "Super Agent for multi-step tasks",
+      "AI Slides, Sheets and Docs",
+      "Image, video and music tools",
+      "AI phone calls",
+      "Chat with many AI models"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Go to genspark.ai and make a free account."
+      },
+      {
+        "title": "Pick an agent",
+        "text": "Choose Super Agent for any task, or a specific one like AI Slides."
+      },
+      {
+        "title": "Describe what you need",
+        "text": "Explain the topic, audience and format."
+      },
+      {
+        "title": "Edit the result",
+        "text": "Review the file, ask for changes, then export or share it."
+      }
+    ],
+    "tips": [
+      "Use AI Slides with your own notes or a document for better slides.",
+      "Phone calls and video use many credits, so check your balance."
+    ],
+    "examplePrompt": "Make a 12-slide presentation about the benefits of solar energy for homes in Pakistan, with costs, savings and a simple chart.",
+    "limitations": [
+      "Agent work uses credits quickly, and costs are hard to predict.",
+      "AI phone calls may not work in every country.",
+      "Agents can make mistakes. Check the result before you send, post or pay for anything."
+    ],
+    "agents": [
+      {
+        "name": "Super Agent",
+        "description": "Genspark's main agent. It plans a task and picks from many tools and AI models to finish it.",
+        "howItWorks": [
+          "Describe the task in plain words.",
+          "Super Agent plans it and chooses tools: web search, slides, sheets, code, images or a phone call.",
+          "It works through the steps and shows its progress.",
+          "It gives you the finished result to edit."
+        ],
+        "plans": "Free with daily credits. Paid plans give many more."
+      },
+      {
+        "name": "AI phone calls",
+        "description": "Genspark can phone a business for you with a natural AI voice, for example to book a table or ask a question.",
+        "howItWorks": [
+          "Tell it who to call and what you want.",
+          "It makes the phone call and talks with the person.",
+          "It sends you a summary of the call."
+        ],
+        "plans": "Uses credits. Availability depends on the country."
+      }
+    ],
+    "howItWorks": [
+      "Genspark combines AI models from several companies with its own tools. Super Agent decides which model and tool to use for each step.",
+      "Everything uses one credit balance. On paid plans, basic chat and image making are free of credits up to a limit."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android"
+    ],
+    "integrations": [
+      "Gmail and Google Calendar",
+      "Google Drive",
+      "Export to PowerPoint, Excel and PDF"
+    ],
+    "privacy": [
+      "Don't share passwords or private documents. Check Genspark's privacy settings before connecting your email."
+    ],
+    "faq": [
+      {
+        "question": "Is Genspark free?",
+        "answer": "Yes. The free plan gives daily credits. Plus costs about $24.99/month, or $19.99/month billed yearly."
+      }
+    ],
+    "freePlan": true,
+    "freePlanDetails": "About 100 free credits a day for chat and agent tasks.",
+    "cheapestPaidPlan": "Plus — about $24.99/month ($19.99/month yearly)",
+    "otherPlans": [
+      "Pro — about $249.99/month",
+      "Team — about $30–35/seat/month"
+    ],
+    "pricingNote": "US prices. On paid plans, basic chat and images don't use credits up to a limit; agent work does.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "lindy",
+    "name": "Lindy",
+    "website": "https://www.lindy.ai",
+    "affiliateUrl": "",
+    "shortDescription": "An AI executive assistant that sorts your email, drafts replies, schedules meetings and takes meeting notes.",
+    "bestFor": "Busy professionals who want help with email, calendar and meetings",
+    "about": [
+      "Lindy is an AI assistant for your inbox and calendar. It sorts incoming email, drafts replies in your style, finds meeting times and sends invites.",
+      "It started as a tool for building AI agents and became a personal assistant in 2026."
+    ],
+    "useCases": [
+      "Sorting and labelling email",
+      "Drafting replies",
+      "Scheduling and rescheduling meetings",
+      "Meeting notes and follow-up emails",
+      "Briefings before meetings"
+    ],
+    "features": [
+      "Inbox sorting and urgent alerts",
+      "Reply drafts in your voice",
+      "Calendar scheduling",
+      "Meeting notetaker",
+      "100+ app integrations"
+    ],
+    "howToUse": [
+      {
+        "title": "Start a trial",
+        "text": "Sign up at lindy.ai. There's a 7-day free trial."
+      },
+      {
+        "title": "Connect email and calendar",
+        "text": "Connect Gmail or Outlook and your calendar."
+      },
+      {
+        "title": "Tell it your rules",
+        "text": "Explain which emails matter, how you write, and when you like meetings."
+      },
+      {
+        "title": "Review its drafts",
+        "text": "Lindy saves replies as drafts. Check and send them yourself."
+      }
+    ],
+    "tips": [
+      "Start with sorting and drafts only, then give it more jobs once you trust it.",
+      "Correct its drafts; it learns your style over time."
+    ],
+    "examplePrompt": "Every morning, send me a short list of urgent emails and draft replies to anyone asking for a meeting this week.",
+    "limitations": [
+      "No free plan, only a trial.",
+      "Usage limits aren't always clear.",
+      "Agents can make mistakes. Check the result before you send, post or pay for anything."
+    ],
+    "agents": [
+      {
+        "name": "Lindy assistant",
+        "description": "Lindy works as an always-on agent for your email and calendar. Sorting happens automatically; replies wait for your approval.",
+        "howItWorks": [
+          "It reads new emails, labels them and alerts you about urgent ones.",
+          "It drafts replies and saves them for you to approve.",
+          "It checks calendars, suggests times and sends invites.",
+          "It can join meetings, take notes and draft follow-up emails."
+        ],
+        "plans": "Paid plans after a 7-day trial."
+      },
+      {
+        "name": "Computer use",
+        "description": "On higher plans, Lindy can use websites that have no app connection, by working in a browser like a person.",
+        "howItWorks": [
+          "Ask for a task on a website.",
+          "Lindy opens a browser and clicks and types through the steps.",
+          "It reports back when done."
+        ],
+        "plans": "Pro and higher."
+      }
+    ],
+    "howItWorks": [
+      "Lindy uses large language models with connections to your email, calendar and other apps. It follows your rules and learns from your corrections."
+    ],
+    "platforms": [
+      "Web",
+      "Email"
+    ],
+    "integrations": [
+      "Gmail and Outlook",
+      "Google Calendar and Outlook Calendar",
+      "Zoom, Google Meet and Teams",
+      "Slack, HubSpot and Salesforce"
+    ],
+    "privacy": [
+      "Lindy needs access to your email and calendar. Read its privacy policy and only connect accounts you're comfortable sharing.",
+      "Keep replies as drafts so nothing is sent without you."
+    ],
+    "faq": [
+      {
+        "question": "Is Lindy free?",
+        "answer": "No. There's a 7-day free trial, then paid plans. Sources disagree on the current entry price, so check lindy.ai."
+      }
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No free plan. 7-day free trial.",
+    "cheapestPaidPlan": "Plus — about $29.99–$49.99/month",
+    "otherPlans": [
+      "Pro — about $99.99/month",
+      "Max — about $199.99/month",
+      "Enterprise — custom price"
+    ],
+    "pricingNote": "US prices. Lindy changed its prices in 2026 and sources disagree on the Plus price, so check lindy.ai before paying.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "comet",
+    "name": "Comet (Perplexity)",
+    "website": "https://www.perplexity.ai/comet",
+    "affiliateUrl": "",
+    "shortDescription": "Perplexity's free AI web browser. Its assistant reads pages and does tasks on websites for you.",
+    "bestFor": "Getting AI help right inside your browser: summaries, comparisons and tasks on websites",
+    "about": [
+      "Comet is a web browser made by Perplexity. It works like Chrome, and you can bring your bookmarks and extensions across.",
+      "Its built-in assistant can see the page you're on, answer questions about it, and do tasks like filling forms or comparing products across tabs."
+    ],
+    "useCases": [
+      "Summarising long articles and videos",
+      "Comparing products across tabs",
+      "Filling in forms",
+      "Research while browsing"
+    ],
+    "features": [
+      "Built-in AI assistant",
+      "Agent that clicks and types on websites",
+      "Perplexity search",
+      "Chrome extensions and bookmarks",
+      "Free to download"
+    ],
+    "howToUse": [
+      {
+        "title": "Download Comet",
+        "text": "Get it from perplexity.ai/comet for your computer or phone."
+      },
+      {
+        "title": "Import your data",
+        "text": "Bring bookmarks, passwords and extensions from your old browser."
+      },
+      {
+        "title": "Open the assistant",
+        "text": "Ask about the page you're on, or give it a task."
+      },
+      {
+        "title": "Approve important steps",
+        "text": "Check what it's doing before it buys, sends or submits anything."
+      }
+    ],
+    "tips": [
+      "Ask \"summarise this page in 5 points\" on long articles.",
+      "Open several product tabs and ask which is better value."
+    ],
+    "examplePrompt": "Look at the laptops in my open tabs and make a table comparing price, RAM, storage and battery life.",
+    "limitations": [
+      "Agent tasks can be slow and sometimes get stuck.",
+      "AI browsers can be tricked by hidden instructions on websites, so be careful on unknown sites.",
+      "Agents can make mistakes. Check the result before you send, post or pay for anything."
+    ],
+    "agents": [
+      {
+        "name": "Comet Assistant",
+        "description": "The assistant inside Comet can act on websites for you, using your logged-in browser.",
+        "howItWorks": [
+          "Open the assistant and describe the task.",
+          "It reads the page and decides what to click and type.",
+          "It moves through pages and tabs step by step, and you can watch.",
+          "It asks before important actions like paying."
+        ],
+        "plans": "Free browser with limited assistant use. Perplexity Pro and Max get more."
+      }
+    ],
+    "howItWorks": [
+      "Comet is built on Chromium, the same base as Google Chrome. Perplexity added its AI assistant and search, so the AI can see and act on the pages you open."
+    ],
+    "platforms": [
+      "Windows",
+      "Mac",
+      "Android",
+      "iPhone"
+    ],
+    "integrations": [
+      "Chrome extensions",
+      "Gmail and Google Calendar",
+      "Perplexity search"
+    ],
+    "privacy": [
+      "Because the assistant can see your pages and logged-in accounts, don't let it work on banking or very private sites.",
+      "You can delete your history and control what the assistant remembers in settings."
+    ],
+    "faq": [
+      {
+        "question": "Is Comet free?",
+        "answer": "Yes. The browser is free on Windows, Mac, Android and iPhone. Perplexity Pro and Max give more assistant use."
+      },
+      {
+        "question": "Is an AI browser safe?",
+        "answer": "Mostly, but be careful. Websites can hide instructions that try to trick AI agents. Watch what it does and don't use it on sensitive accounts."
+      }
+    ],
+    "freePlan": true,
+    "freePlanDetails": "The browser is free, with limited assistant and Pro Search use.",
+    "cheapestPaidPlan": "Perplexity Pro — $20/month",
+    "otherPlans": [
+      "Perplexity Max — $200/month",
+      "Comet Plus news add-on — $5/month (included with Pro and Max)"
+    ],
+    "pricingNote": "US prices.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  }
+]

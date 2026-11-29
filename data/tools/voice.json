@@ -25,11 +25,26 @@
       "Sound effects and music"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create a free account at elevenlabs.io." },
-      { "title": "Open Text to Speech", "text": "Paste your script into the text box." },
-      { "title": "Choose a voice", "text": "Pick a voice from the library that fits your content." },
-      { "title": "Adjust settings", "text": "Change stability and style. Lower stability sounds more expressive, higher sounds more even." },
-      { "title": "Generate and download", "text": "Listen, regenerate lines that sound wrong, and download the audio." }
+      {
+        "title": "Sign up",
+        "text": "Create a free account at elevenlabs.io."
+      },
+      {
+        "title": "Open Text to Speech",
+        "text": "Paste your script into the text box."
+      },
+      {
+        "title": "Choose a voice",
+        "text": "Pick a voice from the library that fits your content."
+      },
+      {
+        "title": "Adjust settings",
+        "text": "Change stability and style. Lower stability sounds more expressive, higher sounds more even."
+      },
+      {
+        "title": "Generate and download",
+        "text": "Listen, regenerate lines that sound wrong, and download the audio."
+      }
     ],
     "tips": [
       "Use commas and full stops to control pauses.",
@@ -39,6 +54,45 @@
     "limitations": [
       "The free plan can't be used commercially and requires credit to ElevenLabs.",
       "Urdu pronunciation can be uneven. Test before you publish."
+    ],
+    "agents": [
+      {
+        "name": "ElevenAgents (voice agents)",
+        "description": "ElevenLabs' platform for building AI agents that talk with people by voice or chat, for example on a website, on the phone or on WhatsApp.",
+        "howItWorks": [
+          "Create an agent and write its instructions, like \"You are the receptionist for a dental clinic\".",
+          "Give it knowledge (files and web pages), a voice and tools, such as booking appointments.",
+          "Connect it to a website widget, a phone number or a messaging app.",
+          "It listens, thinks and answers in a natural voice in real time."
+        ],
+        "plans": "Free to try. Paid plans and usage costs for real use."
+      }
+    ],
+    "howItWorks": [
+      "ElevenLabs' text-to-speech models turn text into very natural speech, with emotion and pauses, in many languages.",
+      "It can clone a voice from a recording, dub videos into other languages, and turn speech into text with its Scribe model."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android",
+      "API for developers"
+    ],
+    "integrations": [
+      "Phone systems like Twilio",
+      "WhatsApp",
+      "Zapier",
+      "Video editors through export"
+    ],
+    "privacy": [
+      "Only use a real person's face or voice with their clear permission. Deepfakes can be illegal and are removed by platforms.",
+      "You may clone only your own voice or a voice you have permission to use."
+    ],
+    "faq": [
+      {
+        "question": "Does ElevenLabs support Urdu?",
+        "answer": "ElevenLabs lists many languages for its newest models. Check its language list and test a short sample in Urdu before you pay."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "10,000 credits per month. No commercial use.",
@@ -72,11 +126,26 @@
       "Pronunciation editor"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create an account at murf.ai." },
-      { "title": "Create a project", "text": "Start a new project and paste your script." },
-      { "title": "Choose a voice", "text": "Pick a voice and listen to samples." },
-      { "title": "Fine-tune", "text": "Add pauses, change speed and emphasise key words." },
-      { "title": "Export", "text": "Download the audio, or the video if you added one." }
+      {
+        "title": "Sign up",
+        "text": "Create an account at murf.ai."
+      },
+      {
+        "title": "Create a project",
+        "text": "Start a new project and paste your script."
+      },
+      {
+        "title": "Choose a voice",
+        "text": "Pick a voice and listen to samples."
+      },
+      {
+        "title": "Fine-tune",
+        "text": "Add pauses, change speed and emphasise key words."
+      },
+      {
+        "title": "Export",
+        "text": "Download the audio, or the video if you added one."
+      }
     ],
     "tips": [
       "Use the pronunciation tool for brand names and local names.",
@@ -85,6 +154,24 @@
     "limitations": [
       "Voice time on the cheapest plan is about 2 hours a month.",
       "Downloads and commercial use need a paid plan."
+    ],
+    "howItWorks": [
+      "Murf uses AI voices to turn your script into a voice-over. You can change speed, pitch and emphasis for each word, and sync the voice to a video or slides."
+    ],
+    "platforms": [
+      "Web",
+      "API for developers"
+    ],
+    "integrations": [
+      "Google Slides add-on",
+      "Canva",
+      "PowerPoint (import)"
+    ],
+    "faq": [
+      {
+        "question": "Murf or ElevenLabs?",
+        "answer": "ElevenLabs voices usually sound more natural. Murf is easier for building voice-overs for slides and training videos."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "A free plan to try voices, with limited generation.",
@@ -118,10 +205,22 @@
       "Phone apps and browser extension"
     ],
     "howToUse": [
-      { "title": "Install", "text": "Install the app or the Chrome extension from speechify.com." },
-      { "title": "Add something to read", "text": "Open a PDF, a web page, or take a photo of a page." },
-      { "title": "Press play", "text": "Choose a voice and speed, and listen." },
-      { "title": "Speed up over time", "text": "Increase the speed slowly as you get used to listening." }
+      {
+        "title": "Install",
+        "text": "Install the app or the Chrome extension from speechify.com."
+      },
+      {
+        "title": "Add something to read",
+        "text": "Open a PDF, a web page, or take a photo of a page."
+      },
+      {
+        "title": "Press play",
+        "text": "Choose a voice and speed, and listen."
+      },
+      {
+        "title": "Speed up over time",
+        "text": "Increase the speed slowly as you get used to listening."
+      }
     ],
     "tips": [
       "Listening while you read along helps you remember more.",
@@ -130,6 +229,28 @@
     "limitations": [
       "The free plan has fewer voices and lower speeds.",
       "Premium is expensive if you pay monthly."
+    ],
+    "howItWorks": [
+      "Speechify reads text out loud with natural AI voices. It works on web pages, PDFs, documents and photos of printed text (it reads the text from the picture).",
+      "You can speed it up as you get used to listening."
+    ],
+    "platforms": [
+      "iPhone and iPad",
+      "Android",
+      "Chrome extension",
+      "Windows",
+      "Mac",
+      "Web"
+    ],
+    "integrations": [
+      "Google Docs and Gmail (through the extension)",
+      "Kindle and PDFs"
+    ],
+    "faq": [
+      {
+        "question": "Is Speechify good for students with dyslexia?",
+        "answer": "Yes. Listening while reading can help many people with dyslexia or ADHD. The free version has basic voices."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Basic voices at normal speeds.",

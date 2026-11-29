@@ -23,11 +23,26 @@
       "Export to PowerPoint, PDF and Google Slides"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create a free account at gamma.app." },
-      { "title": "Choose Generate or Paste in text", "text": "Type a topic, or paste your notes so the slides use your content." },
-      { "title": "Edit the outline", "text": "Change, add or remove slide titles before it builds." },
-      { "title": "Pick a theme", "text": "Choose a look and let Gamma build the slides." },
-      { "title": "Edit and export", "text": "Fix the text, swap images, then present or export." }
+      {
+        "title": "Sign up",
+        "text": "Create a free account at gamma.app."
+      },
+      {
+        "title": "Choose Generate or Paste in text",
+        "text": "Type a topic, or paste your notes so the slides use your content."
+      },
+      {
+        "title": "Edit the outline",
+        "text": "Change, add or remove slide titles before it builds."
+      },
+      {
+        "title": "Pick a theme",
+        "text": "Choose a look and let Gamma build the slides."
+      },
+      {
+        "title": "Edit and export",
+        "text": "Fix the text, swap images, then present or export."
+      }
     ],
     "tips": [
       "Paste your own notes for accurate content instead of only a topic.",
@@ -37,6 +52,36 @@
     "limitations": [
       "Free credits are one-time, not monthly.",
       "Exports to PowerPoint can need small layout fixes."
+    ],
+    "agents": [
+      {
+        "name": "Gamma Agent",
+        "description": "Gamma Agent is an assistant inside Gamma that changes your whole presentation from one instruction.",
+        "howItWorks": [
+          "Open the Agent in your deck.",
+          "Ask for a change, like \"make it more professional and add a slide on pricing\".",
+          "It can research the web, rewrite text, restyle the design and add slides across the deck.",
+          "Review the result. It's best at big changes; small exact edits are easier to do by hand."
+        ],
+        "plans": "Free and paid plans, using credits."
+      }
+    ],
+    "howItWorks": [
+      "Gamma uses several AI models together to write content, choose images and lay out each slide. You give it a topic, notes, a document or a link.",
+      "Gamma decks are cards that can be shared as a website, or exported to PowerPoint, Google Slides or PDF."
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "integrations": [
+      "Export to PowerPoint, Google Slides and PDF",
+      "Import from Word, PDF and web pages"
+    ],
+    "faq": [
+      {
+        "question": "Can I edit a Gamma deck in PowerPoint?",
+        "answer": "Yes. Export to PowerPoint. Some layouts and animations may change a little."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "400 one-time credits when you sign up.",
@@ -71,10 +116,22 @@
       "Export to PowerPoint"
     ],
     "howToUse": [
-      { "title": "Start a trial", "text": "Sign up at beautiful.ai and start the free trial." },
-      { "title": "Create a deck", "text": "Generate a draft from a prompt or start with a template." },
-      { "title": "Add smart slides", "text": "Pick slide types like timeline, chart or comparison and add your content." },
-      { "title": "Share or export", "text": "Present from the browser, share a link, or export to PowerPoint." }
+      {
+        "title": "Start a trial",
+        "text": "Sign up at beautiful.ai and start the free trial."
+      },
+      {
+        "title": "Create a deck",
+        "text": "Generate a draft from a prompt or start with a template."
+      },
+      {
+        "title": "Add smart slides",
+        "text": "Pick slide types like timeline, chart or comparison and add your content."
+      },
+      {
+        "title": "Share or export",
+        "text": "Present from the browser, share a link, or export to PowerPoint."
+      }
     ],
     "tips": [
       "Choose the slide type first, then add content, so the layout works for you.",
@@ -83,6 +140,24 @@
     "limitations": [
       "No free plan, only a 14-day trial that needs a card.",
       "Less freedom than PowerPoint if you want a custom layout."
+    ],
+    "howItWorks": [
+      "Beautiful.ai uses smart templates that redesign themselves as you add content, so slides stay neat. Its AI can also create a draft deck from a description."
+    ],
+    "platforms": [
+      "Web",
+      "Mac and Windows app"
+    ],
+    "integrations": [
+      "PowerPoint import and export",
+      "Slack",
+      "Dropbox and Google Drive"
+    ],
+    "faq": [
+      {
+        "question": "Is there a free plan?",
+        "answer": "No. Beautiful.ai has a free trial, then paid plans."
+      }
     ],
     "freePlan": false,
     "freePlanDetails": "No free plan. 14-day free trial.",
@@ -116,10 +191,22 @@
       "Export as PNG, SVG or PDF"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create a free account at napkin.ai." },
-      { "title": "Paste your text", "text": "Create a new napkin and paste a paragraph or list." },
-      { "title": "Generate a visual", "text": "Click the spark icon next to the text and pick a suggested diagram." },
-      { "title": "Style and export", "text": "Change colours and icons, then export." }
+      {
+        "title": "Sign up",
+        "text": "Create a free account at napkin.ai."
+      },
+      {
+        "title": "Paste your text",
+        "text": "Create a new napkin and paste a paragraph or list."
+      },
+      {
+        "title": "Generate a visual",
+        "text": "Click the spark icon next to the text and pick a suggested diagram."
+      },
+      {
+        "title": "Style and export",
+        "text": "Change colours and icons, then export."
+      }
     ],
     "tips": [
       "Short, structured text (steps or a list) gives the clearest diagrams.",
@@ -128,6 +215,22 @@
     "limitations": [
       "Free exports may have a watermark.",
       "It makes diagrams, not full slide decks."
+    ],
+    "howItWorks": [
+      "Napkin reads your text and suggests diagrams, flowcharts and infographics that explain it. You pick one and change the colours, icons and words."
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "integrations": [
+      "Export as PNG, SVG and PDF",
+      "Paste into Google Slides, PowerPoint and Docs"
+    ],
+    "faq": [
+      {
+        "question": "What is Napkin AI best for?",
+        "answer": "Turning a paragraph or list into a clear visual for slides, blog posts and reports."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "500 AI credits per week.",

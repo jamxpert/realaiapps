@@ -55,6 +55,30 @@
       "Some effects and AI tools need CapCut Pro.",
       "Read the terms: CapCut's licence on uploaded content has worried some creators."
     ],
+    "howItWorks": [
+      "CapCut is a video editor made by ByteDance, the company behind TikTok. Its AI tools add captions automatically, remove backgrounds, clean up sound and suggest edits.",
+      "Templates let you make trending-style videos by just adding your clips."
+    ],
+    "platforms": [
+      "iPhone and iPad",
+      "Android",
+      "Windows",
+      "Mac",
+      "Web"
+    ],
+    "integrations": [
+      "Post directly to TikTok",
+      "Export for YouTube, Instagram and Facebook"
+    ],
+    "privacy": [
+      "Check CapCut's terms before uploading private or client videos."
+    ],
+    "faq": [
+      {
+        "question": "Is CapCut free?",
+        "answer": "Yes. Most features are free. Pro adds extra effects, cloud storage and some AI tools."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Usually no watermark on your own footage.",
     "cheapestPaidPlan": "Pro — $19.99/month or $179.99/year",
@@ -117,6 +141,42 @@
     "limitations": [
       "Transcription works best for English and some other major languages.",
       "The free plan has a small amount of media time per month."
+    ],
+    "agents": [
+      {
+        "name": "Underlord",
+        "description": "Underlord is Descript's AI co-editor. Tell it what you want in plain words and it edits for you.",
+        "howItWorks": [
+          "Open Underlord in your project and describe the edit, like \"remove the filler words and long pauses, then make three short clips\".",
+          "It makes the edits: cutting retakes, fixing sound, adjusting eye contact, adding captions.",
+          "It can also write titles, descriptions and show notes.",
+          "You review the changes and undo anything you don't like."
+        ],
+        "plans": "Free (limited) and paid plans, using AI credits.",
+        "example": "Remove all ums and ahs, cut the long pauses, add captions and create a 30-second clip of the best moment."
+      }
+    ],
+    "howItWorks": [
+      "Descript turns your video or audio into a transcript. You edit the media by editing the text: delete a sentence and it's cut from the video.",
+      "AI tools improve your voice (Studio Sound), remove filler words and can even fix a word with an AI copy of your voice."
+    ],
+    "platforms": [
+      "Windows",
+      "Mac",
+      "Web"
+    ],
+    "integrations": [
+      "Publish to YouTube and other platforms",
+      "Claude and ChatGPT (through MCP)"
+    ],
+    "privacy": [
+      "Only use a real person's face or voice with their clear permission. Deepfakes can be illegal and are removed by platforms."
+    ],
+    "faq": [
+      {
+        "question": "Is Descript good for podcasts?",
+        "answer": "Yes. It's one of the best tools for editing podcasts and talking videos, because you edit by editing the text."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "60 media minutes per month and some free AI credits.",
@@ -182,6 +242,35 @@
       "Free clips have a watermark and expire after a few days.",
       "Works best with talking videos, not music or gameplay."
     ],
+    "agents": [
+      {
+        "name": "OpusClip clipping agent",
+        "description": "OpusClip's AI finds the best moments in a long video and turns them into ready-to-post short clips.",
+        "howItWorks": [
+          "Paste a YouTube link or upload a long video.",
+          "The AI watches it, finds the strongest moments and gives each a \"virality score\".",
+          "It reframes each clip to vertical, keeps the speaker in view, and adds captions and your brand style.",
+          "You edit, then post or schedule the clips."
+        ],
+        "plans": "Free (limited minutes, with a watermark) and paid plans."
+      }
+    ],
+    "howItWorks": [
+      "OpusClip uses AI to understand what's said and shown in your video, then picks parts that are likely to work well as Shorts, Reels and TikToks."
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "integrations": [
+      "YouTube, TikTok, Instagram, LinkedIn and Facebook (post and schedule)",
+      "Import from YouTube links or uploads"
+    ],
+    "faq": [
+      {
+        "question": "Does OpusClip work with Urdu videos?",
+        "answer": "OpusClip supports several languages. Test a short video first to check the clips and captions."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "60 credits per month, with a watermark.",
     "cheapestPaidPlan": "Starter — $15/month",
@@ -241,6 +330,23 @@
     "limitations": [
       "Free exports have a watermark.",
       "Big files can be slow to upload on a weak internet connection."
+    ],
+    "howItWorks": [
+      "VEED is an online video editor that runs in your browser. Its AI adds subtitles, translates them, removes background noise and can make avatar videos."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone"
+    ],
+    "integrations": [
+      "Export for YouTube, TikTok and Instagram",
+      "Screen and webcam recording"
+    ],
+    "faq": [
+      {
+        "question": "Can VEED translate subtitles?",
+        "answer": "Yes. VEED can transcribe your video and translate the subtitles into many languages."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Free editing with a watermark on exports.",
@@ -304,6 +410,25 @@
       "Fewer advanced effects than CapCut or professional editors.",
       "Some templates, stock media and 4K export need Premium."
     ],
+    "howItWorks": [
+      "Clipchamp is Microsoft's video editor. It comes with Windows 11 and also runs in the browser. Its AI adds captions, makes voice-overs and suggests edits."
+    ],
+    "platforms": [
+      "Windows (built in)",
+      "Web",
+      "iPhone"
+    ],
+    "integrations": [
+      "OneDrive",
+      "Microsoft 365 for work accounts",
+      "Export to YouTube and TikTok"
+    ],
+    "faq": [
+      {
+        "question": "Is Clipchamp free?",
+        "answer": "Yes. The free version exports in 1080p without a watermark. Premium adds 4K, more stock media and a brand kit."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Core editing, free stock media and 1080p exports with no watermark.",
     "cheapestPaidPlan": "Premium — price varies by country; see the Clipchamp website",
@@ -364,6 +489,40 @@
       "Free videos have an invideo watermark.",
       "AI-made clips use a lot of credits, so heavy use needs a costly plan.",
       "Stock footage can look generic."
+    ],
+    "agents": [
+      {
+        "name": "invideo AI agent",
+        "description": "invideo's AI acts as a video-making agent: it plans the video, writes the script, finds or makes footage, and edits it all together from one prompt.",
+        "howItWorks": [
+          "Describe your video: topic, length, audience and platform.",
+          "It writes a script and picks stock footage or makes AI clips for each part.",
+          "It adds a voice-over, subtitles and music, and assembles the video.",
+          "Type changes in plain words, like \"use a female voice\" or \"replace the third scene\"."
+        ],
+        "plans": "Free (10 minutes a week, with a watermark) and paid plans."
+      }
+    ],
+    "howItWorks": [
+      "invideo combines an AI script writer, a large stock media library, AI video models and AI voices. Generated clips use more credits than stock footage."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android"
+    ],
+    "integrations": [
+      "Export for YouTube, Instagram and TikTok",
+      "ChatGPT and other AI tools (through MCP)"
+    ],
+    "privacy": [
+      "Only use a real person's face or voice with their clear permission. Deepfakes can be illegal and are removed by platforms."
+    ],
+    "faq": [
+      {
+        "question": "Can I make faceless YouTube videos with invideo?",
+        "answer": "Yes, many people do. Add your own research and opinions, because generic AI videos tend to perform poorly."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "10 minutes of video generation and 4 exports per week, with a watermark.",

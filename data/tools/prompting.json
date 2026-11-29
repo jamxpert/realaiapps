@@ -23,11 +23,26 @@
       "\"Get code\" to copy a working prompt into an app"
     ],
     "howToUse": [
-      { "title": "Sign in", "text": "Go to aistudio.google.com and sign in with your Google account." },
-      { "title": "Write the system instructions", "text": "Describe the role and rules, for example \"You are a friendly tutor. Always answer in 3 short steps.\"" },
-      { "title": "Test with real inputs", "text": "Send several example questions, including tricky ones, and read the answers." },
-      { "title": "Change one thing at a time", "text": "Edit one line of the prompt or the temperature, then test again so you know what helped." },
-      { "title": "Save or export", "text": "Save the prompt, or click Get code to use it in an app." }
+      {
+        "title": "Sign in",
+        "text": "Go to aistudio.google.com and sign in with your Google account."
+      },
+      {
+        "title": "Write the system instructions",
+        "text": "Describe the role and rules, for example \"You are a friendly tutor. Always answer in 3 short steps.\""
+      },
+      {
+        "title": "Test with real inputs",
+        "text": "Send several example questions, including tricky ones, and read the answers."
+      },
+      {
+        "title": "Change one thing at a time",
+        "text": "Edit one line of the prompt or the temperature, then test again so you know what helped."
+      },
+      {
+        "title": "Save or export",
+        "text": "Save the prompt, or click Get code to use it in an app."
+      }
     ],
     "tips": [
       "A good prompt has: role, task, context, format and an example.",
@@ -38,6 +53,42 @@
     "limitations": [
       "Free use has rate limits, and Google may use free-tier data to improve its products.",
       "It is a testing tool, not a polished chat app."
+    ],
+    "agents": [
+      {
+        "name": "Build mode",
+        "description": "Build mode is AI Studio's app-building agent. Describe an app and it makes a working web app that uses Gemini, and now Android apps too.",
+        "howItWorks": [
+          "Open the Build tab and describe your app.",
+          "The agent writes a React front end and a server, and adds images it makes itself.",
+          "You test it in a live preview and ask for changes.",
+          "Deploy it to Google Cloud Run, or download the code."
+        ],
+        "plans": "Free to build. Apps that call the Gemini API may cost money when they're used a lot."
+      }
+    ],
+    "howItWorks": [
+      "Google AI Studio is Google's free workspace for developers to try Gemini models, write prompts and get an API key.",
+      "You can change settings like temperature, give the model files, images or videos, and copy the code to use the same prompt in your own app."
+    ],
+    "platforms": [
+      "Web",
+      "AI Studio mobile app"
+    ],
+    "integrations": [
+      "Gemini API",
+      "Google Cloud Run",
+      "Google Workspace (for apps)"
+    ],
+    "privacy": [
+      "On the free tier, Google may use your prompts to improve its products, and people may review them. Don't enter private data.",
+      "On the paid API tier, your data is not used to improve Google's products."
+    ],
+    "faq": [
+      {
+        "question": "Is Google AI Studio free?",
+        "answer": "Yes. Using AI Studio and testing prompts is free with limits. You pay only for heavier API use."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Free in the browser with rate limits.",
@@ -71,11 +122,26 @@
       "Tools such as web search and file search for testing"
     ],
     "howToUse": [
-      { "title": "Create a platform account", "text": "Sign in at platform.openai.com. This is separate from a ChatGPT subscription." },
-      { "title": "Add API credit", "text": "Add a payment method and some credit in Billing. Usage is charged per token." },
-      { "title": "Open the Playground", "text": "Write your system instructions and pick a model." },
-      { "title": "Test and compare", "text": "Send test messages, change one thing, and compare the results." },
-      { "title": "Save the prompt", "text": "Save it to reuse in code with its ID." }
+      {
+        "title": "Create a platform account",
+        "text": "Sign in at platform.openai.com. This is separate from a ChatGPT subscription."
+      },
+      {
+        "title": "Add API credit",
+        "text": "Add a payment method and some credit in Billing. Usage is charged per token."
+      },
+      {
+        "title": "Open the Playground",
+        "text": "Write your system instructions and pick a model."
+      },
+      {
+        "title": "Test and compare",
+        "text": "Send test messages, change one thing, and compare the results."
+      },
+      {
+        "title": "Save the prompt",
+        "text": "Save it to reuse in code with its ID."
+      }
     ],
     "tips": [
       "Ask for output in a fixed format (for example JSON with named fields) when an app will read it.",
@@ -85,6 +151,30 @@
     "limitations": [
       "There is no free plan. You need API credit, and you pay with a card that works for international payments.",
       "A ChatGPT Plus subscription does not include API credit."
+    ],
+    "howItWorks": [
+      "The OpenAI Playground is part of OpenAI's developer platform. You test prompts on OpenAI's models, change settings, and see the cost and code for each request.",
+      "You can save prompts and reuse them in your app through the API."
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "integrations": [
+      "OpenAI API",
+      "Agents SDK for building agents in code"
+    ],
+    "privacy": [
+      "Data sent through the API is not used to train OpenAI's models unless you choose to share it."
+    ],
+    "faq": [
+      {
+        "question": "Can I build agents in the Playground?",
+        "answer": "OpenAI's visual Agent Builder is being shut down on November 30, 2026. OpenAI now recommends building agents in code with its Agents SDK."
+      },
+      {
+        "question": "Is the Playground free?",
+        "answer": "No. You pay for what you use, the same as the API. Add a small amount of credit to start."
+      }
     ],
     "freePlan": false,
     "freePlanDetails": "No free plan. You add API credit first.",
@@ -118,11 +208,26 @@
       "Evaluation with multiple test cases"
     ],
     "howToUse": [
-      { "title": "Create an account", "text": "Sign up at console.anthropic.com. It is separate from a Claude.ai subscription." },
-      { "title": "Add credit", "text": "Add a payment method and buy API credit in Billing." },
-      { "title": "Generate a prompt", "text": "Click Generate a prompt, describe your task in a sentence or two, and let it write the full prompt." },
-      { "title": "Test it", "text": "Run it in the Workbench with real examples." },
-      { "title": "Improve it", "text": "Use the prompt improver, or edit by hand, and test again." }
+      {
+        "title": "Create an account",
+        "text": "Sign up at console.anthropic.com. It is separate from a Claude.ai subscription."
+      },
+      {
+        "title": "Add credit",
+        "text": "Add a payment method and buy API credit in Billing."
+      },
+      {
+        "title": "Generate a prompt",
+        "text": "Click Generate a prompt, describe your task in a sentence or two, and let it write the full prompt."
+      },
+      {
+        "title": "Test it",
+        "text": "Run it in the Workbench with real examples."
+      },
+      {
+        "title": "Improve it",
+        "text": "Use the prompt improver, or edit by hand, and test again."
+      }
     ],
     "tips": [
       "Use the generated prompt as a starting point, then edit it to fit your case.",
@@ -132,6 +237,39 @@
     "limitations": [
       "No free plan. You need API credit, paid with a card that works for international payments.",
       "A Claude Pro subscription does not include API credit."
+    ],
+    "agents": [
+      {
+        "name": "Claude Managed Agents",
+        "description": "Managed Agents lets developers build agents that run on Anthropic's servers, for long tasks that take minutes or hours.",
+        "howItWorks": [
+          "In the Console, create an agent and set its instructions, tools and limits.",
+          "Test it in the Console, then call it from your app through the API.",
+          "Anthropic runs the agent and its tools for you, so you don't manage servers."
+        ],
+        "plans": "Pay per use with an API account. Some features are in beta."
+      }
+    ],
+    "howItWorks": [
+      "The Claude Console is Anthropic's site for developers. You get API keys, test prompts on Claude models, see your usage and set spending limits.",
+      "It can also improve your prompts for you and generate test cases."
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "integrations": [
+      "Claude API",
+      "Claude Agent SDK (Python and TypeScript)",
+      "Amazon Bedrock and Google Cloud Vertex AI"
+    ],
+    "privacy": [
+      "Data sent through the API is not used to train Claude by default."
+    ],
+    "faq": [
+      {
+        "question": "What is the difference between Claude and the Claude Console?",
+        "answer": "Claude (claude.ai) is the chat app for everyone. The Console is for developers who build their own apps on Claude and pay per use."
+      }
     ],
     "freePlan": false,
     "freePlanDetails": "No free plan. You add API credit first.",

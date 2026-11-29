@@ -53,6 +53,24 @@
       "Songs made on the free plan can't be used commercially.",
       "AI music law is still changing. Check Suno's current terms before using songs in paid work."
     ],
+    "howItWorks": [
+      "Suno makes full songs, with singing, lyrics and instruments, from a short description. Its music model learned patterns of melody, rhythm and voice from a large amount of audio.",
+      "Suno Studio is a music editor in your browser: you can edit sections, separate vocals and instruments, and work with MIDI."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android"
+    ],
+    "privacy": [
+      "Songs made on the free plan are for personal, non-commercial use. Paid plans give you commercial rights for songs made while subscribed."
+    ],
+    "faq": [
+      {
+        "question": "Can I put Suno songs on YouTube or Spotify?",
+        "answer": "Only songs made on a paid plan can be used commercially. Read Suno's current terms, because the rules changed in 2026."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Daily free credits for a few songs. No commercial use.",
     "cheapestPaidPlan": "Pro — $10/month ($8/month yearly)",
@@ -117,6 +135,21 @@
       "Instrumental only, no singing.",
       "Downloads and the licence need a paid plan."
     ],
+    "howItWorks": [
+      "Soundraw makes background music with its own AI, trained on music made by its in-house producers. You choose the mood, genre, length and tempo, then edit the sections."
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "integrations": [
+      "Export for YouTube, podcasts and videos"
+    ],
+    "faq": [
+      {
+        "question": "Will Soundraw music get copyright claims on YouTube?",
+        "answer": "Soundraw's licence lets you use its music in your videos. Keep your account and licence details, and check Soundraw's current terms if a claim appears."
+      }
+    ],
     "freePlan": false,
     "freePlanDetails": "You can make and listen to tracks for free, but downloading needs a paid plan.",
     "cheapestPaidPlan": "Creator — about $19.99/month ($16.99/month yearly)",
@@ -180,6 +213,25 @@
     "limitations": [
       "On Free and Standard plans, AIVA keeps the copyright; only Pro gives you full ownership.",
       "Free tracks need credit to AIVA and can't be used commercially."
+    ],
+    "howItWorks": [
+      "AIVA composes instrumental music, like film scores, game music and classical pieces. You choose a style or upload a reference, and it writes the music.",
+      "You can edit the notes in its editor and download MIDI files."
+    ],
+    "platforms": [
+      "Web",
+      "Windows",
+      "Mac",
+      "Linux"
+    ],
+    "privacy": [
+      "On the free plan, AIVA owns the copyright and you must credit it. The Pro plan gives you the copyright."
+    ],
+    "faq": [
+      {
+        "question": "Can AIVA make songs with singing?",
+        "answer": "No. AIVA makes instrumental music. For songs with vocals, use Suno."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "3 downloads a month, non-commercial use, credit to AIVA required.",

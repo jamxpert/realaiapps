@@ -122,7 +122,7 @@ readers can see them.
 
 ## 3. Add a tool or update a price
 
-Tools are in the `data/tools/` folder, **one file per category**: `chatbot.json`, `writing.json`,
+Tools are in the `data/tools/` folder, **one file per category**: `chatbot.json`, `agents.json`, `writing.json`,
 `coding.json`, `prompting.json`, `image.json`, `design.json`, `video.json` (editing), `video-generation.json`,
 `voice.json`, `music.json`, `transcription.json`, `presentation.json`, `research.json`, `automation.json`
 and `productivity.json`. The file a tool is in sets its category.
@@ -148,6 +148,12 @@ full guide, because the tool page shows it:
 | `tips` | 1 to 6 tips for better results |
 | `examplePrompt` | Optional: a prompt readers can copy and try |
 | `limitations` | 1 to 5 honest limits |
+| `agents` | Optional, up to 6: the tool's AI agents, each `{ "name", "description", "howItWorks": [2 to 6 steps], "plans", "example" (optional) }` |
+| `howItWorks` | Optional, 1 to 4 paragraphs: how the tool works behind the scenes |
+| `platforms` | Optional list: where it runs, like `"Web"`, `"iPhone"`, `"Windows"` |
+| `integrations` | Optional list: apps it works with |
+| `privacy` | Optional, 1 to 5 points: what happens to your data |
+| `faq` | Optional, up to 8 `{ "question": "...", "answer": "..." }`. Shown on the page and given to Google as FAQ data. |
 | `freePlan` / `freePlanDetails` | `true` or `false`, and what the free plan includes |
 | `cheapestPaidPlan` | Like `"Pro — $20/month"` |
 | `otherPlans` | Optional list of other paid plans |

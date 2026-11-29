@@ -55,6 +55,88 @@
       "The free plan has usage limits that reset over time.",
       "It can still make mistakes. Check facts and numbers."
     ],
+    "agents": [
+      {
+        "name": "Claude on your computer (formerly Cowork)",
+        "description": "In the Claude desktop app, Claude can work on files and folders on your computer and finish multi-step jobs, like sorting documents or making a report from many files. This started as \"Cowork\" and is now part of Claude itself.",
+        "howItWorks": [
+          "In the desktop app, choose which folders Claude may use.",
+          "Describe the result you want. You can ask Claude to show its plan and wait for your approval.",
+          "Claude reads, edits and creates files in those folders, and can open a browser for web steps.",
+          "It asks before deleting anything. You can watch and stop it at any time.",
+          "You can schedule a task to run again, for example every week."
+        ],
+        "plans": "Paid plans (Pro, Max, Team and Enterprise). It uses your limits faster than normal chat.",
+        "example": "Go through the PDFs in my Invoices folder and make a spreadsheet with the date, company and amount of each."
+      },
+      {
+        "name": "Claude in Chrome",
+        "description": "A Chrome extension that lets Claude use websites for you: read pages, click, type and fill forms.",
+        "howItWorks": [
+          "Install the extension and sign in.",
+          "Ask Claude to do something on a website.",
+          "Claude moves through the pages step by step. It asks before risky actions like buying or posting."
+        ],
+        "plans": "Paid plans."
+      },
+      {
+        "name": "Research",
+        "description": "Research makes Claude search many sources, including your connected apps, and write a detailed answer with citations.",
+        "howItWorks": [
+          "Turn on Research and ask your question.",
+          "Claude runs many searches one after another, deciding what to look at next.",
+          "It writes an answer with links to its sources."
+        ],
+        "plans": "Paid plans."
+      },
+      {
+        "name": "Claude Code",
+        "description": "Anthropic's coding agent. It has its own page on our site.",
+        "howItWorks": [
+          "Open it in a project folder, in the terminal, your code editor or the desktop app.",
+          "Describe a feature or a bug. It reads the code, makes changes and runs commands, asking you first."
+        ],
+        "plans": "Included in paid plans."
+      }
+    ],
+    "howItWorks": [
+      "Claude is made by Anthropic and runs on its Claude models. Like other chatbots, it writes answers by predicting text, but Anthropic trains it to be careful, honest and to say when it's not sure.",
+      "Claude can read long documents and many files at once, search the web, run code, make files and small apps (called Artifacts), and connect to your apps."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone and iPad",
+      "Android",
+      "Windows",
+      "Mac",
+      "Chrome extension",
+      "Excel add-in",
+      "API for developers"
+    ],
+    "integrations": [
+      "Google Drive, Gmail and Google Calendar",
+      "Microsoft 365 for work accounts",
+      "Many apps through connectors, such as Notion, Slack, Canva and GitHub"
+    ],
+    "privacy": [
+      "On Free, Pro and Max, you choose whether your chats help train Claude, in Settings, then Privacy.",
+      "Incognito chats are not saved to your history.",
+      "Team, Enterprise and API data is not used for training."
+    ],
+    "faq": [
+      {
+        "question": "Is Claude free?",
+        "answer": "Yes. The free plan lets you chat, upload files and search the web, with limits. Pro costs $20/month."
+      },
+      {
+        "question": "Is Claude better than ChatGPT?",
+        "answer": "Each is better at different things. Claude is strong at natural writing, long documents and code. ChatGPT has more features, like more image and video tools. Read our ChatGPT vs Claude comparison."
+      },
+      {
+        "question": "What are Claude's agents?",
+        "answer": "Claude can work on files on your computer, use websites through Claude in Chrome, do in-depth Research, and write code with Claude Code. Most agent features need a paid plan."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Check the website for current limits.",
     "cheapestPaidPlan": "Pro — $20/month ($17/month billed yearly)",
@@ -111,6 +193,49 @@
     "limitations": [
       "It works for English only.",
       "Advanced suggestions and more AI use need the paid plan."
+    ],
+    "agents": [
+      {
+        "name": "Grammarly agents",
+        "description": "Grammarly has a set of task-specific agents, each built for one job. You use one at a time while you write.",
+        "howItWorks": [
+          "Open a Grammarly doc or the Grammarly extension and pick an agent.",
+          "Reader Reactions predicts what a reader, like your manager or professor, will think and what may confuse them.",
+          "AI Grader estimates your grade from a rubric you upload. Citation Finder finds sources for your claims and formats the citations.",
+          "Each agent shows suggestions; you choose what to change."
+        ],
+        "plans": "Most can be tried on the free plan; some need a paid plan."
+      }
+    ],
+    "howItWorks": [
+      "Grammarly checks spelling, grammar, clarity and tone as you type, using rules and AI models. Its generative AI can also rewrite and draft text.",
+      "Grammarly's company is now called Superhuman, but the Grammarly product keeps its name."
+    ],
+    "platforms": [
+      "Browser extension",
+      "Windows",
+      "Mac",
+      "iPhone and Android keyboard",
+      "Microsoft Word and Outlook add-in",
+      "Google Docs"
+    ],
+    "integrations": [
+      "Gmail, Google Docs and Outlook",
+      "Microsoft Word",
+      "Slack and LinkedIn (through the extension)"
+    ],
+    "privacy": [
+      "Grammarly says it doesn't sell your data. You can control whether your content is used to improve its models in your account settings."
+    ],
+    "faq": [
+      {
+        "question": "Is Grammarly free?",
+        "answer": "Yes. The free plan fixes spelling and grammar. Pro adds rewrites, tone changes and more AI help."
+      },
+      {
+        "question": "Can teachers tell if I used Grammarly?",
+        "answer": "Grammar fixes are usually fine. Heavy AI rewriting may break your school's rules, so check them first."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "100 AI prompts per month.",
@@ -169,6 +294,27 @@
       "The free plan rewrites only 125 words at a time and has fewer modes.",
       "Using it to hide copied work is still plagiarism. Cite your sources."
     ],
+    "howItWorks": [
+      "QuillBot's paraphraser rewrites your text in a different way while keeping the meaning. You can choose modes like Formal, Simple or Shorten.",
+      "It also has a grammar checker, summariser, translator, citation generator and AI detector."
+    ],
+    "platforms": [
+      "Web",
+      "Chrome extension",
+      "Microsoft Word add-in",
+      "Mac",
+      "iPhone and Android"
+    ],
+    "integrations": [
+      "Google Docs and Gmail (extension)",
+      "Microsoft Word"
+    ],
+    "faq": [
+      {
+        "question": "Is paraphrasing with QuillBot plagiarism?",
+        "answer": "It can be if you use someone else's ideas without credit. Always cite your sources, even after paraphrasing."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Paraphrase up to 125 words at a time.",
     "cheapestPaidPlan": "Premium — $19.95/month or $8.33/month yearly",
@@ -225,6 +371,23 @@
     "limitations": [
       "The free plan gives only a small number of rewrites a day.",
       "It improves sentences; it doesn't write full articles like ChatGPT."
+    ],
+    "howItWorks": [
+      "Wordtune suggests several ways to rewrite each sentence: more formal, more casual, shorter or longer. You click the version you like."
+    ],
+    "platforms": [
+      "Chrome extension",
+      "Web"
+    ],
+    "integrations": [
+      "Gmail, Google Docs and LinkedIn (extension)",
+      "Microsoft Word add-in"
+    ],
+    "faq": [
+      {
+        "question": "Wordtune or Grammarly?",
+        "answer": "Grammarly is better for fixing mistakes. Wordtune is better for finding a nicer way to say the same thing."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "10 rewrites a day, plus a few AI summaries.",

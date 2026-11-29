@@ -23,11 +23,26 @@
       "Tables, forms and chatbots"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create a free account at zapier.com." },
-      { "title": "Describe your automation", "text": "Type what you want, such as \"when I get a new Gmail with an invoice, save the attachment to Google Drive\"." },
-      { "title": "Connect your apps", "text": "Sign in to each app so Zapier can use it." },
-      { "title": "Test it", "text": "Run a test with real data and check the result." },
-      { "title": "Turn it on", "text": "Publish the Zap. It now runs by itself." }
+      {
+        "title": "Sign up",
+        "text": "Create a free account at zapier.com."
+      },
+      {
+        "title": "Describe your automation",
+        "text": "Type what you want, such as \"when I get a new Gmail with an invoice, save the attachment to Google Drive\"."
+      },
+      {
+        "title": "Connect your apps",
+        "text": "Sign in to each app so Zapier can use it."
+      },
+      {
+        "title": "Test it",
+        "text": "Run a test with real data and check the result."
+      },
+      {
+        "title": "Turn it on",
+        "text": "Publish the Zap. It now runs by itself."
+      }
     ],
     "tips": [
       "Start with one simple automation that saves you time every day.",
@@ -36,6 +51,59 @@
     "limitations": [
       "The free plan has a small monthly task limit.",
       "It gets expensive with lots of tasks."
+    ],
+    "agents": [
+      {
+        "name": "AI by Zapier (formerly Zapier Agents)",
+        "description": "Zapier's AI agents work across the 8,000+ apps Zapier connects. You tell an agent its job in plain words, and it decides which apps and actions to use. Zapier renamed Zapier Agents to AI by Zapier in October 2026.",
+        "howItWorks": [
+          "Describe the agent's job, like \"when a new lead fills in my form, research their company and add a short summary to my CRM\".",
+          "Choose what starts it: a new email, a form, a schedule, or a message from you.",
+          "Give it the apps it may use. It decides the steps by itself each time.",
+          "If it reaches its action limit or isn't sure, it asks you before continuing."
+        ],
+        "plans": "Free allowance to try, then paid. It's in beta, so pricing may change.",
+        "example": "Every morning, check my inbox for customer complaints, summarise each one and post the list in our Slack channel."
+      },
+      {
+        "name": "AI steps in Zaps",
+        "description": "Normal Zaps follow fixed steps. You can add AI steps inside them, for example to summarise, sort or translate text.",
+        "howItWorks": [
+          "Build a Zap with a trigger and actions.",
+          "Add an AI step and write what it should do with the data.",
+          "The result goes to the next step, like a spreadsheet or an email."
+        ],
+        "plans": "All plans, using your task allowance."
+      }
+    ],
+    "howItWorks": [
+      "Zapier connects apps. A Zap has a trigger (\"when this happens\") and actions (\"do this\"). Zapier checks for the trigger and runs the actions for you.",
+      "You can describe an automation in words and Zapier's AI builds the Zap for you to check."
+    ],
+    "platforms": [
+      "Web",
+      "Chrome extension"
+    ],
+    "integrations": [
+      "Gmail, Outlook and Google Sheets",
+      "Slack, Microsoft Teams and WhatsApp Business",
+      "HubSpot, Salesforce and other CRMs",
+      "ChatGPT, Claude and Gemini",
+      "More than 8,000 apps in total"
+    ],
+    "privacy": [
+      "Zapier sees the data that passes through your Zaps. Only connect accounts you need.",
+      "Check what an AI agent may do before turning it on, especially actions like sending emails or deleting data."
+    ],
+    "faq": [
+      {
+        "question": "What is the difference between a Zap and an AI agent?",
+        "answer": "A Zap always follows the same steps. An agent gets a goal and decides the steps itself, so it can handle messier tasks, but it's less predictable."
+      },
+      {
+        "question": "Is Zapier free?",
+        "answer": "Yes, the free plan runs simple two-step Zaps with a monthly task limit. Paid plans start at about $19.99/month billed yearly."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "100 tasks per month.",
@@ -69,11 +137,26 @@
       "Templates to start from"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create a free account at make.com." },
-      { "title": "Start from a template", "text": "Search for a template close to what you need." },
-      { "title": "Connect modules", "text": "Add apps as modules and connect them in order." },
-      { "title": "Run once to test", "text": "Click Run once and check what each module did." },
-      { "title": "Schedule it", "text": "Turn on the scenario and set how often it runs." }
+      {
+        "title": "Sign up",
+        "text": "Create a free account at make.com."
+      },
+      {
+        "title": "Start from a template",
+        "text": "Search for a template close to what you need."
+      },
+      {
+        "title": "Connect modules",
+        "text": "Add apps as modules and connect them in order."
+      },
+      {
+        "title": "Run once to test",
+        "text": "Click Run once and check what each module did."
+      },
+      {
+        "title": "Schedule it",
+        "text": "Turn on the scenario and set how often it runs."
+      }
     ],
     "tips": [
       "Use filters so the scenario only continues when it should.",
@@ -82,6 +165,43 @@
     "limitations": [
       "Harder to learn than Zapier.",
       "Credits expire at the end of each period."
+    ],
+    "agents": [
+      {
+        "name": "Make AI Agents",
+        "description": "Make's AI Agents can choose which of your scenarios and tools to use to reach a goal, instead of following one fixed path.",
+        "howItWorks": [
+          "Create an agent and write its instructions in plain words.",
+          "Give it knowledge (files) and tools (your Make scenarios and apps).",
+          "Run it from a scenario, a chat or a schedule. It decides which tools to use and in what order.",
+          "You can see each step it took in the run history."
+        ],
+        "plans": "Available on all plans, including Free, using your credits. Some parts are still in beta."
+      }
+    ],
+    "howItWorks": [
+      "Make lets you build automations, called scenarios, on a visual map. Each circle is an app or a step, and lines show how data moves between them.",
+      "You can add routers, filters and loops for complicated workflows. Each step uses credits."
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "integrations": [
+      "Google Workspace and Microsoft 365",
+      "Slack, WhatsApp Business and Telegram",
+      "Shopify, WooCommerce and Stripe",
+      "OpenAI, Anthropic and Gemini",
+      "Thousands of apps, plus any app with an API"
+    ],
+    "privacy": [
+      "Make is based in Europe and offers EU data hosting.",
+      "Only connect the accounts a scenario really needs."
+    ],
+    "faq": [
+      {
+        "question": "Make or Zapier?",
+        "answer": "Make is usually cheaper and better for complicated workflows. Zapier is easier for simple automations and connects to more apps."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "A small number of free credits each month.",
@@ -115,11 +235,26 @@
       "Free self-hosted Community Edition"
     ],
     "howToUse": [
-      { "title": "Choose cloud or self-host", "text": "Start a cloud trial at n8n.io, or install it on your own server or computer for free." },
-      { "title": "Create a workflow", "text": "Add a trigger, such as a webhook, a schedule or a new message." },
-      { "title": "Add nodes", "text": "Add app and AI nodes and connect them." },
-      { "title": "Test each step", "text": "Run the workflow and check the output of each node." },
-      { "title": "Activate", "text": "Turn the workflow on so it runs by itself." }
+      {
+        "title": "Choose cloud or self-host",
+        "text": "Start a cloud trial at n8n.io, or install it on your own server or computer for free."
+      },
+      {
+        "title": "Create a workflow",
+        "text": "Add a trigger, such as a webhook, a schedule or a new message."
+      },
+      {
+        "title": "Add nodes",
+        "text": "Add app and AI nodes and connect them."
+      },
+      {
+        "title": "Test each step",
+        "text": "Run the workflow and check the output of each node."
+      },
+      {
+        "title": "Activate",
+        "text": "Turn the workflow on so it runs by itself."
+      }
     ],
     "tips": [
       "Import a community template to learn faster.",
@@ -128,6 +263,49 @@
     "limitations": [
       "Self-hosting needs technical knowledge and a server.",
       "The cloud plan counts every workflow run, so frequent triggers add up."
+    ],
+    "agents": [
+      {
+        "name": "AI Agent node",
+        "description": "In n8n, you build agents yourself by adding an AI Agent node to a workflow. You choose the AI model, its memory and the tools it can use.",
+        "howItWorks": [
+          "Add an AI Agent node to a workflow, after a trigger like a chat message or a webhook.",
+          "Connect a chat model, for example OpenAI, Anthropic, Gemini or a local model.",
+          "Add memory so it remembers the conversation, and tools like web search, a database or any of n8n's app integrations.",
+          "When it runs, the agent decides which tools to call to answer or finish the task."
+        ],
+        "plans": "All plans, including free self-hosting. You pay your AI provider for model use.",
+        "example": "Build a support bot that answers questions from your help-center documents and creates a ticket when it can't help."
+      }
+    ],
+    "howItWorks": [
+      "n8n is a workflow automation tool with a visual editor. You connect nodes (apps and steps) into workflows.",
+      "It's fair-code: you can run it free on your own server, or pay for n8n Cloud. You can also add your own JavaScript or Python code inside workflows."
+    ],
+    "platforms": [
+      "Web (n8n Cloud)",
+      "Your own server (self-hosted)",
+      "Desktop with Docker"
+    ],
+    "integrations": [
+      "500+ built-in app integrations",
+      "OpenAI, Anthropic, Gemini and local models through Ollama",
+      "Vector databases like Pinecone and Qdrant",
+      "Any app with an API through the HTTP node"
+    ],
+    "privacy": [
+      "If you self-host, your data stays on your own server.",
+      "Keep API keys in n8n's credentials store, not inside workflow text."
+    ],
+    "faq": [
+      {
+        "question": "Is n8n free?",
+        "answer": "Self-hosting the Community Edition is free; you only pay for your server. n8n Cloud starts at about €20 to €24/month."
+      },
+      {
+        "question": "Is n8n good for beginners?",
+        "answer": "It's harder than Zapier, but more powerful and cheaper at scale. Many templates help you start."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Free if you host it yourself. The cloud version has a free trial.",

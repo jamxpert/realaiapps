@@ -56,6 +56,77 @@
       "Paid plans use credits. Heavy use of the strongest models can run out fast.",
       "AI code can look right and still have bugs or security holes. Review and test it."
     ],
+    "agents": [
+      {
+        "name": "Agent (in the editor)",
+        "description": "Cursor's main agent works inside your project. It reads your code, plans a change, edits many files and runs commands like tests.",
+        "howItWorks": [
+          "Open the Agent panel and describe what you want, like \"add a search box to the products page\".",
+          "The agent searches your codebase to understand how things fit together.",
+          "It edits the files and can run terminal commands, like installing a package or running tests.",
+          "It reads errors and fixes them, then shows you every change so you can accept or reject it."
+        ],
+        "plans": "Free plan with limited agent use. Pro ($20/month) and higher get much more.",
+        "example": "Find why the cart total is wrong when a discount code is used, fix it, and add a test for it."
+      },
+      {
+        "name": "Cloud agents",
+        "description": "Cloud agents (earlier called Background Agents) work on a copy of your project on Cursor's servers, so you can keep working or close your laptop. You can run several at once.",
+        "howItWorks": [
+          "Start a cloud agent from the editor, the web or Slack, and give it a task.",
+          "It copies your GitHub project to a cloud computer and works there on its own branch.",
+          "When it's done, it opens a pull request for you to review."
+        ],
+        "plans": "Paid plans."
+      },
+      {
+        "name": "Bugbot",
+        "description": "Bugbot reviews your pull requests on GitHub and points out bugs. It can also suggest a tested fix.",
+        "howItWorks": [
+          "Connect Bugbot to your GitHub project.",
+          "When you open a pull request, it reads the changes and leaves comments on likely bugs.",
+          "For some problems, it tests a fix in the cloud and suggests it on the pull request."
+        ],
+        "plans": "Paid add-on. Check cursor.com for the current price."
+      }
+    ],
+    "howItWorks": [
+      "Cursor is a code editor built on VS Code, so it looks and works like VS Code and runs the same extensions.",
+      "It indexes your project so the AI can find the right files. You choose which AI model to use, including models from OpenAI, Anthropic and Google, and Cursor's own Composer model.",
+      "Tab completion predicts your next edit as you type. The agent handles bigger, multi-file tasks."
+    ],
+    "platforms": [
+      "Windows",
+      "Mac",
+      "Linux",
+      "Web and phone (for cloud agents)",
+      "Slack"
+    ],
+    "integrations": [
+      "GitHub and GitLab",
+      "VS Code extensions",
+      "MCP servers to connect databases, docs and other tools",
+      "Slack and Linear for starting agents"
+    ],
+    "privacy": [
+      "Privacy Mode stops your code from being stored or used for training by Cursor or its model providers.",
+      "Teams can force Privacy Mode on for everyone.",
+      "AI-written code can contain bugs and security holes. Read the changes and test them before you ship."
+    ],
+    "faq": [
+      {
+        "question": "Is Cursor free?",
+        "answer": "Yes. The Hobby plan is free with limited agent use and completions. Pro costs $20/month."
+      },
+      {
+        "question": "Can I use Cursor without knowing how to code?",
+        "answer": "You can build simple things, but it helps a lot to understand code, because you need to review what the agent changes. Beginners may find Lovable or Bolt easier."
+      },
+      {
+        "question": "Cursor or GitHub Copilot?",
+        "answer": "Cursor's agent is generally stronger for big multi-file changes. GitHub Copilot is cheaper and works inside the editor you already use."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Hobby plan with limited AI completions and requests.",
     "cheapestPaidPlan": "Pro — $20/month ($16/month billed yearly)",
@@ -121,6 +192,74 @@
     "limitations": [
       "The free plan has a monthly limit on completions and chat.",
       "Suggestions can be outdated or insecure. Review them."
+    ],
+    "agents": [
+      {
+        "name": "Agent mode",
+        "description": "Agent mode works inside your code editor. It plans a change, edits several files, runs commands and fixes its own errors.",
+        "howItWorks": [
+          "In VS Code or another supported editor, open Copilot Chat and choose Agent.",
+          "Describe the task. Copilot finds the right files and makes a plan.",
+          "It edits code and runs terminal commands, asking you before it runs them.",
+          "It reads test results and errors, and keeps fixing until the task works."
+        ],
+        "plans": "Free (limited) and paid plans."
+      },
+      {
+        "name": "Copilot coding agent",
+        "description": "The coding agent works on GitHub by itself. You give it an issue, and it comes back with a pull request.",
+        "howItWorks": [
+          "On GitHub, assign an issue to Copilot, or ask it from chat.",
+          "It starts a safe cloud environment using GitHub Actions and works on a new branch.",
+          "It writes the code, runs tests, and opens a draft pull request.",
+          "You review it and comment. It updates the code based on your comments."
+        ],
+        "plans": "Pro ($10/month) and higher.",
+        "example": "Assign it an issue like: \"Add input validation to the signup form and show an error if the email is invalid.\""
+      },
+      {
+        "name": "Copilot code review",
+        "description": "Copilot reviews pull requests and leaves comments with suggested fixes.",
+        "howItWorks": [
+          "Request a review from Copilot on a pull request.",
+          "It reads the changes and comments on bugs, unclear code and possible problems.",
+          "You can apply its suggested fixes with one click."
+        ],
+        "plans": "Paid plans. Each review uses part of your monthly AI allowance."
+      }
+    ],
+    "howItWorks": [
+      "GitHub Copilot is made by GitHub, which Microsoft owns. It suggests code as you type and has a chat and agent that understand your project.",
+      "You can choose between several AI models from OpenAI, Anthropic and Google. Bigger models use more of your monthly allowance."
+    ],
+    "platforms": [
+      "VS Code",
+      "Visual Studio",
+      "JetBrains editors",
+      "Xcode",
+      "GitHub website",
+      "GitHub Mobile",
+      "Command line"
+    ],
+    "integrations": [
+      "GitHub issues, pull requests and Actions",
+      "MCP servers for other tools",
+      "Slack, Teams and Jira for starting the coding agent"
+    ],
+    "privacy": [
+      "On personal plans, you can choose in settings whether GitHub may use your code snippets to improve its products.",
+      "Business and Enterprise code is not used for training.",
+      "AI-written code can contain bugs and security holes. Read the changes and test them before you ship."
+    ],
+    "faq": [
+      {
+        "question": "Is GitHub Copilot free?",
+        "answer": "Yes. Copilot Free gives a monthly allowance of completions and chat. Verified students and teachers can get Copilot Pro free."
+      },
+      {
+        "question": "What is the difference between agent mode and the coding agent?",
+        "answer": "Agent mode works in your editor while you watch. The coding agent works on GitHub in the background and gives you a pull request when it's done."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Up to 2,000 code completions per month and limited chat. Free for verified students and teachers.",
@@ -189,6 +328,75 @@
       "There is no free plan. Usage counts against your Claude plan's limits.",
       "Always review changes before you ship them."
     ],
+    "agents": [
+      {
+        "name": "Claude Code agent",
+        "description": "Claude Code itself is an agent. It reads your project, plans, edits files, runs commands and checks its work, in a loop, until the task is done.",
+        "howItWorks": [
+          "Open Claude Code in your project: in the terminal, VS Code, JetBrains, the desktop app or the web.",
+          "Describe the task in plain words.",
+          "Claude explores the code, makes a plan, then edits files and runs commands like tests.",
+          "It asks permission before changing files or running commands, unless you allow them.",
+          "It reads the results, fixes problems, and tells you what it changed."
+        ],
+        "plans": "Included in Claude Pro, Max, Team and Enterprise, or pay per use with an API key.",
+        "example": "Read this project and explain how login works. Then add a \"forgot password\" flow with tests."
+      },
+      {
+        "name": "Subagents",
+        "description": "Subagents are helpers that Claude Code starts for a side job, like searching a big codebase or reviewing code, so the main conversation stays focused.",
+        "howItWorks": [
+          "Claude decides to hand a job to a subagent, or you set up your own subagents with their own instructions.",
+          "The subagent works in its own separate context.",
+          "It returns a short summary to the main agent."
+        ],
+        "plans": "All Claude Code plans."
+      },
+      {
+        "name": "Claude Code on the web",
+        "description": "Run tasks in the cloud from your browser or phone. Claude works on a copy of your GitHub project and can open a pull request.",
+        "howItWorks": [
+          "Connect GitHub and pick a project.",
+          "Describe the task. Claude works in a cloud environment while you do other things.",
+          "Review the changes and create a pull request."
+        ],
+        "plans": "Paid Claude plans."
+      }
+    ],
+    "howItWorks": [
+      "Claude Code connects Anthropic's Claude models to tools: reading and editing files, searching code, and running terminal commands. The model decides which tool to use next, sees the result, and repeats.",
+      "You can teach it about your project with a CLAUDE.md file, and extend it with skills (reusable instructions), hooks (scripts that run at certain moments), plugins and MCP servers that connect other tools."
+    ],
+    "platforms": [
+      "Terminal (Windows, Mac and Linux)",
+      "VS Code",
+      "JetBrains editors",
+      "Claude desktop app",
+      "Web",
+      "Claude mobile app",
+      "Slack"
+    ],
+    "integrations": [
+      "GitHub and GitLab",
+      "MCP servers, for example databases, Sentry, Figma and Notion",
+      "GitHub Actions for automated tasks"
+    ],
+    "privacy": [
+      "Your code is sent to Anthropic to be processed. Whether it's used for training follows your Claude account's privacy setting.",
+      "Team, Enterprise and API use is not used for training.",
+      "Claude Code asks permission before risky actions, and you can control which commands it may run.",
+      "AI-written code can contain bugs and security holes. Read the changes and test them before you ship."
+    ],
+    "faq": [
+      {
+        "question": "Is Claude Code free?",
+        "answer": "No. It's included in paid Claude plans from Pro ($20/month), or you can pay per use with an API key."
+      },
+      {
+        "question": "Do I need to know the terminal?",
+        "answer": "Not anymore. You can use Claude Code in VS Code, in the Claude desktop app or on the web. Basic coding knowledge still helps you check its work."
+      }
+    ],
     "freePlan": false,
     "freePlanDetails": "No free plan. It is included in paid Claude plans.",
     "cheapestPaidPlan": "Included in Claude Pro — $20/month ($17/month billed yearly)",
@@ -254,6 +462,51 @@
       "Agent work uses credits, and big projects can cost more than the plan price.",
       "You still need to check security before real users sign up."
     ],
+    "agents": [
+      {
+        "name": "Replit Agent",
+        "description": "Replit Agent builds a full app from your description, including the database, login and hosting, all in your browser.",
+        "howItWorks": [
+          "Describe the app you want, like \"a booking app for my salon\".",
+          "In Plan mode, the agent suggests features and a plan. You approve or change it.",
+          "In Build mode, it writes the code, sets up a database, runs the app and tests it in a browser.",
+          "It reads its own errors and fixes them.",
+          "When you're happy, publish the app with one click."
+        ],
+        "plans": "Limited on the free plan. Core ($20/month) and Pro get the full agent and more usage.",
+        "example": "Build a simple expense tracker where I can log in, add expenses with a category, and see a monthly chart."
+      }
+    ],
+    "howItWorks": [
+      "Replit is a full coding environment in the cloud. Your app runs on Replit's servers, so you don't need to install anything.",
+      "The agent uses top AI models and has the same tools a developer has: files, a terminal, a database and a browser to test the app. Usage is charged by how much work each request takes."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone and iPad",
+      "Android",
+      "Windows and Mac desktop app"
+    ],
+    "integrations": [
+      "Built-in database and login",
+      "Stripe for payments",
+      "GitHub",
+      "Connectors for apps like Google Sheets, Slack and Notion"
+    ],
+    "privacy": [
+      "Apps on the free plan may be public. Paid plans let you keep projects private.",
+      "Store passwords and API keys in Replit's Secrets, not in your code."
+    ],
+    "faq": [
+      {
+        "question": "Can I build an app on Replit without coding?",
+        "answer": "Yes, for simple apps. The agent writes the code for you. For anything important, have someone check the security and data handling."
+      },
+      {
+        "question": "Why did Replit charge me more than expected?",
+        "answer": "Agent usage is priced by effort, so big or complex requests cost more. Replit asks before paid work starts. Set a spending limit in your account."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Starter plan with limited Agent use and public apps.",
     "cheapestPaidPlan": "Core — $20/month (less billed yearly)",
@@ -316,6 +569,57 @@
       "Every message uses credits. The free plan gives only a few per day.",
       "Complex apps still need a developer to review and maintain."
     ],
+    "agents": [
+      {
+        "name": "Build mode (the Lovable agent)",
+        "description": "Build mode, earlier called Agent mode, is Lovable's default way of working. It explores your project, writes code, searches the web and fixes bugs by itself.",
+        "howItWorks": [
+          "Describe your app or the change you want.",
+          "The agent reads the relevant files and plans the change.",
+          "It writes the code, checks the app's logs and errors, and fixes problems.",
+          "You see a live preview and can keep asking for changes."
+        ],
+        "plans": "Free (a few credits a day) and paid plans. Each request uses credits.",
+        "example": "Make a landing page for my bakery with a menu, prices, photos and a WhatsApp order button."
+      },
+      {
+        "name": "Plan mode",
+        "description": "Plan mode lets you discuss and plan with Lovable before it changes any code.",
+        "howItWorks": [
+          "Switch to Plan and describe your idea.",
+          "Lovable asks questions and writes a plan.",
+          "When you approve, it switches to Build mode and starts building."
+        ],
+        "plans": "Free and paid plans."
+      }
+    ],
+    "howItWorks": [
+      "Lovable writes standard web code (React) for the front of your app and uses Supabase for the database and logins.",
+      "Your code can sync to GitHub, so a developer can take it over later."
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "integrations": [
+      "Supabase for database and login",
+      "GitHub",
+      "Stripe for payments",
+      "Custom domains"
+    ],
+    "privacy": [
+      "Projects on the free plan may be public. Paid plans let you make them private.",
+      "AI-written code can contain bugs and security holes. Read the changes and test them before you ship."
+    ],
+    "faq": [
+      {
+        "question": "Is Lovable good for beginners?",
+        "answer": "Yes. It's one of the easiest ways to build a web app by describing it. You'll still need to test it and be careful with real user data."
+      },
+      {
+        "question": "Do I own the code Lovable writes?",
+        "answer": "Yes. You can sync it to GitHub and host it anywhere."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "5 credits per day, up to 30 per month.",
     "cheapestPaidPlan": "Pro — $25/month (100 credits)",
@@ -374,6 +678,48 @@
       "The free plan has small monthly credits and a daily message limit.",
       "Best with Next.js and React. Other frameworks need more work."
     ],
+    "agents": [
+      {
+        "name": "v0 agent",
+        "description": "v0 is Vercel's building agent. It turns a description or a screenshot into a working web app, and it can work on your existing code too.",
+        "howItWorks": [
+          "Describe what you want, or upload a screenshot or design.",
+          "v0 plans, searches the web if needed, writes the code and runs it in a sandbox that matches real hosting.",
+          "It checks for errors and fixes them, and shows a live preview.",
+          "You can connect GitHub so each session works on its own branch and opens a pull request.",
+          "Publish to Vercel with one click."
+        ],
+        "plans": "Free with monthly credits. Paid plans give more.",
+        "example": "Build a pricing page with 3 plans, a monthly/yearly switch and a FAQ section, in a clean modern style."
+      }
+    ],
+    "howItWorks": [
+      "v0 writes Next.js and React code with the shadcn/ui and Tailwind CSS libraries, which many developers already use.",
+      "Because Vercel makes v0, publishing to Vercel's hosting is built in."
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "integrations": [
+      "Vercel hosting",
+      "GitHub",
+      "Databases like Supabase and Neon",
+      "Figma designs"
+    ],
+    "privacy": [
+      "Check whether your chats are public or private in your v0 settings before you share company designs.",
+      "AI-written code can contain bugs and security holes. Read the changes and test them before you ship."
+    ],
+    "faq": [
+      {
+        "question": "Is v0 only for designers?",
+        "answer": "No. It started as a tool for making UI, but now it builds full apps with databases and APIs."
+      },
+      {
+        "question": "v0 or Lovable?",
+        "answer": "v0 is great if you use Next.js or host on Vercel. Lovable is a bit easier for complete beginners."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "$5 of credits per month, with a daily message limit.",
     "cheapestPaidPlan": "Plus — $30/month",
@@ -384,14 +730,14 @@
   },
   {
     "slug": "windsurf",
-    "name": "Windsurf",
-    "website": "https://windsurf.com",
+    "name": "Devin Desktop (Windsurf)",
+    "website": "https://devin.ai/desktop",
     "affiliateUrl": "",
-    "shortDescription": "An AI code editor with an agent that plans and makes changes across your project.",
-    "bestFor": "Developers who want a Cursor-style AI editor with a capable built-in agent",
+    "shortDescription": "The AI code editor formerly called Windsurf, now part of Devin. Its agent plans and makes changes across your project.",
+    "bestFor": "Developers who want a Cursor-style AI editor with Devin's agent built in",
     "about": [
-      "Windsurf is an AI code editor based on VS Code. Its agent, Cascade, can understand your whole project, plan a change, edit many files and run commands.",
-      "It's a close alternative to Cursor, with a free plan to try it."
+      "Devin Desktop is the AI code editor that used to be called Windsurf. Cognition, the company behind the Devin coding agent, bought Windsurf and renamed it in June 2026. Your settings and extensions carried over.",
+      "It's based on VS Code. Its agent can understand your whole project, plan a change, edit many files and run commands. It's a close alternative to Cursor, with a free plan."
     ],
     "useCases": [
       "Writing new features with an AI agent",
@@ -400,15 +746,16 @@
       "Refactoring code"
     ],
     "features": [
-      "Cascade agent that edits many files",
+      "Devin agent that edits many files",
       "Code completion as you type",
       "Chat about your whole project",
+      "An overview of all your agent sessions",
       "VS Code extensions and settings"
     ],
     "howToUse": [
       {
-        "title": "Download Windsurf",
-        "text": "Install it from windsurf.com for Windows, Mac or Linux."
+        "title": "Download Devin Desktop",
+        "text": "Install it from devin.ai for Windows, Mac or Linux. If you already have Windsurf, it updates by itself."
       },
       {
         "title": "Import your settings",
@@ -419,7 +766,7 @@
         "text": "Open a folder so the AI can read your code."
       },
       {
-        "title": "Ask Cascade",
+        "title": "Ask the agent",
         "text": "Describe a change or a bug. Review each change before accepting it."
       }
     ],
@@ -432,14 +779,66 @@
       "The free plan has daily and weekly usage limits.",
       "AI-written code can contain bugs, so always review and test it."
     ],
+    "agents": [
+      {
+        "name": "Devin (local agent)",
+        "description": "The agent inside Devin Desktop. It replaced Windsurf's older agent, Cascade, in 2026.",
+        "howItWorks": [
+          "Open the agent panel and describe the task.",
+          "It reads your project, plans the change, edits files and runs commands.",
+          "You review the changes. You can follow several agent sessions on one board."
+        ],
+        "plans": "Free (limited) and paid plans."
+      },
+      {
+        "name": "Devin in the cloud",
+        "description": "Cognition's cloud agent, Devin, can take bigger tasks and work on its own computer in the cloud, then open a pull request.",
+        "howItWorks": [
+          "Give Devin a task from the editor, the web or Slack.",
+          "It works in its own cloud environment with an editor, terminal and browser.",
+          "It opens a pull request and reports back."
+        ],
+        "plans": "Paid Devin plans. Check devin.ai for limits."
+      }
+    ],
+    "howItWorks": [
+      "The editor uses AI models from Anthropic, OpenAI and Google, plus Cognition's own fast SWE models.",
+      "It indexes your project so the agent can find the right code, and it remembers your preferences between sessions."
+    ],
+    "platforms": [
+      "Windows",
+      "Mac",
+      "Linux",
+      "Plugins for JetBrains editors"
+    ],
+    "integrations": [
+      "GitHub",
+      "VS Code extensions",
+      "MCP servers",
+      "Slack (for cloud Devin)"
+    ],
+    "privacy": [
+      "Teams and Enterprise plans offer zero data retention options.",
+      "AI-written code can contain bugs and security holes. Read the changes and test them before you ship."
+    ],
+    "faq": [
+      {
+        "question": "What happened to Windsurf?",
+        "answer": "Cognition, maker of the Devin agent, bought Windsurf and renamed the editor Devin Desktop in June 2026. windsurf.com now goes to devin.ai."
+      },
+      {
+        "question": "Is Devin Desktop free?",
+        "answer": "Yes, there's a free plan with limited usage. Pro costs about $20/month."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Free plan with limited daily and weekly AI usage.",
     "cheapestPaidPlan": "Pro — about $20/month",
     "otherPlans": [
       "Max — about $200/month",
-      "Teams — about $40/user/month"
+      "Teams — check devin.ai for the current price"
     ],
-    "pricingNote": "US prices. Windsurf changed its plans in March 2026; people who subscribed earlier may pay less. Check windsurf.com.",
+    "pricingNote": "US prices. Windsurf changed its plans in March 2026 and was renamed Devin Desktop in June 2026; people who subscribed earlier may pay less. Check devin.ai.",
     "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
@@ -497,6 +896,45 @@
     "limitations": [
       "Big or complex apps use tokens quickly.",
       "Have a developer check apps that handle payments or private data."
+    ],
+    "agents": [
+      {
+        "name": "Bolt agent",
+        "description": "Bolt's agent builds and runs a full web app from your description, right in your browser tab.",
+        "howItWorks": [
+          "Describe your app.",
+          "The agent writes the code, installs packages and runs the app in your browser, with no setup.",
+          "It reads errors and fixes them. You see a live preview and keep asking for changes.",
+          "Publish it with one click, with a database and hosting included."
+        ],
+        "plans": "Free with a monthly token allowance. Paid plans give more tokens.",
+        "example": "Build a to-do app with categories, due dates and a dark mode."
+      }
+    ],
+    "howItWorks": [
+      "Bolt is made by StackBlitz. It runs a full development environment inside your browser using a technology called WebContainers, so the app actually runs while you build it.",
+      "Each message uses tokens. Bigger projects use more tokens per message."
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "integrations": [
+      "Built-in database and hosting",
+      "Supabase",
+      "Netlify",
+      "GitHub",
+      "Stripe",
+      "Figma designs"
+    ],
+    "privacy": [
+      "AI-written code can contain bugs and security holes. Read the changes and test them before you ship.",
+      "Don't put API keys or passwords directly in your prompts or code."
+    ],
+    "faq": [
+      {
+        "question": "Why does Bolt use so many tokens?",
+        "answer": "Each message sends your project to the AI. As the project grows, every message costs more. Plan your requests and make several changes in one message."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "1 million tokens a month, with a daily limit.",

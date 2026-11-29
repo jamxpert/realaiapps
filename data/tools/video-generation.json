@@ -53,6 +53,25 @@
       "Free generations are slower and may have a watermark.",
       "Hands, text and fast action can still look wrong."
     ],
+    "howItWorks": [
+      "Kling is made by Kuaishou, a Chinese tech company. Its video model learned from huge amounts of video, so it can create realistic movement from a text prompt or a photo.",
+      "You can set the first and last frame, add sound, and extend clips."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android",
+      "API for developers"
+    ],
+    "privacy": [
+      "Only use a real person's face or voice with their clear permission. Deepfakes can be illegal and are removed by platforms."
+    ],
+    "faq": [
+      {
+        "question": "How long are Kling videos?",
+        "answer": "Usually 5 or 10 seconds per clip. You can extend clips or join several in an editor."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Free daily credits, with slower generation.",
     "cheapestPaidPlan": "Standard — about $10/month (660 credits)",
@@ -109,6 +128,28 @@
     "limitations": [
       "Credits go quickly: the Standard plan gives under a minute of the top model.",
       "Plan credits expire each month."
+    ],
+    "howItWorks": [
+      "Runway makes video with its own Gen models, from text, images or other videos.",
+      "Its video-to-video tools can change an existing clip: replace objects, change the lighting or style, or show the scene from a new angle."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "API for developers"
+    ],
+    "integrations": [
+      "Export to video editors like Premiere and DaVinci Resolve",
+      "Adobe Firefly (partner models)"
+    ],
+    "privacy": [
+      "Only use a real person's face or voice with their clear permission. Deepfakes can be illegal and are removed by platforms."
+    ],
+    "faq": [
+      {
+        "question": "Is Runway good for beginners?",
+        "answer": "It's easy to start, but its many controls are made for filmmakers. For quick clips, Kling or Pika may be simpler."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "A one-time pack of free credits.",
@@ -171,6 +212,45 @@
       "Free videos are short and limited in number.",
       "Avatars can still look slightly unnatural in long videos."
     ],
+    "agents": [
+      {
+        "name": "Video Agent",
+        "description": "HeyGen's Video Agent makes a full draft video from a prompt, a script, a link or your files, with an avatar, voice-over, captions and extra footage.",
+        "howItWorks": [
+          "Give it a prompt, script, web page or document.",
+          "It writes or tidies the script and chooses an avatar and voice.",
+          "It adds captions, B-roll footage and transitions.",
+          "You get a first draft to edit and improve."
+        ],
+        "plans": "Free (limited) and paid plans.",
+        "example": "Make a 60-second video explaining our new delivery service, with a friendly female presenter and captions."
+      }
+    ],
+    "howItWorks": [
+      "HeyGen creates talking avatars: a realistic AI person, or a digital copy of you, that reads your script with matching lip movements.",
+      "Its translation feature dubs your own videos into other languages and changes your lip movements to match."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android",
+      "API for developers"
+    ],
+    "integrations": [
+      "Canva app",
+      "Zapier",
+      "ChatGPT, Claude and Cursor (through MCP)"
+    ],
+    "privacy": [
+      "Only use a real person's face or voice with their clear permission. Deepfakes can be illegal and are removed by platforms.",
+      "To make an avatar of yourself, HeyGen asks you to record a consent video."
+    ],
+    "faq": [
+      {
+        "question": "Can HeyGen translate my video into Urdu?",
+        "answer": "HeyGen's translation supports many languages. Check its language list for Urdu, and review the result with a native speaker."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Up to 3 short videos per month.",
     "cheapestPaidPlan": "Creator — $29/month ($24/month yearly)",
@@ -227,6 +307,28 @@
     "limitations": [
       "Video minutes are limited each month and don't roll over.",
       "Better for business videos than for entertainment."
+    ],
+    "howItWorks": [
+      "Synthesia makes videos where AI presenters read your script, in 140+ languages. It's built for companies making training, onboarding and how-to videos.",
+      "You build a video like slides: add scenes, text, images and a presenter. Its newer avatars can move their whole body and use gestures."
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "integrations": [
+      "PowerPoint import",
+      "Learning platforms (LMS) through SCORM export",
+      "API for developers"
+    ],
+    "privacy": [
+      "Only use a real person's face or voice with their clear permission. Deepfakes can be illegal and are removed by platforms.",
+      "Synthesia has strict rules and checks on what avatars may say."
+    ],
+    "faq": [
+      {
+        "question": "Synthesia or HeyGen?",
+        "answer": "Synthesia is better for company training and teams. HeyGen is more flexible for marketing and social media videos."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "A free plan with a few minutes of video. Check the website for limits.",
@@ -285,6 +387,23 @@
     "limitations": [
       "Clips are short, a few seconds each.",
       "Free videos have a watermark and limited credits."
+    ],
+    "howItWorks": [
+      "Pika makes short video clips from text or images with its own video models.",
+      "It has fun effects, like making objects melt, squish or explode, and tools to add or swap things in a video."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone"
+    ],
+    "privacy": [
+      "Only use a real person's face or voice with their clear permission. Deepfakes can be illegal and are removed by platforms."
+    ],
+    "faq": [
+      {
+        "question": "Is Pika free?",
+        "answer": "Pika has a free plan with limited credits. Paid plans give more credits and better quality."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Limited free credits; videos have a watermark.",
@@ -347,6 +466,27 @@
     "limitations": [
       "Clips are short; longer videos need several clips joined together.",
       "Credits run out quickly at higher quality."
+    ],
+    "howItWorks": [
+      "Luma makes videos and images with its own models, called Ray (video) and Photon (images), in its Dream Machine app.",
+      "It's known for smooth, realistic camera movement and quick results."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "API for developers"
+    ],
+    "integrations": [
+      "Adobe Firefly (partner models)"
+    ],
+    "privacy": [
+      "Only use a real person's face or voice with their clear permission. Deepfakes can be illegal and are removed by platforms."
+    ],
+    "faq": [
+      {
+        "question": "What is Dream Machine?",
+        "answer": "Dream Machine is Luma's app where you make videos and images by describing them."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Limited free use to try it; check the website for current limits.",

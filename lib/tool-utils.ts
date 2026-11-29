@@ -5,6 +5,7 @@ import type { Tool } from "./tools";
 /** Each category has its own file: data/tools/<category>.json. */
 export const categories = [
   "chatbot",
+  "agents",
   "writing",
   "coding",
   "prompting",
@@ -35,6 +36,7 @@ interface CategoryInfo {
 /** One entry per category, in the order they are shown. */
 export const categoryInfo: Record<Category, CategoryInfo> = {
   chatbot: { label: "Chatbot", job: "Ask questions and get help with anything", topPick: "chatgpt" },
+  agents: { label: "AI agents", job: "Hand off whole tasks to an agent", topPick: "manus" },
   writing: { label: "Writing", job: "Write, rewrite and fix grammar", topPick: "claude" },
   coding: { label: "Coding", job: "Write code or build an app", topPick: "cursor" },
   prompting: { label: "Prompting", job: "Write, test and improve prompts", topPick: "google-ai-studio" },

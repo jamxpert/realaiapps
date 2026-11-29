@@ -48,6 +48,57 @@
       "Full AI features need the Business plan.",
       "It can feel slow with very large workspaces."
     ],
+    "agents": [
+      {
+        "name": "Notion Agent",
+        "description": "Notion's built-in AI agent can do multi-step work in your workspace: create and edit pages, build databases, and find information across Notion and connected apps.",
+        "howItWorks": [
+          "Open Notion AI and describe what you want, like \"make a project tracker for our website launch with tasks for each team\".",
+          "The agent plans the work and creates or edits pages and databases.",
+          "It can search your workspace and connected apps like Slack, Google Drive and email.",
+          "You review the changes. You can undo them if needed."
+        ],
+        "plans": "Full use on Business and Enterprise. Free and Plus get a limited trial."
+      },
+      {
+        "name": "Custom Agents",
+        "description": "Custom Agents are AI teammates for a team. They do repeat jobs by themselves, like answering common questions or writing a weekly report.",
+        "howItWorks": [
+          "Describe the agent's job in plain words, and Notion builds it.",
+          "Choose what starts it: a schedule, a Slack message, an email, or a change in a database.",
+          "It works using your Notion pages and connected apps, and posts or saves the result."
+        ],
+        "plans": "Business and Enterprise. Since May 2026 they use Notion Credits, bought separately.",
+        "example": "Every Friday, read this week's meeting notes and write a summary of decisions and open tasks in the Team Updates page."
+      }
+    ],
+    "howItWorks": [
+      "Notion is a workspace for notes, documents, wikis and databases. Notion AI uses models from companies like OpenAI and Anthropic to write, summarise and find information in your pages."
+    ],
+    "platforms": [
+      "Web",
+      "Windows",
+      "Mac",
+      "iPhone and iPad",
+      "Android",
+      "Notion Mail and Notion Calendar"
+    ],
+    "integrations": [
+      "Slack",
+      "Google Drive, Gmail and Google Calendar",
+      "Microsoft Teams, SharePoint and OneDrive",
+      "GitHub, Jira and Linear"
+    ],
+    "privacy": [
+      "Notion says it doesn't use your workspace data to train AI models, and its AI providers don't either.",
+      "Agents can only see pages and apps you give them access to."
+    ],
+    "faq": [
+      {
+        "question": "Is Notion AI free?",
+        "answer": "Free and Plus plans get a limited trial of Notion AI. Full Notion AI is on the Business plan and above."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "AI features only as a trial.",
     "cheapestPaidPlan": "Full AI on Business — $20/member/month yearly",
@@ -109,6 +160,48 @@
       "So many features can feel overwhelming.",
       "The AI costs extra on top of the plan."
     ],
+    "agents": [
+      {
+        "name": "Super Agents",
+        "description": "Super Agents are ClickUp's AI teammates. You can @mention them, assign them tasks, or let them run on a schedule.",
+        "howItWorks": [
+          "Pick a ready-made agent or describe one, like \"a project manager that posts a daily status update\".",
+          "Assign it a task, @mention it in a comment, or set a trigger such as a schedule or a status change.",
+          "It works using your tasks, docs and chats in ClickUp.",
+          "Everything it does is shown in the activity log, so you can check it."
+        ],
+        "plans": "Paid ClickUp plans with ClickUp AI. Check clickup.com for current AI pricing."
+      }
+    ],
+    "howItWorks": [
+      "ClickUp is a project management app for tasks, docs, chat and goals. ClickUp Brain is its AI: it answers questions about your work, writes updates and summaries, and runs agents.",
+      "Brain chooses an AI model for each job automatically and remembers context about your work."
+    ],
+    "platforms": [
+      "Web",
+      "Windows",
+      "Mac",
+      "Linux",
+      "iPhone and iPad",
+      "Android"
+    ],
+    "integrations": [
+      "Slack and Microsoft Teams",
+      "Google Drive and Calendar",
+      "GitHub and GitLab",
+      "Zoom",
+      "Zapier and Make"
+    ],
+    "privacy": [
+      "ClickUp says its AI providers don't train on your data.",
+      "Agents can act on tasks, so check their permissions before turning them on."
+    ],
+    "faq": [
+      {
+        "question": "Is ClickUp AI included in the free plan?",
+        "answer": "The free plan includes a small trial. Full ClickUp AI is part of paid plans or a paid add-on; the pricing changed several times in 2026."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Free forever plan for personal use and small teams, with storage limits.",
     "cheapestPaidPlan": "Unlimited — about $7/user/month",
@@ -169,6 +262,45 @@
     "limitations": [
       "There's no free plan, only a trial.",
       "Expensive compared with simple to-do apps."
+    ],
+    "agents": [
+      {
+        "name": "AI Employees",
+        "description": "Motion's AI Employees are ready-made agents for common jobs, like an executive assistant, a project manager or a sales rep. They work inside Motion with your tasks, meetings and docs.",
+        "howItWorks": [
+          "Pick an AI Employee from a template, or describe one in plain words.",
+          "Connect the apps it needs, like Gmail, Outlook or your CRM. You approve each connection.",
+          "Give it work, or let it work from your meetings, tasks and notes.",
+          "It creates tasks, writes drafts and updates projects, and you review the results."
+        ],
+        "plans": "Higher-priced plans. Agent actions may use extra credits. In beta."
+      }
+    ],
+    "howItWorks": [
+      "Motion's AI calendar plans your day. You add tasks with a deadline, priority and length, and Motion fits them around your meetings.",
+      "When something changes, like a new meeting, it moves your tasks again automatically."
+    ],
+    "platforms": [
+      "Web",
+      "Windows",
+      "Mac",
+      "iPhone and iPad",
+      "Android"
+    ],
+    "integrations": [
+      "Google Calendar and Outlook Calendar",
+      "Gmail and Outlook",
+      "Zoom, Google Meet and Teams",
+      "HubSpot and Salesforce"
+    ],
+    "privacy": [
+      "Motion reads your calendar and tasks to plan your day. Only connect the calendars you need."
+    ],
+    "faq": [
+      {
+        "question": "Does Motion have a free plan?",
+        "answer": "No. Motion has a free trial, then paid plans."
+      }
     ],
     "freePlan": false,
     "freePlanDetails": "No free plan; a free trial is available.",

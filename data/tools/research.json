@@ -49,6 +49,74 @@
       "It can still misread a source. Check the links.",
       "The free plan gives only a few Pro searches per day."
     ],
+    "agents": [
+      {
+        "name": "Comet Assistant",
+        "description": "Comet is Perplexity's free web browser. Its built-in assistant can read the page you're on and do tasks on websites for you.",
+        "howItWorks": [
+          "Download Comet and use it like a normal browser.",
+          "Open the assistant and ask it about the page, or give it a task like \"find me a cheaper flight on these dates\".",
+          "It opens pages, clicks and fills forms in your browser, and asks before important actions like paying."
+        ],
+        "plans": "The browser is free. Sources disagree on how much agent use the free plan includes; paid plans get more."
+      },
+      {
+        "name": "Research",
+        "description": "Research (also called Deep Research) runs many searches and reads many sources, then writes a full report.",
+        "howItWorks": [
+          "Choose Research and ask your question.",
+          "Perplexity searches again and again, reading sources and following leads.",
+          "It writes a report with numbered citations."
+        ],
+        "plans": "Free with limits, more on Pro and Max."
+      },
+      {
+        "name": "Labs",
+        "description": "Labs builds bigger things from your request, like reports with charts, spreadsheets, dashboards and simple web apps.",
+        "howItWorks": [
+          "Choose Labs and describe what you want to make.",
+          "It researches, writes code and creates the files, which can take several minutes.",
+          "You get the finished project in an Assets tab."
+        ],
+        "plans": "Pro and Max."
+      }
+    ],
+    "howItWorks": [
+      "Perplexity is an answer engine. For each question it searches the web, reads the best results, and uses AI models to write an answer with numbered sources you can click.",
+      "Paid users can choose which AI model writes the answer, including models from OpenAI, Anthropic and Google, as well as Perplexity's own."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone and iPad",
+      "Android",
+      "Windows",
+      "Mac",
+      "Comet browser",
+      "API for developers"
+    ],
+    "integrations": [
+      "Gmail and Google Calendar (for Comet tasks)",
+      "Google Drive and other file connectors on paid plans",
+      "Upload PDFs and images to ask about them"
+    ],
+    "privacy": [
+      "You can stop your data from being used to train models by turning off \"AI data retention\" in settings.",
+      "Incognito mode doesn't save your searches."
+    ],
+    "faq": [
+      {
+        "question": "Is Perplexity free?",
+        "answer": "Yes. Quick searches are free and unlimited, with a limited number of advanced searches. Pro costs $20/month."
+      },
+      {
+        "question": "Is Perplexity better than Google?",
+        "answer": "For questions, often yes: it gives a direct answer with sources. For finding a specific website, shop or map, Google is still faster."
+      },
+      {
+        "question": "Can I trust Perplexity's sources?",
+        "answer": "It shows where each fact came from, which makes checking easy. Sometimes it misreads a source, so open the link for important facts."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "A few Pro searches per day.",
     "cheapestPaidPlan": "Pro — $20/month",
@@ -114,6 +182,49 @@
       "The free plan has daily limits on chats and audio overviews.",
       "It doesn't search the web unless you add sources."
     ],
+    "agents": [
+      {
+        "name": "Deep Research",
+        "description": "NotebookLM's Deep Research searches the web on a topic and brings back a report and the sources it found, ready to add to your notebook.",
+        "howItWorks": [
+          "In a notebook, choose to discover sources and pick Deep Research.",
+          "Describe your topic. It searches and reads many websites.",
+          "It writes a report and lists the sources. Add them to your notebook with one click.",
+          "Then ask questions, or make an audio or video overview from them."
+        ],
+        "plans": "Free with limits, more on paid Google AI plans."
+      }
+    ],
+    "howItWorks": [
+      "NotebookLM is Google's research and study tool. You add your own sources: PDFs, Google Docs, websites, YouTube videos or notes.",
+      "Its answers come only from your sources, with numbered citations that show the exact passage. That makes it much less likely to invent things than a normal chatbot.",
+      "It can also turn your sources into Audio Overviews (a podcast-style talk), Video Overviews, mind maps, flashcards, quizzes and reports."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone and iPad",
+      "Android"
+    ],
+    "integrations": [
+      "Google Drive, Docs and Slides",
+      "YouTube videos",
+      "Websites and PDFs",
+      "Gemini app"
+    ],
+    "privacy": [
+      "Google says it does not use your NotebookLM sources or chats to train its models.",
+      "Notebooks are private unless you share them."
+    ],
+    "faq": [
+      {
+        "question": "Is NotebookLM free?",
+        "answer": "Yes. It's free with a Google account. Paid Google AI plans give higher limits."
+      },
+      {
+        "question": "Can NotebookLM make a podcast from my notes?",
+        "answer": "Yes. Audio Overviews turn your sources into a conversation between two AI hosts. You can choose the length and style, and it works in many languages."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "100 notebooks, 50 sources each, with daily limits.",
     "cheapestPaidPlan": "Higher limits with Google AI Plus — $4.99/month",
@@ -173,6 +284,41 @@
     "limitations": [
       "Only research papers, so it is not for news or general questions.",
       "Always read the paper before citing it."
+    ],
+    "agents": [
+      {
+        "name": "Deep Search",
+        "description": "Deep Search is Consensus's research agent. It runs many searches across scientific papers and writes a literature review with citations.",
+        "howItWorks": [
+          "Ask a research question and choose Deep Search.",
+          "It plans searches, reads hundreds of paper abstracts and picks the most relevant studies.",
+          "It writes a structured report, shows where studies agree or disagree, and points out research gaps."
+        ],
+        "plans": "A few on the free plan, more on Pro."
+      }
+    ],
+    "howItWorks": [
+      "Consensus searches over 200 million scientific papers. Its AI reads the papers and writes answers with links to each study.",
+      "The Consensus Meter shows how many studies say yes, no or possibly to a yes/no question."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android"
+    ],
+    "integrations": [
+      "Zotero and other reference managers (export)",
+      "ChatGPT (Consensus GPT)",
+      "API and MCP for other AI tools"
+    ],
+    "privacy": [
+      "Your searches are processed by AI providers. Don't enter private patient data."
+    ],
+    "faq": [
+      {
+        "question": "Can I cite Consensus in my paper?",
+        "answer": "Cite the original papers, not Consensus. Open each study and read it before you use it."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Free searches with a limited number of Pro features.",
@@ -235,6 +381,50 @@
       "Mainly for academic research.",
       "Free use is limited."
     ],
+    "agents": [
+      {
+        "name": "Research Agent",
+        "description": "Elicit's Research Agent finds papers, pulls out data and writes reports. Since late 2026, Elicit's main features work as skills of this agent.",
+        "howItWorks": [
+          "Describe your research question.",
+          "The agent searches scientific papers, screens them and picks the relevant ones.",
+          "It extracts data into a table, like sample size, method and results, with quotes from each paper.",
+          "It writes a report. You can check every value against the paper."
+        ],
+        "plans": "Limited on the free plan, more on paid plans."
+      },
+      {
+        "name": "Routines",
+        "description": "Routines keep watching a topic and tell you when new research appears.",
+        "howItWorks": [
+          "Save a research question as a Routine.",
+          "Elicit checks for new papers on a schedule.",
+          "It sends you an update with what's new."
+        ],
+        "plans": "Paid plans."
+      }
+    ],
+    "howItWorks": [
+      "Elicit uses AI models to search and read scientific papers. It's built for literature reviews, including systematic reviews.",
+      "It shows the sentence each answer came from, so you can check it."
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "integrations": [
+      "Zotero",
+      "Upload your own PDFs",
+      "API and MCP server for other AI tools"
+    ],
+    "privacy": [
+      "Uploaded papers stay private to your account."
+    ],
+    "faq": [
+      {
+        "question": "Elicit or Consensus?",
+        "answer": "Consensus is quicker and cheaper for answering a question. Elicit is better for structured literature reviews and pulling data from many papers."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Free searches with limits on extraction and reports.",
     "cheapestPaidPlan": "Plus — about $12/month",
@@ -291,6 +481,40 @@
     "limitations": [
       "Explanations can miss details; check important points in the paper.",
       "The free plan has daily limits."
+    ],
+    "agents": [
+      {
+        "name": "SciSpace Agent",
+        "description": "SciSpace Agent does research tasks for you, using a large set of specialised tools for searching, reading, writing and data work.",
+        "howItWorks": [
+          "Describe the task, like \"find recent papers on solar panel efficiency and make a table of their results\".",
+          "The agent picks the right tools and plans the steps.",
+          "It searches papers, reads them and creates tables, summaries or drafts.",
+          "You get the result with citations to check."
+        ],
+        "plans": "Free with monthly agent credits, more on Premium."
+      }
+    ],
+    "howItWorks": [
+      "SciSpace has a large database of scientific papers. Its AI can explain a paper in simple words, answer questions about a PDF, and help with literature reviews and writing."
+    ],
+    "platforms": [
+      "Web",
+      "Chrome extension"
+    ],
+    "integrations": [
+      "Upload your own PDFs",
+      "Zotero",
+      "Export to Word and reference managers"
+    ],
+    "privacy": [
+      "Uploaded papers stay in your account. Don't upload confidential documents unless your plan allows it."
+    ],
+    "faq": [
+      {
+        "question": "What is SciSpace's Chat with PDF?",
+        "answer": "Upload a research paper and ask questions about it. SciSpace answers using the paper and shows where each answer came from."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Free with daily limits.",

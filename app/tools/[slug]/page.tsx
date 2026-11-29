@@ -7,6 +7,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Container } from "@/components/Container";
 import { PricingTable } from "@/components/PricingTable";
 import { ToolCard } from "@/components/ToolCard";
+import { FAQ } from "@/components/mdx/FAQ";
 import { ToolLinkButton } from "@/components/ToolLinkButton";
 import { getArticlesForTool, typeConfig } from "@/lib/content";
 import { formatDate } from "@/lib/format";
@@ -84,6 +85,18 @@ export default async function ToolPage({ params }: Props) {
     operatingSystem: "Web",
     ...(tool.freePlan ? { offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } } : {}),
   };
+  const schemas: JsonLdObject[] = [breadcrumbSchema(crumbs, path), app];
+  if (tool.faq.length > 0) {
+    schemas.push({
+      "@type": "FAQPage",
+      "@id": `${absoluteUrl(path)}#faq`,
+      mainEntity: tool.faq.map((f) => ({
+        "@type": "Question",
+        name: f.question,
+        acceptedAnswer: { "@type": "Answer", text: f.answer },
+      })),
+    });
+  }
 
   const facts: [string, string][] = [
     ["Category", categoryLabels[tool.category]],
@@ -92,19 +105,24 @@ export default async function ToolPage({ params }: Props) {
     ["Our rating", tool.rating !== undefined ? `${tool.rating}/10` : "Not reviewed yet"],
   ];
 
-  const contents: [string, string][] = [
-    ["about", `What is ${tool.name}?`],
-    ["uses", "What you can use it for"],
-    ["how-to", "How to use it"],
-    ["tips", "Tips"],
-    ["limits", "Limits"],
-    ["pricing", "Pricing"],
-    ...(alternatives.length > 0 ? ([["alternatives", "Alternatives"]] as [string, string][]) : []),
+  const contents: [string, string, boolean][] = [
+    ["about", `What is ${tool.name}?`, true],
+    ["how-it-works", "How it works", tool.howItWorks !== undefined],
+    ["uses", "What you can use it for", true],
+    ["agents", "AI agents", tool.agents.length > 0],
+    ["how-to", "How to use it", true],
+    ["tips", "Tips", true],
+    ["limits", "Limits", true],
+    ["pricing", "Pricing", true],
+    ["platforms", "Where it works", tool.platforms !== undefined || tool.integrations !== undefined],
+    ["privacy", "Privacy", tool.privacy !== undefined],
+    ["faq", "FAQ", tool.faq.length > 0],
+    ["alternatives", "Alternatives", alternatives.length > 0],
   ];
 
   return (
     <Container className="max-w-3xl py-10">
-      <JsonLd data={[breadcrumbSchema(crumbs, path), app]} />
+      <JsonLd data={schemas} />
       <Breadcrumbs items={crumbs} />
       <h1 className="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">{tool.name}</h1>
       <p className="mt-3 text-lg text-muted">{tool.shortDescription}</p>
@@ -148,7 +166,7 @@ export default async function ToolPage({ params }: Props) {
 
       <nav aria-label="On this page" className="mt-8 border-y border-line py-3">
         <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
-          {contents.map(([id, label]) => (
+          {contents.filter(([, , shown]) => shown).map(([id, label]) => (
             <li key={id}>
               <a href={`#${id}`} className="text-muted hover:text-accent hover:underline">
                 {label}
@@ -166,6 +184,16 @@ export default async function ToolPage({ params }: Props) {
         ))}
       </Section>
 
+      {tool.howItWorks && (
+        <Section id="how-it-works" title={`How ${tool.name} works`}>
+          {tool.howItWorks.map((paragraph) => (
+            <p key={paragraph} className="mt-4">
+              {paragraph}
+            </p>
+          ))}
+        </Section>
+      )}
+
       <Section id="uses" title="What you can use it for">
         <BulletList items={tool.useCases} />
       </Section>
@@ -173,6 +201,45 @@ export default async function ToolPage({ params }: Props) {
       <Section id="features" title="Main features">
         <BulletList items={tool.features} />
       </Section>
+
+      {tool.agents.length > 0 && (
+        <Section id="agents" title={`AI agents in ${tool.name}`}>
+          <p className="mt-4">
+            A normal chatbot answers one message at a time. An <strong>AI agent</strong> takes a goal, plans the
+            steps, uses tools like a browser, files or your apps, and keeps working until the task is done. You
+            check the result at the end, and sometimes approve important steps along the way.
+          </p>
+          <p className="mt-3 text-sm text-muted">
+            Agent features change quickly. Check the tool&apos;s website for what your plan includes today.
+          </p>
+          <div className="mt-6 space-y-5">
+            {tool.agents.map((agent) => (
+              <article key={agent.name} className="rounded-2xl border border-line p-5">
+                <h3 className="text-xl font-bold">{agent.name}</h3>
+                <p className="mt-2">{agent.description}</p>
+                <p className="mt-4 font-semibold">How it works</p>
+                <ol className="mt-2 list-decimal space-y-1.5 pl-5 marker:font-semibold marker:text-accent">
+                  {agent.howItWorks.map((step) => (
+                    <li key={step} className="pl-1">
+                      {step}
+                    </li>
+                  ))}
+                </ol>
+                <p className="mt-4 text-sm text-muted">
+                  <span className="font-semibold text-fg">Available on: </span>
+                  {agent.plans}
+                </p>
+                {agent.example && (
+                  <p className="mt-3 rounded-xl bg-surface p-3 text-sm">
+                    <span className="font-semibold">Try asking: </span>
+                    <span className="font-mono break-words">{agent.example}</span>
+                  </p>
+                )}
+              </article>
+            ))}
+          </div>
+        </Section>
+      )}
 
       <Section id="how-to" title={`How to use ${tool.name}, step by step`}>
         <ol className="mt-4 space-y-4">
@@ -217,6 +284,39 @@ export default async function ToolPage({ params }: Props) {
         <PricingTable tool={tool} />
       </Section>
 
+      {(tool.platforms || tool.integrations) && (
+        <Section id="platforms" title={`Where ${tool.name} works`}>
+          {tool.platforms && (
+            <>
+              <h3 className="mt-4 font-bold">Apps and devices</h3>
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {tool.platforms.map((platform) => (
+                  <li key={platform} className="rounded-full border border-line bg-surface px-3 py-1 text-sm">
+                    {platform}
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          {tool.integrations && (
+            <>
+              <h3 className="mt-6 font-bold">Works with</h3>
+              <BulletList items={tool.integrations} />
+            </>
+          )}
+        </Section>
+      )}
+
+      {tool.privacy && (
+        <Section id="privacy" title="Your data and privacy">
+          <BulletList items={tool.privacy} />
+          <p className="mt-4 text-sm text-muted">
+            Privacy settings change often. Check the tool&apos;s own privacy page before you share anything
+            private.
+          </p>
+        </Section>
+      )}
+
       <Section id="details" title="Details">
         <dl className="mt-4 divide-y divide-line rounded-2xl border border-line">
           {facts.map(([label, value]) => (
@@ -227,6 +327,12 @@ export default async function ToolPage({ params }: Props) {
           ))}
         </dl>
       </Section>
+
+      {tool.faq.length > 0 && (
+        <Section id="faq" title={`${tool.name} FAQ`}>
+          <FAQ items={tool.faq} />
+        </Section>
+      )}
 
       {alternatives.length > 0 && (
         <Section id="alternatives" title={`Alternatives to ${tool.name}`}>

@@ -54,6 +54,50 @@
       "Many AI features and premium templates need Canva Pro.",
       "Popular templates are used by many people, so change them to stand out."
     ],
+    "agents": [
+      {
+        "name": "Canva AI",
+        "description": "Canva AI, upgraded to Canva AI 2.0 in 2026, is an assistant that can plan a design task and use Canva's own tools to make several options for you.",
+        "howItWorks": [
+          "Open Canva AI and describe what you need, like \"5 Instagram posts for my bakery's Eid sale\".",
+          "It plans the task and uses Canva's design, writing and image tools.",
+          "It gives you several designs to choose from and edit.",
+          "You can schedule recurring jobs, like weekly social posts. It makes drafts for you to review before posting."
+        ],
+        "plans": "Basic features on free, more on paid plans. Some parts launched as a preview.",
+        "example": "Make a one-page flyer for a free coding workshop on Saturday at 3pm, in blue and white."
+      }
+    ],
+    "howItWorks": [
+      "Canva is an online design tool with thousands of templates. You change the text, photos and colours by dragging and clicking.",
+      "Its AI tools write text, make images, remove backgrounds, resize designs and turn documents into presentations."
+    ],
+    "platforms": [
+      "Web",
+      "Windows",
+      "Mac",
+      "iPhone and iPad",
+      "Android"
+    ],
+    "integrations": [
+      "Google Drive, Gmail and Google Calendar",
+      "Slack, Notion and Zoom",
+      "Instagram, Facebook and other social networks for posting",
+      "ChatGPT and Claude (Canva app/connector)"
+    ],
+    "privacy": [
+      "You can choose in settings whether Canva may use your content to improve its AI."
+    ],
+    "faq": [
+      {
+        "question": "Is Canva free?",
+        "answer": "Yes. The free plan has many templates and some AI tools. Pro costs $18/month and adds premium content and more AI."
+      },
+      {
+        "question": "Can I use Canva for my business logo?",
+        "answer": "Be careful. You can't trademark a logo made only from Canva's stock templates and elements. Design your own from scratch if you need a trademark."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "20 AI uses per month.",
     "cheapestPaidPlan": "Pro — $18/month or $144/year",
@@ -111,6 +155,29 @@
       "The free plan has a limited number of AI uses.",
       "Fewer templates and controls than Canva."
     ],
+    "howItWorks": [
+      "Microsoft Designer uses OpenAI's image models and Microsoft's tools to make images, social posts, invitations and stickers from a description.",
+      "It's built into Copilot and Microsoft 365, so you can also use it from Word and PowerPoint."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android",
+      "Inside Copilot and Microsoft 365 apps"
+    ],
+    "integrations": [
+      "Microsoft Copilot",
+      "Word, PowerPoint and Edge"
+    ],
+    "privacy": [
+      "Images are labelled with Content Credentials to show they were made with AI."
+    ],
+    "faq": [
+      {
+        "question": "Is Microsoft Designer free?",
+        "answer": "Yes, with a monthly limit of AI uses. Microsoft 365 plans give more."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Free with a Microsoft account, with limited AI uses.",
     "cheapestPaidPlan": "More AI uses with Microsoft 365 Personal — $9.99/month",
@@ -167,6 +234,27 @@
     "limitations": [
       "Free downloads are low resolution.",
       "Full-quality downloads cost credits."
+    ],
+    "howItWorks": [
+      "remove.bg uses an AI model trained to find the main subject of a photo, like a person, product or animal, and cut away everything else in about five seconds."
+    ],
+    "platforms": [
+      "Web",
+      "Windows",
+      "Mac",
+      "Linux",
+      "API for developers"
+    ],
+    "integrations": [
+      "Photoshop plugin",
+      "Figma plugin",
+      "API for shops and apps"
+    ],
+    "faq": [
+      {
+        "question": "Why is the free download small?",
+        "answer": "Free downloads are low resolution. Full-quality downloads use credits."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Free downloads in low (preview) resolution.",
@@ -228,6 +316,26 @@
     "limitations": [
       "Free exports have a Photoroom watermark.",
       "AI scenes can look fake for some products, so check the result."
+    ],
+    "howItWorks": [
+      "Photoroom uses AI to cut out a product and place it on a new background, with realistic shadows and light. It's built for online sellers.",
+      "Batch mode edits many photos at once with the same style."
+    ],
+    "platforms": [
+      "iPhone and iPad",
+      "Android",
+      "Web",
+      "API for developers"
+    ],
+    "integrations": [
+      "Shopify and other shops",
+      "Ready-made sizes for online marketplaces and social media"
+    ],
+    "faq": [
+      {
+        "question": "Is Photoroom good for Daraz or Instagram shops?",
+        "answer": "Yes. It's made for product photos: clean white backgrounds for marketplaces, and styled scenes for social media."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Basic editing and background removal; exports have a watermark.",

@@ -58,6 +58,87 @@
       "The free plan has limits on uploads, images and deep research.",
       "Don't paste passwords, bank details or private documents you aren't allowed to share."
     ],
+    "agents": [
+      {
+        "name": "ChatGPT Work",
+        "description": "Work is ChatGPT's agent for longer jobs that end in a finished file, not just a chat answer. It replaced the older \"agent mode\" in July 2026. It can make documents, slide decks, spreadsheets, PDFs and simple websites.",
+        "howItWorks": [
+          "You describe the result you want, for example \"a 10-slide deck comparing 3 laptops under $800\".",
+          "ChatGPT makes a plan and splits big jobs into smaller parts, sometimes giving parts to helper agents.",
+          "It uses tools to do the work: web search, a cloud browser that can click and fill forms, code, and apps you have connected.",
+          "It stops and asks you before important actions, like submitting a form.",
+          "It gives you the finished file to check, edit or download."
+        ],
+        "plans": "Plus, Pro and Business. Free and Go users get a limited version in the desktop app.",
+        "example": "Research the 5 best budget phones this month and make me a spreadsheet comparing price, battery and camera, with a source link for each."
+      },
+      {
+        "name": "Deep research",
+        "description": "Deep research reads many web pages and files for you and writes a long report with sources. It's for questions that would take you hours of searching.",
+        "howItWorks": [
+          "You ask a research question. ChatGPT may ask a few questions first to understand what you need.",
+          "It searches the web, opens and reads dozens of pages, and follows new leads it finds.",
+          "It writes a structured report with citations you can click to check."
+        ],
+        "plans": "Free (a few reports a month) and paid plans (more reports).",
+        "example": "What are the pros and cons of studying a master's in Germany vs the UK for a Pakistani student? Include costs and visa rules."
+      },
+      {
+        "name": "Codex",
+        "description": "Codex is OpenAI's coding agent. It reads a code project, writes and fixes code, runs tests and suggests changes you can review.",
+        "howItWorks": [
+          "You connect a GitHub project or open a folder on your computer.",
+          "You give it a task, like \"fix the login bug\" or \"add a dark mode\".",
+          "It works in its own safe copy of the project, edits files and runs the tests.",
+          "You review the changes and accept them, or ask for fixes."
+        ],
+        "plans": "Included in paid ChatGPT plans, with usage limits that depend on the plan."
+      }
+    ],
+    "howItWorks": [
+      "ChatGPT runs on OpenAI's GPT models. These are large language models: they learned patterns from a huge amount of text, and they write an answer one word at a time by predicting what should come next.",
+      "On top of the model, ChatGPT adds tools. It can search the web, run code to do maths or make charts, read your files, make images and remember facts about you if memory is on. The model decides when to use a tool, then uses the result in its answer.",
+      "Because it predicts text, it can sound sure even when it's wrong. Always check important facts, numbers and quotes."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone and iPad",
+      "Android",
+      "Windows",
+      "Mac",
+      "ChatGPT Atlas browser",
+      "API for developers"
+    ],
+    "integrations": [
+      "Google Drive, OneDrive and SharePoint files",
+      "Gmail and Google Calendar",
+      "GitHub for code",
+      "Many other apps through connectors and the apps directory"
+    ],
+    "privacy": [
+      "On Free and Plus, your chats can be used to train OpenAI's models unless you turn off \"Improve the model for everyone\" in Settings, then Data controls.",
+      "Temporary Chat isn't saved in your history and isn't used for training.",
+      "Business and Enterprise chats are not used for training by default.",
+      "You can turn memory off, or delete single memories, in Settings."
+    ],
+    "faq": [
+      {
+        "question": "Is ChatGPT free?",
+        "answer": "Yes. The free plan lets you chat, search the web, upload files and make some images every day, with limits. Paid plans start with Go at $8/month."
+      },
+      {
+        "question": "What happened to ChatGPT agent mode?",
+        "answer": "OpenAI replaced agent mode with ChatGPT Work in July 2026. Work does the same kind of multi-step tasks and gives you a finished file at the end."
+      },
+      {
+        "question": "Can ChatGPT browse websites for me?",
+        "answer": "Yes. It searches the web on all plans. ChatGPT Work can also open websites in a cloud browser, click buttons and fill forms, and it asks you before important steps."
+      },
+      {
+        "question": "Is ChatGPT always right?",
+        "answer": "No. It can make mistakes and invent facts or sources. Check anything important, especially numbers, quotes, medical, legal and money advice."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Daily chat with limits on uploads, images and deep research.",
     "cheapestPaidPlan": "Go — $8/month",
@@ -122,6 +203,88 @@
       "Like all chatbots it can make mistakes, so check important facts.",
       "Features arrive in different countries at different times."
     ],
+    "agents": [
+      {
+        "name": "Gemini Tasks",
+        "description": "Tasks is Gemini's background agent. It was called Gemini Agent, then Gemini Spark, before Google renamed it Tasks in November 2026. It can do jobs on the web and in your Google apps, on a schedule if you want.",
+        "howItWorks": [
+          "You describe a task, like \"every morning, check my email for bills and add the due dates to my calendar\".",
+          "Gemini breaks it into steps and uses Gmail, Calendar, Drive, a browser in Google's cloud, or Chrome on your computer.",
+          "It keeps working after you close the app, and can run again on a schedule or when an email arrives.",
+          "It asks you before sensitive steps, then reports what it did."
+        ],
+        "plans": "Free in some countries, including the US and India, from November 2026. Elsewhere it needs a paid Google AI plan. Not yet in the UK or EU.",
+        "example": "Find 3 well-reviewed dentists near me that are open on Saturday and list their phone numbers and prices."
+      },
+      {
+        "name": "Deep Research",
+        "description": "Deep Research searches the web for you, reads many sources and writes a report with links.",
+        "howItWorks": [
+          "You ask a question. Gemini shows a research plan that you can change.",
+          "It searches and reads many websites, and can also use your Gmail and Drive files if you allow it.",
+          "It writes a report with sources. You can turn it into a Google Doc or an audio summary."
+        ],
+        "plans": "Free (a few reports a month), with more on paid Google AI plans."
+      },
+      {
+        "name": "Gems",
+        "description": "Gems are your own custom versions of Gemini. You give one instructions once, and it follows them every time.",
+        "howItWorks": [
+          "You open Gems and write instructions, like \"You are my English tutor. Correct my grammar and explain each mistake simply\".",
+          "You can add files for it to use as knowledge.",
+          "You chat with the Gem whenever you need it, without repeating your instructions."
+        ],
+        "plans": "Free and paid plans."
+      },
+      {
+        "name": "Jules",
+        "description": "Jules is Google's coding agent. It works on your GitHub code in the background and opens changes for you to review.",
+        "howItWorks": [
+          "You connect a GitHub project and describe a task, like fixing a bug.",
+          "Jules copies the project to a cloud computer, makes a plan and shows it to you.",
+          "It edits the code and runs tests, then gives you the changes to review and merge."
+        ],
+        "plans": "Free with daily limits, with more tasks on paid Google AI plans."
+      }
+    ],
+    "howItWorks": [
+      "Gemini runs on Google's Gemini models. They are multimodal, which means they were trained on text, images, audio and video together, so Gemini can understand a photo, a PDF or a YouTube video as well as text.",
+      "Gemini can use Google Search for current information, and it connects to Google apps like Gmail, Drive, Docs, Calendar, Maps and YouTube when you allow it."
+    ],
+    "platforms": [
+      "Web",
+      "Android (built in on many phones)",
+      "iPhone and iPad",
+      "Chrome browser",
+      "Gmail, Docs, Sheets and other Google apps",
+      "API through Google AI Studio"
+    ],
+    "integrations": [
+      "Gmail, Google Calendar and Google Drive",
+      "Google Docs, Sheets and Slides",
+      "Google Maps and YouTube",
+      "Google Keep and Tasks"
+    ],
+    "privacy": [
+      "If \"Keep Activity\" is on, Google may use your chats to improve its models, and trained reviewers may read some of them.",
+      "You can turn activity off. Google still keeps chats for up to 72 hours to run the service.",
+      "Temporary chats are not saved to your activity.",
+      "Work and school Google Workspace accounts are not used to train models."
+    ],
+    "faq": [
+      {
+        "question": "Is Gemini free?",
+        "answer": "Yes. The free plan includes chat, image tools, some Deep Research reports and, in some countries, Gemini Tasks. Paid Google AI plans add more usage and storage."
+      },
+      {
+        "question": "What is the difference between Gemini and Google Search?",
+        "answer": "Search gives you a list of links. Gemini reads and writes for you: it answers in full sentences, can make documents and images, and can act in your Google apps."
+      },
+      {
+        "question": "Can Gemini read my Gmail?",
+        "answer": "Only if you connect it. When connected, it can find and summarise emails. You can turn the connection off in Gemini's settings."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "Check the website for current limits.",
     "cheapestPaidPlan": "Google AI Plus — $4.99/month",
@@ -183,6 +346,78 @@
     "limitations": [
       "Copilot inside Word and Excel needs a paid Microsoft 365 plan.",
       "Answers can be wrong. Open the source links for anything important."
+    ],
+    "agents": [
+      {
+        "name": "Agent Mode in Word, Excel and PowerPoint",
+        "description": "Agent Mode lets Copilot build or change a whole document, spreadsheet or presentation for you, step by step, inside the Office app.",
+        "howItWorks": [
+          "Open Word, Excel or PowerPoint and turn on Agent Mode in the Copilot pane.",
+          "Describe what you want, like \"make a monthly budget with charts\".",
+          "Copilot plans the steps and makes the changes in the file while you watch.",
+          "You check the result and ask for changes."
+        ],
+        "plans": "Microsoft 365 Personal, Family and Premium, and business plans with Copilot.",
+        "example": "Turn this sales data into a summary sheet with totals per month and a chart."
+      },
+      {
+        "name": "Researcher",
+        "description": "Researcher reads the web and your work files, then writes a detailed report with sources.",
+        "howItWorks": [
+          "You ask a research question.",
+          "It makes a plan, then searches the web and, for work accounts, your emails, chats and files.",
+          "It writes a report with citations. It can also turn the report into slides or a PDF."
+        ],
+        "plans": "Microsoft 365 Copilot business licence."
+      },
+      {
+        "name": "Analyst",
+        "description": "Analyst works with data. It reads spreadsheets and other files, runs Python code and gives you charts and findings.",
+        "howItWorks": [
+          "You upload or point it at data, and ask a question.",
+          "It writes and runs Python code to clean and analyse the data, and shows you the code.",
+          "It gives you the answer with charts."
+        ],
+        "plans": "Microsoft 365 Copilot business licence."
+      }
+    ],
+    "howItWorks": [
+      "Copilot uses large language models, including OpenAI's GPT models and Microsoft's own models, plus Bing for web search.",
+      "In Microsoft 365 apps it can also read the document you have open. For work accounts, it can use your emails, meetings and files through Microsoft Graph, but only the ones you already have access to."
+    ],
+    "platforms": [
+      "Web",
+      "Windows (built in)",
+      "Mac",
+      "iPhone and iPad",
+      "Android",
+      "Edge browser",
+      "Word, Excel, PowerPoint, Outlook and Teams"
+    ],
+    "integrations": [
+      "Word, Excel, PowerPoint and OneNote",
+      "Outlook email and calendar",
+      "Teams meetings and chats",
+      "OneDrive files"
+    ],
+    "privacy": [
+      "For personal accounts, you can turn off model training on your chats in Copilot's privacy settings.",
+      "Work and school accounts get enterprise data protection: chats are not used to train models.",
+      "You can delete your Copilot history from your Microsoft account privacy page."
+    ],
+    "faq": [
+      {
+        "question": "Is Microsoft Copilot free?",
+        "answer": "Yes. The Copilot app and website are free with limits. Copilot inside Word, Excel and PowerPoint needs a Microsoft 365 plan."
+      },
+      {
+        "question": "Is Copilot the same as ChatGPT?",
+        "answer": "No. Copilot is made by Microsoft. It uses OpenAI's models among others, but it has its own app, features and limits, and it works inside Windows and Microsoft 365."
+      },
+      {
+        "question": "What is the difference between Copilot and GitHub Copilot?",
+        "answer": "Microsoft Copilot is a general assistant. GitHub Copilot is a separate product made only for writing code."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Free chat, web search and image making with a Microsoft account.",
@@ -246,6 +481,38 @@
       "Answers on some political topics are restricted.",
       "It can be busy and slow at peak times."
     ],
+    "howItWorks": [
+      "DeepSeek is made by a Chinese AI company of the same name. Its models are open-weight: anyone can download them and run them on their own computers or servers.",
+      "Its \"DeepThink\" mode is a reasoning model. Before it answers, it works through the problem step by step, which helps with maths, logic and code. You can read its thinking.",
+      "It can search the web when you turn search on."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android",
+      "API for developers",
+      "Open models you can run yourself"
+    ],
+    "privacy": [
+      "DeepSeek's privacy policy says data is stored on servers in China.",
+      "Some governments and companies have banned it on work devices for this reason.",
+      "If privacy matters, you can run its open models on your own computer or through other providers, so your data doesn't go to DeepSeek.",
+      "Don't paste passwords, ID numbers or private documents."
+    ],
+    "faq": [
+      {
+        "question": "Is DeepSeek really free?",
+        "answer": "Yes. Chatting on the website and app is free. Developers pay per use for the API."
+      },
+      {
+        "question": "Does DeepSeek have AI agents?",
+        "answer": "The DeepSeek app is mainly a chat assistant with reasoning and web search. Developers can use its models to build their own agents through the API."
+      },
+      {
+        "question": "Why does DeepSeek refuse some topics?",
+        "answer": "As a Chinese company, it follows Chinese rules, so it avoids or limits some political topics."
+      }
+    ],
     "freePlan": true,
     "freePlanDetails": "The chat app is free. Developers pay per use for the API.",
     "cheapestPaidPlan": "No paid chat plan. The API is pay as you go.",
@@ -303,6 +570,59 @@
     "limitations": [
       "Answers based on X posts can repeat rumours or one-sided opinions.",
       "Plans and limits changed in late 2026, so check what the free plan includes."
+    ],
+    "agents": [
+      {
+        "name": "DeepSearch",
+        "description": "DeepSearch turns Grok into a research agent. It searches the web and X, reads many sources and writes a report.",
+        "howItWorks": [
+          "You ask a question and choose DeepSearch.",
+          "Grok searches the web and posts on X, reads the results and keeps searching to fill gaps.",
+          "It writes an answer with sources, and you can see the steps it took."
+        ],
+        "plans": "Free with limits. More use on SuperGrok and higher plans."
+      },
+      {
+        "name": "Grok Automations",
+        "description": "Automations (earlier called Tasks) let Grok do a job on a schedule or when something happens, then report back.",
+        "howItWorks": [
+          "You describe a job, like \"every Monday, summarise the week's news about electric cars\".",
+          "You set when it runs: on a schedule, or when an email arrives.",
+          "Grok runs the job by itself and sends you the result."
+        ],
+        "plans": "Check grok.com for which plans include it and the current limits."
+      }
+    ],
+    "howItWorks": [
+      "Grok runs on xAI's own Grok models. Its main difference is live access to X (Twitter): it can read recent public posts to answer questions about what's happening right now.",
+      "It also makes images and videos with Grok Imagine, and has a voice mode."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone and iPad",
+      "Android",
+      "Inside X",
+      "Tesla cars",
+      "API for developers"
+    ],
+    "integrations": [
+      "X (Twitter) posts and trends",
+      "Web search",
+      "Grok Imagine for images and video"
+    ],
+    "privacy": [
+      "Public posts on X can be used to train Grok. You can opt out in X's privacy settings, under Grok.",
+      "Private Chat mode isn't saved to your history."
+    ],
+    "faq": [
+      {
+        "question": "Is Grok free?",
+        "answer": "Yes, with limits. SuperGrok, about $30/month, gives more use and newer models. Paid X subscriptions also include Grok."
+      },
+      {
+        "question": "Can I trust Grok's answers about news?",
+        "answer": "Check them. Grok uses posts on X, which can include rumours and one-sided opinions. Open the sources it shows."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Free with usage limits, including web and X search and voice mode.",
@@ -365,6 +685,61 @@
     "limitations": [
       "The free plan has a daily message limit, and Mistral doesn't say the exact number.",
       "Fewer extra features and integrations than ChatGPT."
+    ],
+    "agents": [
+      {
+        "name": "Work mode",
+        "description": "Work mode is Mistral Vibe's agent for longer tasks with several steps. It can use your connected apps to finish the job.",
+        "howItWorks": [
+          "Switch from Chat to Work in the top-left of the start screen.",
+          "Describe the task. Vibe makes a plan and asks you to approve it before it starts.",
+          "It works across your connected apps, like email, calendar, Notion or Google Drive.",
+          "It gives you the result and a summary of what it did."
+        ],
+        "plans": "Pro, Team and Enterprise. Sources disagree on how much the free plan can use it."
+      },
+      {
+        "name": "Vibe for code",
+        "description": "A coding agent that works in your computer's terminal. It reads your project, writes code and runs commands.",
+        "howItWorks": [
+          "Install it and open it in your project folder.",
+          "Describe what you want to build or fix.",
+          "It edits files and runs commands, asking you before risky steps."
+        ],
+        "plans": "Free with limits, more on Pro."
+      }
+    ],
+    "howItWorks": [
+      "Mistral Vibe runs on Mistral AI's own models. Mistral is a French company, and some of its models are open-weight, so anyone can download and run them.",
+      "Vibe can search the web, make images, read documents and connect to your apps."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android",
+      "Terminal (Vibe for code)",
+      "API for developers"
+    ],
+    "integrations": [
+      "Gmail and Google Calendar",
+      "Google Drive and SharePoint",
+      "Notion and Slack",
+      "GitHub"
+    ],
+    "privacy": [
+      "Mistral is based in the EU and follows EU data protection law (GDPR).",
+      "On Free and Pro, you can turn off the use of your chats for training in settings.",
+      "Team and Enterprise data is not used for training by default."
+    ],
+    "faq": [
+      {
+        "question": "Is Le Chat the same as Mistral Vibe?",
+        "answer": "Yes. Mistral renamed Le Chat to Mistral Vibe in 2026. Your account and chats moved over, and it's still at chat.mistral.ai."
+      },
+      {
+        "question": "Is Mistral Vibe free?",
+        "answer": "Yes, with a daily message limit. Pro costs $14.99/month and gives several times more use."
+      }
     ],
     "freePlan": true,
     "freePlanDetails": "Free with limits: chat, web search, image generation and the latest models, with a daily message cap.",
