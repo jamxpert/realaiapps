@@ -42,14 +42,24 @@ Fix the line it names and run the command again.
 
 ## 2. Add an article
 
-There are four article types. Each has a folder and a template:
+There are five article types. Each has a folder and a template:
 
 | Type | Folder | Address on the site | Template |
 | --- | --- | --- | --- |
+| Blog post (opinion, guide, news, experiment) | `content/blog/` | `/blog/<slug>` | `content/_templates/blog.mdx` |
 | Review of one tool | `content/reviews/` | `/reviews/<slug>` | `content/_templates/review.mdx` |
 | Best tools list | `content/lists/` | `/best/<slug>` | `content/_templates/list.mdx` |
 | Comparison of two tools | `content/comparisons/` | `/compare/<slug>` | `content/_templates/comparison.mdx` |
 | Tutorial (English or Roman Urdu) | `content/tutorials/` | `/tutorials/<slug>` | `content/_templates/tutorial.mdx` |
+
+**The `/blog` page lists every article of every type**, newest first, 12 per page, with tabs for each type
+(`/blog/type/reviews`, `/blog/type/best` and so on). Blog posts also need `category` (`guide`, `opinion`,
+`update` or `experiment`) and `evergreen` (`true` or `false`). Set `evergreen: false` for news: the post then
+says "This post is about news from <date>. Things may have changed." A blog post can't use the slug `page` or
+`type`.
+
+`[ADD YOUR EXPERIENCE]` and `[SCREENSHOT]` notes are highlighted with `npm run dev` and removed from the live
+site, so a post can go live before every note is filled in.
 
 Steps:
 
@@ -68,7 +78,7 @@ Steps:
 | `title` | The article title (up to 110 characters) |
 | `description` | One or two sentences, **up to 155 characters**. Google shows this in search results. |
 | `slug` | Must be the same as the file name, without `.mdx` |
-| `type` | `review`, `list`, `comparison` or `tutorial`. Must match the folder. |
+| `type` | `blog`, `review`, `list`, `comparison` or `tutorial`. Must match the folder. |
 | `language` | `en` or `roman-urdu`. Roman Urdu articles get a badge and appear on `/urdu`. |
 | `publishedAt` | The day you first published it, as `YYYY-MM-DD` |
 | `updatedAt` | The day you last changed it. **Update this every time you edit an article.** |

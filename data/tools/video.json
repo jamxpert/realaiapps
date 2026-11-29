@@ -536,5 +536,85 @@
     "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "submagic",
+    "name": "Submagic",
+    "website": "https://www.submagic.co",
+    "affiliateUrl": "",
+    "shortDescription": "Adds viral-style animated captions, emojis, zooms and B-roll to short videos automatically.",
+    "bestFor": "Creators who want eye-catching captions on Reels, Shorts and TikToks in minutes",
+    "about": [
+      "Submagic is made for short-form video. Upload a clip and it adds animated captions with highlighted words and emojis, in the style popular on TikTok and Reels.",
+      "It can also add zooms, B-roll, music and sound effects, and cut silences."
+    ],
+    "useCases": [
+      "Captions for Reels, Shorts and TikToks",
+      "Cutting long videos into clips",
+      "Adding B-roll and zooms",
+      "Translating captions"
+    ],
+    "features": [
+      "Animated caption styles",
+      "Auto emojis and highlights",
+      "Auto B-roll and zooms",
+      "Silence removal",
+      "Captions in many languages"
+    ],
+    "howToUse": [
+      {
+        "title": "Upload a video",
+        "text": "Sign up at submagic.co and upload a short video."
+      },
+      {
+        "title": "Pick a style",
+        "text": "Choose a caption template and language."
+      },
+      {
+        "title": "Check the captions",
+        "text": "Fix any wrong words and adjust highlights."
+      },
+      {
+        "title": "Export",
+        "text": "Download the video and post it."
+      }
+    ],
+    "tips": [
+      "Check names and brand words in the captions; AI often gets them wrong.",
+      "Keep one caption style for your brand so viewers recognise you."
+    ],
+    "limitations": [
+      "Plans limit video length and the number of videos per month.",
+      "Sources disagree on whether there is a free plan or only a trial."
+    ],
+    "howItWorks": [
+      "Submagic turns your speech into text with AI, then times each word and styles it with animations, emojis and highlights."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone",
+      "Android"
+    ],
+    "integrations": [
+      "Export for TikTok, Instagram and YouTube",
+      "API for developers"
+    ],
+    "faq": [
+      {
+        "question": "Does Submagic support Urdu captions?",
+        "answer": "Submagic supports many languages. Test a short video to check how well it handles Urdu."
+      }
+    ],
+    "freePlan": false,
+    "freePlanDetails": "A free trial for a few short videos, with a watermark.",
+    "cheapestPaidPlan": "Starter — about $19/month ($12/month yearly)",
+    "otherPlans": [
+      "Pro — about $39/month ($23/month yearly)",
+      "Business — about $69/user/month"
+    ],
+    "pricingNote": "US prices.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
   }
 ]

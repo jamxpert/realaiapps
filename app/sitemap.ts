@@ -17,6 +17,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const listings: { path: string; lastModified?: string }[] = [
     { path: "/", lastModified: newest(articles) },
+    // The blog hub lists every article, so it changes whenever any article does.
+    { path: "/blog", lastModified: newest(articles) },
     ...(["review", "list", "comparison", "tutorial"] as const).map((type) => ({
       path: typeConfig[type].base,
       lastModified: newest(articles.filter((a) => a.type === type)),

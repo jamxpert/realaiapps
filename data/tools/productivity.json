@@ -312,5 +312,87 @@
     "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "reclaim-ai",
+    "name": "Reclaim.ai",
+    "website": "https://reclaim.ai",
+    "affiliateUrl": "",
+    "shortDescription": "An AI calendar assistant that finds time for your tasks, habits and focus time around your meetings.",
+    "bestFor": "Protecting focus time and fitting tasks and habits into a busy Google or Outlook calendar",
+    "about": [
+      "Reclaim connects to your Google or Outlook calendar and automatically schedules time for tasks, habits like exercise, and focus work.",
+      "When new meetings appear, it moves your flexible blocks to keep your important time safe."
+    ],
+    "useCases": [
+      "Blocking focus time",
+      "Scheduling tasks before deadlines",
+      "Keeping habits like lunch or exercise",
+      "Smart meeting links"
+    ],
+    "features": [
+      "Automatic task scheduling",
+      "Habits and focus time",
+      "Smart meetings",
+      "Scheduling links",
+      "Calendar sync"
+    ],
+    "howToUse": [
+      {
+        "title": "Connect your calendar",
+        "text": "Sign up at reclaim.ai with Google or Outlook."
+      },
+      {
+        "title": "Add habits and tasks",
+        "text": "Tell it what you want time for and how flexible each item is."
+      },
+      {
+        "title": "Let it schedule",
+        "text": "Reclaim fills your calendar and adjusts as things change."
+      }
+    ],
+    "tips": [
+      "Mark tasks as flexible so Reclaim can move them when meetings change.",
+      "Start with one or two habits, then add more."
+    ],
+    "limitations": [
+      "The free plan has tight limits on habits and scheduling range.",
+      "Works only with Google and Outlook calendars."
+    ],
+    "howItWorks": [
+      "Reclaim's AI reads your calendar and priorities, then places tasks and habits in the best free slots. It reschedules them automatically when your day changes."
+    ],
+    "platforms": [
+      "Web",
+      "Google Calendar",
+      "Outlook",
+      "Chrome extension"
+    ],
+    "integrations": [
+      "Google Calendar and Outlook",
+      "Asana, ClickUp, Jira, Linear and Todoist",
+      "Slack",
+      "Zoom"
+    ],
+    "privacy": [
+      "Reclaim reads your calendar to schedule your time. Only connect the calendars you need."
+    ],
+    "faq": [
+      {
+        "question": "Reclaim or Motion?",
+        "answer": "Reclaim has a free plan and is cheaper. Motion is more of an all-in-one project tool with AI scheduling."
+      }
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free Lite plan for one person, with limited habits, links and a short scheduling range.",
+    "cheapestPaidPlan": "Starter — about $12/seat/month ($10/seat/month yearly)",
+    "otherPlans": [
+      "Business — about $18/seat/month ($15 yearly)",
+      "Enterprise — about $22/seat/month"
+    ],
+    "pricingNote": "US prices.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
   }
 ]

@@ -17,6 +17,7 @@ import { Screenshot } from "@/components/mdx/Screenshot";
 import { Step } from "@/components/mdx/Step";
 import { VerdictBox } from "@/components/mdx/VerdictBox";
 import { YouTube } from "@/components/mdx/YouTube";
+import { PLACEHOLDER } from "./article-schema";
 import type { Article } from "./content";
 import { getImageInfo } from "./images";
 import { requireTool } from "./tools";
@@ -48,6 +49,72 @@ function rehypeCollectHeadings({ into }: { into: Heading[] }) {
     };
     visit(tree);
   };
+}
+
+// ---------- Placeholders ----------
+
+/** The parts of a hast or MDX JSX node this plugin needs. */
+interface PlaceholderNode {
+  type: string;
+  value?: string;
+  tagName?: string;
+  properties?: Record<string, unknown>;
+  children?: PlaceholderNode[];
+}
+
+const hasPlaceholderText = (text: string) => new RegExp(PLACEHOLDER.source).test(text);
+
+/** Whitespace text, or an element that holds only whitespace. Images, components and other nodes count as content. */
+function isBlank(node: PlaceholderNode): boolean {
+  if (node.type === "text") return (node.value ?? "").trim() === "";
+  if (node.type === "element") return (node.children ?? []).length > 0 && (node.children ?? []).every(isBlank);
+  return false;
+}
+
+/**
+ * [ADD YOUR EXPERIENCE] and [SCREENSHOT] notes are for the author.
+ * In development they are highlighted so they're easy to find. In the live build
+ * they are removed, along with any paragraph or list item they leave empty.
+ */
+function rehypePlaceholders({ hide }: { hide: boolean }) {
+  const walk = (node: PlaceholderNode) => {
+    if (!node.children) return;
+    const next: PlaceholderNode[] = [];
+    for (const child of node.children) {
+      if (child.type === "text" && hasPlaceholderText(child.value ?? "")) {
+        const value = child.value ?? "";
+        if (hide) {
+          const rest = value.replace(PLACEHOLDER, "").replace(/ {2,}/g, " ");
+          if (rest.trim() !== "") next.push({ ...child, value: rest });
+        } else {
+          let last = 0;
+          for (const match of value.matchAll(PLACEHOLDER)) {
+            const start = match.index ?? 0;
+            if (start > last) next.push({ type: "text", value: value.slice(last, start) });
+            next.push({
+              type: "element",
+              tagName: "mark",
+              properties: { className: ["rounded", "bg-accent/15", "px-1", "font-semibold", "text-accent"] },
+              children: [{ type: "text", value: match[0] }],
+            });
+            last = start + match[0].length;
+          }
+          if (last < value.length) next.push({ type: "text", value: value.slice(last) });
+        }
+        continue;
+      }
+      walk(child);
+      const emptied =
+        hide &&
+        child.type === "element" &&
+        (child.tagName === "p" || child.tagName === "li") &&
+        (child.children ?? []).every(isBlank);
+      if (emptied) continue;
+      next.push(child);
+    }
+    node.children = next;
+  };
+  return (tree: Root) => walk(tree as unknown as PlaceholderNode);
 }
 
 // ---------- Components available inside MDX ----------
@@ -155,7 +222,11 @@ export async function renderArticle(article: Article): Promise<{ content: ReactE
       blockJS: false,
       mdxOptions: {
         remarkPlugins: [remarkGfm],
-        rehypePlugins: [rehypeSlug, [rehypeCollectHeadings, { into: headings }]],
+        rehypePlugins: [
+          [rehypePlaceholders, { hide: process.env.NODE_ENV === "production" }],
+          rehypeSlug,
+          [rehypeCollectHeadings, { into: headings }],
+        ],
       },
     },
   });

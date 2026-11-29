@@ -399,5 +399,97 @@
     "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper",
+    "website": "https://www.jasper.ai",
+    "affiliateUrl": "",
+    "shortDescription": "An AI marketing platform that writes on-brand content and runs marketing agents for teams.",
+    "bestFor": "Marketing teams that need lots of on-brand content in one consistent voice",
+    "about": [
+      "Jasper is built for marketing teams. You teach it your brand voice, style guide and products, and it writes blog posts, ads, emails and social posts that match.",
+      "It also has AI agents for common marketing jobs, like optimising content for AI search engines."
+    ],
+    "useCases": [
+      "Blog posts and landing pages",
+      "Ad and social media copy",
+      "Email campaigns",
+      "Repurposing content for many channels"
+    ],
+    "features": [
+      "Brand voice and style guide",
+      "Marketing agents",
+      "Content templates",
+      "Team collaboration",
+      "Browser extension"
+    ],
+    "howToUse": [
+      {
+        "title": "Start a trial",
+        "text": "Sign up at jasper.ai for the 7-day free trial."
+      },
+      {
+        "title": "Set up your brand",
+        "text": "Add your brand voice, style guide and product details."
+      },
+      {
+        "title": "Create content",
+        "text": "Pick a template or agent and describe what you need."
+      },
+      {
+        "title": "Edit and publish",
+        "text": "Review the draft, edit it and export it."
+      }
+    ],
+    "tips": [
+      "The more brand information you add, the better the results.",
+      "For one person writing a few posts, ChatGPT or Claude is much cheaper."
+    ],
+    "limitations": [
+      "Expensive for individuals.",
+      "No free plan, only a trial.",
+      "Some agents are only on the Business plan."
+    ],
+    "agents": [
+      {
+        "name": "Marketing agents",
+        "description": "Jasper's agents do specific marketing jobs, like writing a campaign or improving content for AI search.",
+        "howItWorks": [
+          "Pick an agent for the job.",
+          "Give it your brief and brand. It plans and writes the content.",
+          "You review and edit before publishing."
+        ],
+        "plans": "Core agents on Pro. Some agents and the custom agent builder need Business."
+      }
+    ],
+    "howItWorks": [
+      "Jasper uses AI models from several companies, plus your saved brand knowledge, so every piece of content follows your style."
+    ],
+    "platforms": [
+      "Web",
+      "Chrome extension"
+    ],
+    "integrations": [
+      "Google Docs",
+      "Webflow and WordPress",
+      "HubSpot"
+    ],
+    "faq": [
+      {
+        "question": "Is Jasper worth it?",
+        "answer": "For marketing teams producing lots of on-brand content, it can be. For individuals, general chatbots are much cheaper."
+      }
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No free plan. 7-day free trial of Pro.",
+    "cheapestPaidPlan": "Pro — about $69/seat/month ($59/seat/month yearly)",
+    "otherPlans": [
+      "Business — custom price"
+    ],
+    "pricingNote": "US prices. Some agents use extra credits.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
   }
 ]

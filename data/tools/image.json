@@ -425,5 +425,100 @@
     "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "krea-ai",
+    "name": "Krea AI",
+    "website": "https://www.krea.ai",
+    "affiliateUrl": "",
+    "shortDescription": "An AI studio for images and video with real-time generation, many models in one place and a powerful upscaler.",
+    "bestFor": "Designers who want many image and video models, real-time drawing and upscaling in one app",
+    "about": [
+      "Krea brings many AI image and video models together, including its own Krea models and popular models from other companies.",
+      "Its real-time mode updates the image instantly as you draw or type, and its upscaler adds detail to small or blurry images."
+    ],
+    "useCases": [
+      "Concept art and mood boards",
+      "Product and fashion images",
+      "Upscaling and enhancing photos",
+      "Short AI videos",
+      "Training a model on your own style"
+    ],
+    "features": [
+      "Real-time image generation",
+      "Many image and video models",
+      "Upscaler and enhancer",
+      "Train your own style (LoRA)",
+      "Krea Agent"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Create a free account at krea.ai."
+      },
+      {
+        "title": "Pick a tool",
+        "text": "Choose Image, Video, Realtime or Enhance."
+      },
+      {
+        "title": "Describe or draw",
+        "text": "Type a prompt, or sketch shapes in Realtime and watch the image change."
+      },
+      {
+        "title": "Upscale and download",
+        "text": "Enhance your favourite result and download it."
+      }
+    ],
+    "tips": [
+      "Use Realtime to quickly explore layouts before making a final image.",
+      "Video models use many compute units, so try images first on the free plan."
+    ],
+    "limitations": [
+      "Different models use different amounts of compute units, which can be confusing.",
+      "Commercial use needs a paid plan."
+    ],
+    "agents": [
+      {
+        "name": "Krea Agent",
+        "description": "Krea's agent takes a creative request and picks the right models and steps to make it.",
+        "howItWorks": [
+          "Describe what you want, like \"3 product photos of this bottle on a beach\".",
+          "The agent chooses models and settings and makes the images.",
+          "You pick results and ask for changes."
+        ],
+        "plans": "Free (limited) and paid plans."
+      }
+    ],
+    "howItWorks": [
+      "Krea connects to many image and video models. Each generation uses compute units; bigger or video models use more."
+    ],
+    "platforms": [
+      "Web",
+      "iPhone"
+    ],
+    "integrations": [
+      "API for developers"
+    ],
+    "privacy": [
+      "Free-plan images may be public. Check your privacy settings before uploading private images."
+    ],
+    "faq": [
+      {
+        "question": "Is Krea AI free?",
+        "answer": "Yes. You get free compute units every day. Basic starts at about $9/month and includes commercial use."
+      }
+    ],
+    "freePlan": true,
+    "freePlanDetails": "100 compute units a day, refilled daily. No commercial use.",
+    "cheapestPaidPlan": "Basic — about $9/month (5,000 units)",
+    "otherPlans": [
+      "Pro — about $35/month ($21/month yearly)",
+      "Max — about $105/month",
+      "Business — about $200/month"
+    ],
+    "pricingNote": "US prices. Yearly billing is much cheaper.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
   }
 ]

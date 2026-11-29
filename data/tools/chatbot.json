@@ -753,5 +753,90 @@
     "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "meta-ai",
+    "name": "Meta AI",
+    "website": "https://www.meta.ai",
+    "affiliateUrl": "",
+    "shortDescription": "Meta's free AI assistant, built into WhatsApp, Instagram, Facebook and Messenger, with its own app.",
+    "bestFor": "Quick AI help and images right inside WhatsApp and Instagram, for free",
+    "about": [
+      "Meta AI is the assistant from Meta, the company behind WhatsApp, Instagram and Facebook. You can chat with it inside those apps, in the Meta AI app or on meta.ai.",
+      "It answers questions, writes text, makes and edits images, and can search the web. Many people already have it in WhatsApp without installing anything."
+    ],
+    "useCases": [
+      "Quick questions inside WhatsApp",
+      "Writing captions and messages",
+      "Making images and stickers",
+      "Short AI videos in the Vibes feed"
+    ],
+    "features": [
+      "Built into WhatsApp, Instagram, Facebook and Messenger",
+      "Image making and editing",
+      "Voice chat",
+      "Web search",
+      "Vibes feed of AI videos"
+    ],
+    "howToUse": [
+      {
+        "title": "Open Meta AI",
+        "text": "In WhatsApp, tap the Meta AI button, or open the Meta AI app or meta.ai."
+      },
+      {
+        "title": "Ask or describe",
+        "text": "Type a question, or start with \"imagine\" to make an image."
+      },
+      {
+        "title": "Use it in group chats",
+        "text": "In WhatsApp groups, type @Meta AI and your question."
+      }
+    ],
+    "tips": [
+      "Meta AI can't read your private WhatsApp messages unless you share them with it or mention it.",
+      "For long documents or deep research, other chatbots like ChatGPT or Claude are stronger."
+    ],
+    "examplePrompt": "Imagine a colourful poster for a bake sale this Sunday at 4pm.",
+    "limitations": [
+      "Less capable than ChatGPT, Claude or Gemini for complex work.",
+      "Features differ by country.",
+      "Paid plans are only being tested in a few countries."
+    ],
+    "howItWorks": [
+      "Meta AI runs on Meta's own AI models. It's built into Meta's apps so you can use it without switching apps.",
+      "Free use has limits that Meta doesn't publish. In a few test countries, paid Meta One plans raise the limits for images, video and thinking mode."
+    ],
+    "platforms": [
+      "WhatsApp",
+      "Instagram",
+      "Facebook and Messenger",
+      "Meta AI app (iPhone and Android)",
+      "Web (meta.ai)",
+      "Ray-Ban Meta glasses"
+    ],
+    "privacy": [
+      "Chats with Meta AI can be used to improve Meta's AI. Don't share private information with it.",
+      "Your personal WhatsApp chats stay end-to-end encrypted; Meta AI sees only messages you send to it."
+    ],
+    "faq": [
+      {
+        "question": "Is Meta AI free?",
+        "answer": "Yes, for everyday use. Meta is testing paid plans (about $7.99 and $19.99 a month) in a few countries, which mainly raise the limits."
+      },
+      {
+        "question": "Can I turn off Meta AI in WhatsApp?",
+        "answer": "You can't fully remove it, but you don't have to use it. It only sees messages you send to it or where you mention it."
+      }
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free for everyday chat, images and search, with limits Meta doesn't publish.",
+    "cheapestPaidPlan": "Meta One — about $7.99/month (test countries only)",
+    "otherPlans": [
+      "Meta One Premium — about $19.99/month (test countries only)"
+    ],
+    "pricingNote": "Paid plans are only being tested in a few countries, such as Singapore. In most countries, Meta AI is free.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
   }
 ]

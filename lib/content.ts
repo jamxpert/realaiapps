@@ -8,11 +8,12 @@ import { getTool, tools } from "./tools";
 
 // ---------- Article types ----------
 
-export const articleTypes = ["review", "list", "comparison", "tutorial"] as const;
+export const articleTypes = ["blog", "review", "list", "comparison", "tutorial"] as const;
 export type ArticleType = (typeof articleTypes)[number];
 
 /** Folder in /content and URL prefix for each type. */
 export const typeConfig: Record<ArticleType, { folder: string; base: string; label: string; plural: string }> = {
+  blog: { folder: "blog", base: "/blog", label: "Blog", plural: "Blog" },
   review: { folder: "reviews", base: "/reviews", label: "Review", plural: "Reviews" },
   list: { folder: "lists", base: "/best", label: "Best tools", plural: "Best Tools" },
   comparison: { folder: "comparisons", base: "/compare", label: "Comparison", plural: "Compare" },
@@ -49,7 +50,19 @@ const common = {
   faq: z.array(z.strictObject({ question: z.string().min(1), answer: z.string().min(1) })).optional(),
 };
 
+export const blogCategories = ["guide", "opinion", "update", "experiment"] as const;
+
+/** Blog post slugs that would clash with the /blog/page/N and /blog/type/... listing routes. */
+const reservedBlogSlugs = ["page", "type"];
+
 const frontmatterSchema = z.discriminatedUnion("type", [
+  z.strictObject({
+    ...common,
+    type: z.literal("blog"),
+    category: z.enum(blogCategories),
+    // false = news that can go out of date; the post then shows a notice with its date.
+    evergreen: z.boolean(),
+  }),
   z.strictObject({
     ...common,
     type: z.literal("review"),
@@ -145,6 +158,9 @@ function loadFile(type: ArticleType, fileName: string): Article {
   if (fm.slug !== expectedSlug) fail(file, `slug "${fm.slug}" must match the file name "${expectedSlug}"`);
   if (fm.type !== type) fail(file, `type is "${fm.type}" but the file is in content/${typeConfig[type].folder}`);
   if (fm.updatedAt < fm.publishedAt) fail(file, "updatedAt can't be earlier than publishedAt");
+  if (fm.type === "blog" && reservedBlogSlugs.includes(fm.slug)) {
+    fail(file, `the slug "${fm.slug}" is reserved for the blog listing pages. Choose another slug`);
+  }
   if (fm.type === "tutorial" && fm.videoId && !fm.videoUploadDate) {
     fail(file, "videoUploadDate is required when videoId is set: the date the video went live on YouTube (YYYY-MM-DD)");
   }
@@ -286,6 +302,7 @@ export function toSummary(article: Article): ArticleSummary {
     toolSlugs: article.toolSlugs,
     category: article.type === "review" ? getTool(article.toolSlug)?.category : undefined,
     difficulty: article.type === "tutorial" ? article.difficulty : undefined,
+    blogCategory: article.type === "blog" ? article.category : undefined,
     draft: article.draft,
   };
 }

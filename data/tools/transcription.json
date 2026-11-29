@@ -377,5 +377,100 @@
     "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "fathom",
+    "name": "Fathom",
+    "website": "https://www.fathom.ai",
+    "affiliateUrl": "",
+    "shortDescription": "A free AI meeting notetaker for Zoom, Google Meet and Teams that records, transcribes and summarises your calls.",
+    "bestFor": "Free, unlimited meeting recordings and transcripts with quick AI summaries",
+    "about": [
+      "Fathom joins your video calls, records them and writes a transcript. After the call you get a summary you can share.",
+      "Its free plan is one of the most generous: unlimited recordings and transcripts."
+    ],
+    "useCases": [
+      "Notes for sales and client calls",
+      "Team meeting summaries",
+      "Sharing highlights from a call",
+      "Sending notes to your CRM"
+    ],
+    "features": [
+      "Unlimited free recordings and transcripts",
+      "AI summaries",
+      "Highlight and share clips",
+      "Ask Fathom questions about your calls",
+      "CRM sync on paid plans"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Create a free account at fathom.ai and connect your calendar."
+      },
+      {
+        "title": "Let it join",
+        "text": "Fathom joins your Zoom, Google Meet or Teams calls automatically, or when you choose."
+      },
+      {
+        "title": "Read the summary",
+        "text": "After the call, check the summary and transcript, and share them."
+      }
+    ],
+    "tips": [
+      "Highlight key moments during the call to find them quickly later.",
+      "Tell other people on the call that Fathom is recording."
+    ],
+    "limitations": [
+      "Advanced AI summaries are limited on the free plan.",
+      "Action items and Ask Fathom need a paid plan.",
+      "Tell people when a meeting is being recorded. In many places recording without consent is illegal."
+    ],
+    "agents": [
+      {
+        "name": "Ask Fathom",
+        "description": "Ask Fathom answers questions about your meetings, like \"what did the client say about pricing?\".",
+        "howItWorks": [
+          "Fathom records and transcribes your calls.",
+          "You ask a question about one call or many.",
+          "It answers from your transcripts with links to the moments in the calls."
+        ],
+        "plans": "Paid plans."
+      }
+    ],
+    "howItWorks": [
+      "Fathom's bot joins your call, records the audio and video, and turns speech into text. AI then writes a summary with the main points."
+    ],
+    "platforms": [
+      "Zoom",
+      "Google Meet",
+      "Microsoft Teams",
+      "Web",
+      "Mac and Windows"
+    ],
+    "integrations": [
+      "Google and Outlook calendars",
+      "Salesforce and HubSpot",
+      "Slack",
+      "Zapier"
+    ],
+    "privacy": [
+      "Tell people when a meeting is being recorded. In many places recording without consent is illegal."
+    ],
+    "faq": [
+      {
+        "question": "Is Fathom really free?",
+        "answer": "Yes. Recording and transcripts are unlimited on the free plan. Advanced summaries are limited, and some AI features need Premium."
+      }
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Unlimited recordings and transcripts; a few advanced AI summaries each month.",
+    "cheapestPaidPlan": "Premium — about $20/month ($16/month yearly)",
+    "otherPlans": [
+      "Team and Business plans — priced per user; check fathom.ai"
+    ],
+    "pricingNote": "US prices. Sources disagree on team prices, so check Fathom's pricing page.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
   }
 ]

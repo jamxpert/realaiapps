@@ -1,0 +1,60 @@
+---
+# Copy this file to content/blog/<slug>.mdx. The file name must match "slug".
+# Blog posts are for anything that isn't a review, list, comparison or tutorial:
+# opinions, guides, news and updates, and your own experiments.
+title: "Your post title (up to 110 characters)"
+description: "Up to 155 characters. What the reader will learn or why the post matters."
+slug: your-post-slug              # not "page" or "type": those are used by the blog listing
+type: blog
+category: opinion                 # guide, opinion, update or experiment
+evergreen: true                   # false for news: the post then says "This post is about news from <date>"
+language: en                      # en or roman-urdu
+publishedAt: 2026-01-31
+updatedAt: 2026-01-31
+author: RealAIApps
+coverImage: /images/your-post-slug/cover.png
+coverAlt: "Describe the cover image in a few words"
+tags: [tag-one]
+tools: [tool-one]                 # slugs from data/tools, or [] if the post is about no tool
+draft: true                       # change to false when it's ready to publish
+faq:
+  - question: "A question readers ask"
+    answer: "A short, direct answer."
+---
+
+The first paragraph: say what the post is about and give the short answer right away.
+
+[ADD YOUR EXPERIENCE: why you're writing this, and what you tried yourself.]
+
+## First section
+
+Write in short paragraphs. Use the components below where they help.
+
+<ToolCard tool="tool-one" />
+
+<Callout type="tip">
+A useful tip for the reader.
+</Callout>
+
+## Second section
+
+[ADD YOUR EXPERIENCE]
+
+<Callout type="pakistan">
+Anything readers in Pakistan should know: prices, payment, Urdu support.
+</Callout>
+
+## Our take
+
+The conclusion: what you recommend, and for whom.
+
+## FAQ
+
+<FAQ />
+
+{/*
+Notes:
+- [ADD YOUR EXPERIENCE] and [SCREENSHOT] notes are highlighted in development and removed from the live site.
+- Prices: use <PricingTable tool="..." /> so prices come from data/tools and stay correct.
+- Screenshots: <Screenshot src="/images/your-post-slug/step-1.png" alt="What the screenshot shows" />
+*/}

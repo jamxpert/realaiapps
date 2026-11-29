@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactElement } from "react";
-import type { ArticleSummary } from "@/lib/article-summary";
+import { type ArticleSummary, blogCategoryLabels } from "@/lib/article-summary";
 import { type Article, typeConfig } from "@/lib/content";
 import { formatDate } from "@/lib/format";
 import type { Heading } from "@/lib/mdx";
@@ -46,8 +46,16 @@ export function ArticleLayout({ article, content, headings, translation, related
                 { label: article.title },
               ]}
             />
+            {article.type === "blog" && !article.evergreen && (
+              <p role="note" className="mt-5 rounded-xl border border-accent bg-surface px-4 py-3 text-sm font-medium">
+                This post is about news from{" "}
+                <time dateTime={article.publishedAt}>{formatDate(article.publishedAt)}</time>. Things may have
+                changed.
+              </p>
+            )}
             <div className="mt-5 flex flex-wrap gap-2">
               <Badge>{config.label}</Badge>
+              {article.type === "blog" && <Badge>{blogCategoryLabels[article.category]}</Badge>}
               {isUrdu && <Badge tone="accent">Roman Urdu</Badge>}
               {article.type === "tutorial" && (
                 <>

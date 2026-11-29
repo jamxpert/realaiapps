@@ -5,7 +5,7 @@ import { categoryLabels } from "./tool-utils";
 import { getTool } from "./tools";
 
 /** Placeholder text that must never reach search engines. */
-const PLACEHOLDER = /\[(?:ADD YOUR EXPERIENCE|SCREENSHOT)[^\]]*\]/g;
+export const PLACEHOLDER = /\[(?:ADD YOUR EXPERIENCE|SCREENSHOT)[^\]]*\]/g;
 
 function plainText(mdx: string): string {
   return mdx
