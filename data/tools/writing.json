@@ -24,11 +24,26 @@
       "Web search with sources"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Go to claude.ai or install the app and sign up with Google or an email address." },
-      { "title": "Give it your style", "text": "Paste a sample of your writing and say \"write like this\". Claude is good at matching a voice." },
-      { "title": "Describe the task in detail", "text": "Say who the reader is, the length, the tone and anything it must include or avoid." },
-      { "title": "Upload files when needed", "text": "Attach PDFs, documents or spreadsheets and ask questions about them." },
-      { "title": "Edit together", "text": "Ask for specific changes, such as \"rewrite only the second paragraph\" or \"cut this to 100 words\"." }
+      {
+        "title": "Sign up",
+        "text": "Go to claude.ai or install the app and sign up with Google or an email address."
+      },
+      {
+        "title": "Give it your style",
+        "text": "Paste a sample of your writing and say \"write like this\". Claude is good at matching a voice."
+      },
+      {
+        "title": "Describe the task in detail",
+        "text": "Say who the reader is, the length, the tone and anything it must include or avoid."
+      },
+      {
+        "title": "Upload files when needed",
+        "text": "Attach PDFs, documents or spreadsheets and ask questions about them."
+      },
+      {
+        "title": "Edit together",
+        "text": "Ask for specific changes, such as \"rewrite only the second paragraph\" or \"cut this to 100 words\"."
+      }
     ],
     "tips": [
       "Put your instructions in a Project so you don't have to repeat them in every chat.",
@@ -72,10 +87,22 @@
       "AI rewrites and drafts from a prompt"
     ],
     "howToUse": [
-      { "title": "Create an account", "text": "Sign up at grammarly.com." },
-      { "title": "Install where you write", "text": "Add the browser extension for Chrome or Edge, and the desktop app or phone keyboard if you want it there too." },
-      { "title": "Write as normal", "text": "Grammarly underlines problems. Click an underline to see the fix and why." },
-      { "title": "Set your goals", "text": "Tell it the audience and how formal you want to be, so suggestions fit the situation." }
+      {
+        "title": "Create an account",
+        "text": "Sign up at grammarly.com."
+      },
+      {
+        "title": "Install where you write",
+        "text": "Add the browser extension for Chrome or Edge, and the desktop app or phone keyboard if you want it there too."
+      },
+      {
+        "title": "Write as normal",
+        "text": "Grammarly underlines problems. Click an underline to see the fix and why."
+      },
+      {
+        "title": "Set your goals",
+        "text": "Tell it the audience and how formal you want to be, so suggestions fit the situation."
+      }
     ],
     "tips": [
       "Don't accept every suggestion. Read each one and keep your own meaning.",
@@ -117,10 +144,22 @@
       "Citation generator and translator"
     ],
     "howToUse": [
-      { "title": "Open the Paraphraser", "text": "Go to quillbot.com. You can try it without an account." },
-      { "title": "Paste your text", "text": "Paste a sentence or paragraph into the left box." },
-      { "title": "Choose a mode", "text": "Pick a mode such as Standard or Formal, and move the synonyms slider to change how much it rewrites." },
-      { "title": "Compare and choose", "text": "Click words in the result to see other options, then copy the version you like." }
+      {
+        "title": "Open the Paraphraser",
+        "text": "Go to quillbot.com. You can try it without an account."
+      },
+      {
+        "title": "Paste your text",
+        "text": "Paste a sentence or paragraph into the left box."
+      },
+      {
+        "title": "Choose a mode",
+        "text": "Pick a mode such as Standard or Formal, and move the synonyms slider to change how much it rewrites."
+      },
+      {
+        "title": "Compare and choose",
+        "text": "Click words in the result to see other options, then copy the version you like."
+      }
     ],
     "tips": [
       "Paraphrase one paragraph at a time for better results.",
@@ -135,6 +174,66 @@
     "cheapestPaidPlan": "Premium — $19.95/month or $8.33/month yearly",
     "pricingNote": "US prices. App store prices in Pakistan may be different.",
     "priceCheckedOn": "2026-11-24",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "wordtune",
+    "name": "Wordtune",
+    "website": "https://www.wordtune.com",
+    "affiliateUrl": "",
+    "shortDescription": "Rewrites your sentences to sound clearer, shorter or more formal.",
+    "bestFor": "Rewriting your own sentences to sound clearer, more formal or more casual",
+    "about": [
+      "Wordtune suggests better ways to say what you've already written. Select a sentence and it gives you several rewrites: clearer, shorter, longer, more formal or more casual.",
+      "It works as a browser extension in Gmail, Google Docs, LinkedIn and other sites, and can also summarise long articles."
+    ],
+    "useCases": [
+      "Making emails sound more professional",
+      "Shortening long sentences",
+      "Improving LinkedIn posts",
+      "Summarising articles"
+    ],
+    "features": [
+      "Several rewrite options for each sentence",
+      "Formal and casual tone",
+      "Shorten and expand",
+      "Browser extension for Gmail, Docs and more"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Create a free account at wordtune.com."
+      },
+      {
+        "title": "Add the extension",
+        "text": "Install the Chrome extension so it works where you write."
+      },
+      {
+        "title": "Select a sentence",
+        "text": "Highlight a sentence you wrote and click the Wordtune icon."
+      },
+      {
+        "title": "Pick a rewrite",
+        "text": "Choose the version you like, or ask for formal, casual, shorter or longer."
+      }
+    ],
+    "tips": [
+      "Use it on your own writing to learn new ways to phrase things.",
+      "Don't accept every suggestion. Keep your own voice."
+    ],
+    "limitations": [
+      "The free plan gives only a small number of rewrites a day.",
+      "It improves sentences; it doesn't write full articles like ChatGPT."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "10 rewrites a day, plus a few AI summaries.",
+    "cheapestPaidPlan": "Advanced — about $10/month, or about $5–7/month billed yearly",
+    "otherPlans": [
+      "Unlimited — higher price for unlimited rewrites"
+    ],
+    "pricingNote": "US prices. Sources disagree on the exact price, so check wordtune.com/plans before paying.",
+    "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
   }

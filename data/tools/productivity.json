@@ -23,10 +23,22 @@
       "AI meeting notes"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create a free account at notion.com." },
-      { "title": "Start from a template", "text": "Pick a template such as a student planner or task list." },
-      { "title": "Add your pages", "text": "Type / to add headings, lists, tables and more." },
-      { "title": "Use AI on a page", "text": "Press space on an empty line or select text to ask AI to write, summarise or translate." }
+      {
+        "title": "Sign up",
+        "text": "Create a free account at notion.com."
+      },
+      {
+        "title": "Start from a template",
+        "text": "Pick a template such as a student planner or task list."
+      },
+      {
+        "title": "Add your pages",
+        "text": "Type / to add headings, lists, tables and more."
+      },
+      {
+        "title": "Use AI on a page",
+        "text": "Press space on an empty line or select text to ask AI to write, summarise or translate."
+      }
     ],
     "tips": [
       "Keep a simple structure: one page per subject or project.",
@@ -41,6 +53,131 @@
     "cheapestPaidPlan": "Full AI on Business — $20/member/month yearly",
     "pricingNote": "US prices. App store prices in Pakistan may be different.",
     "priceCheckedOn": "2026-11-24",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "clickup",
+    "name": "ClickUp",
+    "website": "https://clickup.com",
+    "affiliateUrl": "",
+    "shortDescription": "Project management for tasks, docs and teams, with an AI assistant.",
+    "bestFor": "Teams that want tasks, projects and docs in one app, with AI to help",
+    "about": [
+      "ClickUp is a project management app for tasks, projects, documents, goals and team chat. It has a generous free plan.",
+      "Its AI, ClickUp Brain, can write task updates, summarise projects and answer questions about your work. It's a paid add-on."
+    ],
+    "useCases": [
+      "Managing team projects",
+      "Personal task lists",
+      "Client work for agencies and freelancers",
+      "Team documents and wikis"
+    ],
+    "features": [
+      "Tasks in list, board and calendar views",
+      "Docs and wikis",
+      "Time tracking and goals",
+      "ClickUp Brain AI add-on"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Create a free account at clickup.com."
+      },
+      {
+        "title": "Create a space",
+        "text": "Make a space for a team or project, and add lists."
+      },
+      {
+        "title": "Add tasks",
+        "text": "Add tasks with due dates, assignees and priorities."
+      },
+      {
+        "title": "Pick a view",
+        "text": "Switch between list, board and calendar."
+      },
+      {
+        "title": "Try the AI",
+        "text": "Add ClickUp Brain to summarise projects and write updates."
+      }
+    ],
+    "tips": [
+      "Start with a template instead of building everything yourself.",
+      "Keep it simple at first; ClickUp has many features you don't need on day one."
+    ],
+    "limitations": [
+      "So many features can feel overwhelming.",
+      "The AI costs extra on top of the plan."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free forever plan for personal use and small teams, with storage limits.",
+    "cheapestPaidPlan": "Unlimited — about $7/user/month",
+    "otherPlans": [
+      "Business — about $12/user/month",
+      "Brain AI add-on — about $9/user/month"
+    ],
+    "pricingNote": "US prices, billed yearly. Check clickup.com/pricing for monthly prices.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "motion",
+    "name": "Motion",
+    "website": "https://www.usemotion.com",
+    "affiliateUrl": "",
+    "shortDescription": "An AI planner that builds your daily schedule from your tasks and meetings.",
+    "bestFor": "Busy people who want AI to plan their day around tasks and meetings",
+    "about": [
+      "Motion puts your tasks into your calendar for you. Add tasks with deadlines and how long they take, and it builds your schedule around your meetings, and re-plans when things change.",
+      "It also has projects, docs and AI meeting notes."
+    ],
+    "useCases": [
+      "Planning your work day",
+      "Managing many deadlines",
+      "Small team project planning",
+      "Protecting time for focused work"
+    ],
+    "features": [
+      "Automatic daily schedule",
+      "Re-plans when meetings move",
+      "Projects and tasks",
+      "AI meeting notes"
+    ],
+    "howToUse": [
+      {
+        "title": "Start a trial",
+        "text": "Sign up at usemotion.com."
+      },
+      {
+        "title": "Connect your calendar",
+        "text": "Link Google or Outlook calendar."
+      },
+      {
+        "title": "Add tasks",
+        "text": "Give each task a deadline, duration and priority."
+      },
+      {
+        "title": "Let it plan",
+        "text": "Motion places tasks in your free time and updates the plan through the day."
+      }
+    ],
+    "tips": [
+      "Be realistic about how long tasks take.",
+      "Set your working hours so it doesn't schedule tasks at night."
+    ],
+    "limitations": [
+      "There's no free plan, only a trial.",
+      "Expensive compared with simple to-do apps."
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No free plan; a free trial is available.",
+    "cheapestPaidPlan": "Pro AI — about $49/month ($29/month yearly)",
+    "otherPlans": [
+      "Business AI — about $69/month ($39/month yearly)"
+    ],
+    "pricingNote": "US prices for one person. Check usemotion.com for current prices.",
+    "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
   }

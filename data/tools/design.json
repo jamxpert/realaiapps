@@ -25,11 +25,26 @@
       "AI image generation and writing"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create a free account at canva.com or install the app." },
-      { "title": "Search for a template", "text": "Type what you are making, such as \"YouTube thumbnail\" or \"CV\", and choose a template." },
-      { "title": "Change the content", "text": "Click text to edit it, drag in your own photos, and change colours." },
-      { "title": "Use AI if needed", "text": "Open Magic Studio to generate an image, write text or remove a background." },
-      { "title": "Download or share", "text": "Click Share > Download and choose PNG for images or PDF for print." }
+      {
+        "title": "Sign up",
+        "text": "Create a free account at canva.com or install the app."
+      },
+      {
+        "title": "Search for a template",
+        "text": "Type what you are making, such as \"YouTube thumbnail\" or \"CV\", and choose a template."
+      },
+      {
+        "title": "Change the content",
+        "text": "Click text to edit it, drag in your own photos, and change colours."
+      },
+      {
+        "title": "Use AI if needed",
+        "text": "Open Magic Studio to generate an image, write text or remove a background."
+      },
+      {
+        "title": "Download or share",
+        "text": "Click Share > Download and choose PNG for images or PDF for print."
+      }
     ],
     "tips": [
       "Set up your brand colours and fonts once so every design matches.",
@@ -71,10 +86,22 @@
       "Templates for cards, posts and more"
     ],
     "howToUse": [
-      { "title": "Sign in", "text": "Go to designer.microsoft.com and sign in with a free Microsoft account." },
-      { "title": "Describe your design", "text": "Type what you want, for example \"wedding invitation, gold and white, Mehndi on 12 December\"." },
-      { "title": "Pick one", "text": "Choose the design you like from the results." },
-      { "title": "Edit and download", "text": "Change text and pictures, then download." }
+      {
+        "title": "Sign in",
+        "text": "Go to designer.microsoft.com and sign in with a free Microsoft account."
+      },
+      {
+        "title": "Describe your design",
+        "text": "Type what you want, for example \"wedding invitation, gold and white, Mehndi on 12 December\"."
+      },
+      {
+        "title": "Pick one",
+        "text": "Choose the design you like from the results."
+      },
+      {
+        "title": "Edit and download",
+        "text": "Change text and pictures, then download."
+      }
     ],
     "tips": [
       "Put the exact words you want in your prompt.",
@@ -116,10 +143,22 @@
       "Works with people, products, animals and cars"
     ],
     "howToUse": [
-      { "title": "Open the website", "text": "Go to remove.bg. No account is needed to try it." },
-      { "title": "Upload a photo", "text": "Click Upload Image or paste a picture." },
-      { "title": "Wait a few seconds", "text": "The background is removed automatically." },
-      { "title": "Edit and download", "text": "Add a background colour if you want, then download." }
+      {
+        "title": "Open the website",
+        "text": "Go to remove.bg. No account is needed to try it."
+      },
+      {
+        "title": "Upload a photo",
+        "text": "Click Upload Image or paste a picture."
+      },
+      {
+        "title": "Wait a few seconds",
+        "text": "The background is removed automatically."
+      },
+      {
+        "title": "Edit and download",
+        "text": "Add a background colour if you want, then download."
+      }
     ],
     "tips": [
       "Photos with a clear subject and good light give the cleanest cut-out.",
@@ -134,6 +173,70 @@
     "cheapestPaidPlan": "Subscription from about $9/month (40 credits)",
     "pricingNote": "US prices. One credit is one full-resolution image. Unused credits roll over up to a limit.",
     "priceCheckedOn": "2026-11-28",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "photoroom",
+    "name": "Photoroom",
+    "website": "https://www.photoroom.com",
+    "affiliateUrl": "",
+    "shortDescription": "Makes professional product photos on your phone: remove backgrounds, add scenes.",
+    "bestFor": "Online sellers who want clean product photos from their phone",
+    "about": [
+      "Photoroom removes the background from a photo and puts your product on a clean background or an AI-made scene, like a marble table or a beach.",
+      "It's built for online sellers, with templates for marketplaces and Instagram, and it can edit many photos at once."
+    ],
+    "useCases": [
+      "Product photos for an online store",
+      "Daraz, Etsy and Amazon listings",
+      "Instagram product posts",
+      "Profile pictures"
+    ],
+    "features": [
+      "One-tap background removal",
+      "AI backgrounds and scenes",
+      "Batch editing",
+      "Templates for marketplaces and social media"
+    ],
+    "howToUse": [
+      {
+        "title": "Install the app",
+        "text": "Download Photoroom on your phone, or use photoroom.com."
+      },
+      {
+        "title": "Take or upload a photo",
+        "text": "Use good light and keep the product in focus."
+      },
+      {
+        "title": "Remove the background",
+        "text": "It happens automatically. Fix edges if needed."
+      },
+      {
+        "title": "Choose a background",
+        "text": "Pick a plain colour, a template or an AI scene."
+      },
+      {
+        "title": "Export",
+        "text": "Save the photo in the size your store or platform needs."
+      }
+    ],
+    "tips": [
+      "Daylight near a window gives the best results.",
+      "Use a plain white background for marketplaces that require it."
+    ],
+    "limitations": [
+      "Free exports have a Photoroom watermark.",
+      "AI scenes can look fake for some products, so check the result."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Basic editing and background removal; exports have a watermark.",
+    "cheapestPaidPlan": "Pro — about $12.99/month or $89.99/year",
+    "otherPlans": [
+      "Max — about $34.99/month"
+    ],
+    "pricingNote": "US prices. App store prices in Pakistan may be different.",
+    "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
   }

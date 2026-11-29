@@ -25,11 +25,26 @@
       "Imports your VS Code settings and extensions"
     ],
     "howToUse": [
-      { "title": "Download and install", "text": "Download Cursor from cursor.com for Windows, Mac or Linux and sign in." },
-      { "title": "Import VS Code settings", "text": "On first start, choose to import your VS Code extensions and settings." },
-      { "title": "Open your project folder", "text": "Use File > Open Folder. Cursor indexes the code so the AI understands it." },
-      { "title": "Ask the agent", "text": "Open the AI panel and describe the change, for example \"add a dark mode toggle to the settings page\"." },
-      { "title": "Review every change", "text": "Cursor shows a diff. Read it, accept or reject parts, and run your app to test." }
+      {
+        "title": "Download and install",
+        "text": "Download Cursor from cursor.com for Windows, Mac or Linux and sign in."
+      },
+      {
+        "title": "Import VS Code settings",
+        "text": "On first start, choose to import your VS Code extensions and settings."
+      },
+      {
+        "title": "Open your project folder",
+        "text": "Use File > Open Folder. Cursor indexes the code so the AI understands it."
+      },
+      {
+        "title": "Ask the agent",
+        "text": "Open the AI panel and describe the change, for example \"add a dark mode toggle to the settings page\"."
+      },
+      {
+        "title": "Review every change",
+        "text": "Cursor shows a diff. Read it, accept or reject parts, and run your app to test."
+      }
     ],
     "tips": [
       "Use git and commit before big AI changes, so you can undo easily.",
@@ -44,7 +59,10 @@
     "freePlan": true,
     "freePlanDetails": "Hobby plan with limited AI completions and requests.",
     "cheapestPaidPlan": "Pro — $20/month ($16/month billed yearly)",
-    "otherPlans": ["Pro+ — $60/month", "Ultra — $200/month"],
+    "otherPlans": [
+      "Pro+ — $60/month",
+      "Ultra — $200/month"
+    ],
     "pricingNote": "US prices. Paid plans include a monthly amount of AI usage.",
     "priceCheckedOn": "2026-11-28",
     "urduSupport": "unknown",
@@ -74,11 +92,26 @@
       "Coding agent that works on GitHub issues"
     ],
     "howToUse": [
-      { "title": "Sign in to GitHub", "text": "You need a free GitHub account." },
-      { "title": "Turn on Copilot", "text": "Go to github.com/features/copilot and start the free plan, or apply for student access through GitHub Education." },
-      { "title": "Install the extension", "text": "In VS Code, install the GitHub Copilot extension and sign in with GitHub." },
-      { "title": "Start typing", "text": "Write a comment describing what you want, then press Tab to accept the suggestion." },
-      { "title": "Open Copilot Chat", "text": "Ask questions like \"explain this function\" or \"why does this throw an error?\"." }
+      {
+        "title": "Sign in to GitHub",
+        "text": "You need a free GitHub account."
+      },
+      {
+        "title": "Turn on Copilot",
+        "text": "Go to github.com/features/copilot and start the free plan, or apply for student access through GitHub Education."
+      },
+      {
+        "title": "Install the extension",
+        "text": "In VS Code, install the GitHub Copilot extension and sign in with GitHub."
+      },
+      {
+        "title": "Start typing",
+        "text": "Write a comment describing what you want, then press Tab to accept the suggestion."
+      },
+      {
+        "title": "Open Copilot Chat",
+        "text": "Ask questions like \"explain this function\" or \"why does this throw an error?\"."
+      }
     ],
     "tips": [
       "A clear comment above a function gives much better suggestions.",
@@ -92,7 +125,9 @@
     "freePlan": true,
     "freePlanDetails": "Up to 2,000 code completions per month and limited chat. Free for verified students and teachers.",
     "cheapestPaidPlan": "Pro — $10/month or $100/year",
-    "otherPlans": ["Pro+ — $39/month"],
+    "otherPlans": [
+      "Pro+ — $39/month"
+    ],
     "pricingNote": "US prices. GitHub has changed how usage is counted in 2026, so check the website for current limits.",
     "priceCheckedOn": "2026-11-28",
     "urduSupport": "unknown",
@@ -123,11 +158,26 @@
       "Works in terminal, VS Code, JetBrains, desktop and web"
     ],
     "howToUse": [
-      { "title": "Get a plan", "text": "Claude Code needs a paid Claude plan (Pro or higher) or API credit." },
-      { "title": "Install it", "text": "Follow the install steps on Anthropic's website, or install the VS Code extension." },
-      { "title": "Open your project", "text": "Start Claude Code in your project folder and sign in." },
-      { "title": "Describe the task", "text": "Say what you want and how to check it, for example \"fix the failing login test and run the tests again\"." },
-      { "title": "Review and approve", "text": "Read each proposed change and approve it, or ask for a different approach." }
+      {
+        "title": "Get a plan",
+        "text": "Claude Code needs a paid Claude plan (Pro or higher) or API credit."
+      },
+      {
+        "title": "Install it",
+        "text": "Follow the install steps on Anthropic's website, or install the VS Code extension."
+      },
+      {
+        "title": "Open your project",
+        "text": "Start Claude Code in your project folder and sign in."
+      },
+      {
+        "title": "Describe the task",
+        "text": "Say what you want and how to check it, for example \"fix the failing login test and run the tests again\"."
+      },
+      {
+        "title": "Review and approve",
+        "text": "Read each proposed change and approve it, or ask for a different approach."
+      }
     ],
     "tips": [
       "Add a CLAUDE.md file with your project's commands and rules.",
@@ -142,7 +192,9 @@
     "freePlan": false,
     "freePlanDetails": "No free plan. It is included in paid Claude plans.",
     "cheapestPaidPlan": "Included in Claude Pro — $20/month ($17/month billed yearly)",
-    "otherPlans": ["Claude Max — from $100/month"],
+    "otherPlans": [
+      "Claude Max — from $100/month"
+    ],
     "pricingNote": "US prices. Usage is shared with your normal Claude chats.",
     "priceCheckedOn": "2026-11-28",
     "urduSupport": "unknown",
@@ -172,11 +224,26 @@
       "Built-in database and secret storage"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create an account at replit.com." },
-      { "title": "Describe your app", "text": "On the home page, type what you want to build, for example \"a to-do app with login\"." },
-      { "title": "Review the plan", "text": "The agent proposes a plan. Change it or approve it." },
-      { "title": "Test and ask for changes", "text": "Try the app in the preview and tell the agent what to fix or add." },
-      { "title": "Publish", "text": "Click Publish to put it online with a link you can share." }
+      {
+        "title": "Sign up",
+        "text": "Create an account at replit.com."
+      },
+      {
+        "title": "Describe your app",
+        "text": "On the home page, type what you want to build, for example \"a to-do app with login\"."
+      },
+      {
+        "title": "Review the plan",
+        "text": "The agent proposes a plan. Change it or approve it."
+      },
+      {
+        "title": "Test and ask for changes",
+        "text": "Try the app in the preview and tell the agent what to fix or add."
+      },
+      {
+        "title": "Publish",
+        "text": "Click Publish to put it online with a link you can share."
+      }
     ],
     "tips": [
       "Start small, get it working, then add features one at a time.",
@@ -219,11 +286,26 @@
       "GitHub sync so you own the code"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create an account at lovable.dev." },
-      { "title": "Describe your app", "text": "Write what it is for, who uses it and the main pages. You can attach a screenshot or sketch." },
-      { "title": "Check the first version", "text": "Look at the preview and click through it." },
-      { "title": "Ask for changes one at a time", "text": "Small, clear requests work best: \"make the header blue\", \"add a contact form\"." },
-      { "title": "Publish", "text": "Publish to get a link, and connect your own domain if you want." }
+      {
+        "title": "Sign up",
+        "text": "Create an account at lovable.dev."
+      },
+      {
+        "title": "Describe your app",
+        "text": "Write what it is for, who uses it and the main pages. You can attach a screenshot or sketch."
+      },
+      {
+        "title": "Check the first version",
+        "text": "Look at the preview and click through it."
+      },
+      {
+        "title": "Ask for changes one at a time",
+        "text": "Small, clear requests work best: \"make the header blue\", \"add a contact form\"."
+      },
+      {
+        "title": "Publish",
+        "text": "Publish to get a link, and connect your own domain if you want."
+      }
     ],
     "tips": [
       "Plan your pages and features before you start, so you use fewer credits.",
@@ -266,10 +348,22 @@
       "Copy code into your own project"
     ],
     "howToUse": [
-      { "title": "Sign in", "text": "Go to v0.app and sign in with a Vercel account." },
-      { "title": "Describe or upload", "text": "Type what you want or attach a screenshot of a design you like." },
-      { "title": "Refine in chat", "text": "Ask for changes to colours, layout and content." },
-      { "title": "Publish or export", "text": "Deploy to Vercel, or copy the code into your project." }
+      {
+        "title": "Sign in",
+        "text": "Go to v0.app and sign in with a Vercel account."
+      },
+      {
+        "title": "Describe or upload",
+        "text": "Type what you want or attach a screenshot of a design you like."
+      },
+      {
+        "title": "Refine in chat",
+        "text": "Ask for changes to colours, layout and content."
+      },
+      {
+        "title": "Publish or export",
+        "text": "Deploy to Vercel, or copy the code into your project."
+      }
     ],
     "tips": [
       "Name the style you want: \"minimal\", \"dark\", \"like a SaaS landing page\".",
@@ -285,6 +379,134 @@
     "cheapestPaidPlan": "Plus — $30/month",
     "pricingNote": "US prices. Reports say the older $20 Premium plan is closed to new users. Check the website.",
     "priceCheckedOn": "2026-11-28",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "windsurf",
+    "name": "Windsurf",
+    "website": "https://windsurf.com",
+    "affiliateUrl": "",
+    "shortDescription": "An AI code editor with an agent that plans and makes changes across your project.",
+    "bestFor": "Developers who want a Cursor-style AI editor with a capable built-in agent",
+    "about": [
+      "Windsurf is an AI code editor based on VS Code. Its agent, Cascade, can understand your whole project, plan a change, edit many files and run commands.",
+      "It's a close alternative to Cursor, with a free plan to try it."
+    ],
+    "useCases": [
+      "Writing new features with an AI agent",
+      "Understanding a large codebase",
+      "Fixing bugs and errors",
+      "Refactoring code"
+    ],
+    "features": [
+      "Cascade agent that edits many files",
+      "Code completion as you type",
+      "Chat about your whole project",
+      "VS Code extensions and settings"
+    ],
+    "howToUse": [
+      {
+        "title": "Download Windsurf",
+        "text": "Install it from windsurf.com for Windows, Mac or Linux."
+      },
+      {
+        "title": "Import your settings",
+        "text": "Bring your VS Code extensions and settings across when asked."
+      },
+      {
+        "title": "Open your project",
+        "text": "Open a folder so the AI can read your code."
+      },
+      {
+        "title": "Ask Cascade",
+        "text": "Describe a change or a bug. Review each change before accepting it."
+      }
+    ],
+    "tips": [
+      "Give the agent small, clear tasks and check each change.",
+      "Commit to Git before big changes so you can undo them."
+    ],
+    "examplePrompt": "Add a dark mode toggle to the settings page. Save the choice in localStorage and follow the existing code style.",
+    "limitations": [
+      "The free plan has daily and weekly usage limits.",
+      "AI-written code can contain bugs, so always review and test it."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free plan with limited daily and weekly AI usage.",
+    "cheapestPaidPlan": "Pro — about $20/month",
+    "otherPlans": [
+      "Max — about $200/month",
+      "Teams — about $40/user/month"
+    ],
+    "pricingNote": "US prices. Windsurf changed its plans in March 2026; people who subscribed earlier may pay less. Check windsurf.com.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "bolt",
+    "name": "Bolt.new",
+    "website": "https://bolt.new",
+    "affiliateUrl": "",
+    "shortDescription": "Builds full web apps from a prompt in your browser, ready to put online.",
+    "bestFor": "Building and launching a web app from a description, right in the browser",
+    "about": [
+      "Bolt.new builds a working web app from a description. It writes the code, shows a live preview and lets you keep improving the app by chatting.",
+      "Everything runs in your browser, and you can put the app online with one click."
+    ],
+    "useCases": [
+      "Testing a startup idea quickly",
+      "Building a simple business app",
+      "Making a landing page or dashboard",
+      "Learning how web apps are built"
+    ],
+    "features": [
+      "Full app from a prompt",
+      "Live preview while it builds",
+      "Edit by chatting or in the code",
+      "One-click deploy"
+    ],
+    "howToUse": [
+      {
+        "title": "Open Bolt",
+        "text": "Go to bolt.new and sign in."
+      },
+      {
+        "title": "Describe your app",
+        "text": "Write what the app should do, who it's for and the main pages."
+      },
+      {
+        "title": "Watch it build",
+        "text": "Bolt writes the code and shows a live preview."
+      },
+      {
+        "title": "Improve it",
+        "text": "Ask for changes one at a time: a new page, a fix, a different colour."
+      },
+      {
+        "title": "Publish",
+        "text": "Deploy it when you're happy, or download the code."
+      }
+    ],
+    "tips": [
+      "Start simple and add features one at a time.",
+      "Each request uses tokens, so clear, specific requests save money."
+    ],
+    "examplePrompt": "Build a simple expense tracker. I can add an expense with amount, category and date, see a list, and see a monthly total by category as a chart.",
+    "limitations": [
+      "Big or complex apps use tokens quickly.",
+      "Have a developer check apps that handle payments or private data."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "1 million tokens a month, with a daily limit.",
+    "cheapestPaidPlan": "Pro — $25/month (about 10 million tokens)",
+    "otherPlans": [
+      "Bigger Pro plans — $50 and $100/month",
+      "Teams — $30/member/month"
+    ],
+    "pricingNote": "US prices. Unused tokens roll over on paid plans.",
+    "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
   }

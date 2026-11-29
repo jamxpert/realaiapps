@@ -17,7 +17,7 @@ export function ThemeToggle() {
       type="button"
       onClick={toggleTheme}
       aria-label="Switch between dark and light theme"
-      className="grid size-11 place-items-center rounded-lg text-muted hover:text-fg"
+      className="grid size-11 place-items-center rounded-lg text-muted transition-colors hover:bg-surface hover:text-fg"
     >
       {/* CSS picks the icon, so server and client markup always match. */}
       <svg

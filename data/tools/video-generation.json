@@ -23,11 +23,26 @@
       "Free daily credits"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create an account at klingai.com." },
-      { "title": "Choose image or text to video", "text": "Image to video usually gives more control. Upload a clear photo." },
-      { "title": "Describe the movement", "text": "Say what moves and how: \"the camera slowly pushes in, her hair moves in the wind\"." },
-      { "title": "Generate and wait", "text": "Generation can take a few minutes. Try a few versions." },
-      { "title": "Download and edit", "text": "Download the clip and put clips together in CapCut or another editor." }
+      {
+        "title": "Sign up",
+        "text": "Create an account at klingai.com."
+      },
+      {
+        "title": "Choose image or text to video",
+        "text": "Image to video usually gives more control. Upload a clear photo."
+      },
+      {
+        "title": "Describe the movement",
+        "text": "Say what moves and how: \"the camera slowly pushes in, her hair moves in the wind\"."
+      },
+      {
+        "title": "Generate and wait",
+        "text": "Generation can take a few minutes. Try a few versions."
+      },
+      {
+        "title": "Download and edit",
+        "text": "Download the clip and put clips together in CapCut or another editor."
+      }
     ],
     "tips": [
       "Describe camera movement (pan, zoom, tracking shot) for more cinematic results.",
@@ -70,10 +85,22 @@
       "Editing tools such as object removal"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create an account at runwayml.com." },
-      { "title": "Pick a tool", "text": "Choose video generation, or an editing tool." },
-      { "title": "Add an image and prompt", "text": "Upload a starting image if you have one and describe the motion." },
-      { "title": "Generate and compare", "text": "Generate a few versions and keep the best." }
+      {
+        "title": "Sign up",
+        "text": "Create an account at runwayml.com."
+      },
+      {
+        "title": "Pick a tool",
+        "text": "Choose video generation, or an editing tool."
+      },
+      {
+        "title": "Add an image and prompt",
+        "text": "Upload a starting image if you have one and describe the motion."
+      },
+      {
+        "title": "Generate and compare",
+        "text": "Generate a few versions and keep the best."
+      }
     ],
     "tips": [
       "Start from a strong image: it gives more control than text alone.",
@@ -115,11 +142,26 @@
       "Templates for common video types"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create a free account at heygen.com." },
-      { "title": "Choose an avatar", "text": "Pick a stock avatar, or record a short clip to create your own." },
-      { "title": "Add your script", "text": "Type or paste the script and choose a voice and language." },
-      { "title": "Add scenes", "text": "Add backgrounds, text and images for each scene." },
-      { "title": "Generate", "text": "Generate the video and download it." }
+      {
+        "title": "Sign up",
+        "text": "Create a free account at heygen.com."
+      },
+      {
+        "title": "Choose an avatar",
+        "text": "Pick a stock avatar, or record a short clip to create your own."
+      },
+      {
+        "title": "Add your script",
+        "text": "Type or paste the script and choose a voice and language."
+      },
+      {
+        "title": "Add scenes",
+        "text": "Add backgrounds, text and images for each scene."
+      },
+      {
+        "title": "Generate",
+        "text": "Generate the video and download it."
+      }
     ],
     "tips": [
       "Write short sentences. They sound more natural from an avatar.",
@@ -161,10 +203,22 @@
       "Templates for business videos"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create an account at synthesia.io." },
-      { "title": "Choose a template", "text": "Pick a template and an avatar." },
-      { "title": "Write the script", "text": "Add text for each scene. The avatar reads it." },
-      { "title": "Generate and share", "text": "Generate the video and download or share a link." }
+      {
+        "title": "Sign up",
+        "text": "Create an account at synthesia.io."
+      },
+      {
+        "title": "Choose a template",
+        "text": "Pick a template and an avatar."
+      },
+      {
+        "title": "Write the script",
+        "text": "Add text for each scene. The avatar reads it."
+      },
+      {
+        "title": "Generate and share",
+        "text": "Generate the video and download or share a link."
+      }
     ],
     "tips": [
       "Break the script into short scenes, like slides.",
@@ -179,6 +233,129 @@
     "cheapestPaidPlan": "Starter — about $18/month billed yearly",
     "pricingNote": "US prices. Monthly billing costs more.",
     "priceCheckedOn": "2026-11-28",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "pika",
+    "name": "Pika",
+    "website": "https://pika.art",
+    "affiliateUrl": "",
+    "shortDescription": "Fun, quick AI video clips from text or a photo, with creative effects.",
+    "bestFor": "Fun, creative short video clips and effects for social media",
+    "about": [
+      "Pika makes short AI video clips from a text prompt or a photo. It's known for creative effects, like making objects melt, explode or transform.",
+      "It's quick and simple, which makes it popular for social media content."
+    ],
+    "useCases": [
+      "Fun effects for Reels and TikToks",
+      "Bringing a photo to life",
+      "Short creative clips",
+      "Video ideas and concepts"
+    ],
+    "features": [
+      "Text to video",
+      "Photo to video",
+      "Creative effects",
+      "Simple, quick interface"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Go to pika.art and create an account."
+      },
+      {
+        "title": "Choose text or image",
+        "text": "Write a prompt, or upload a photo to animate."
+      },
+      {
+        "title": "Try an effect",
+        "text": "Pick one of the creative effects if you want."
+      },
+      {
+        "title": "Generate",
+        "text": "Wait for the clip, then download or try again."
+      }
+    ],
+    "tips": [
+      "Describe the movement you want: \"camera slowly zooms in\", \"leaves blowing\".",
+      "Short, clear prompts work best."
+    ],
+    "examplePrompt": "A cup of chai on a wooden table, steam rising, warm morning light, camera slowly moves closer.",
+    "limitations": [
+      "Clips are short, a few seconds each.",
+      "Free videos have a watermark and limited credits."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Limited free credits; videos have a watermark.",
+    "cheapestPaidPlan": "Starter — about $10/month ($8/month yearly)",
+    "otherPlans": [
+      "Creator — about $35/month ($28/month yearly)",
+      "Fancy — about $95/month"
+    ],
+    "pricingNote": "US prices. Pika renamed its plans in 2026, so check pika.art/pricing.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "luma-ai",
+    "name": "Luma Dream Machine",
+    "website": "https://lumalabs.ai/dream-machine",
+    "affiliateUrl": "",
+    "shortDescription": "Smooth, realistic AI video and images from text or photos.",
+    "bestFor": "Smooth, cinematic AI video clips at a low starting price",
+    "about": [
+      "Dream Machine from Luma AI makes realistic, smooth video clips from text or images. It's known for natural camera movement and lighting.",
+      "You can also make images, extend clips and set the first and last frame of a video."
+    ],
+    "useCases": [
+      "Cinematic clips for videos and ads",
+      "Animating product photos",
+      "Music video and short film ideas",
+      "Social media content"
+    ],
+    "features": [
+      "Text and image to video",
+      "Natural camera motion",
+      "Start and end frames",
+      "Extend clips"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Go to lumalabs.ai/dream-machine and create an account."
+      },
+      {
+        "title": "Write a prompt or add an image",
+        "text": "Describe the scene, or upload a photo to animate."
+      },
+      {
+        "title": "Add camera movement",
+        "text": "Say how the camera should move, for example \"slow pan left\"."
+      },
+      {
+        "title": "Generate and extend",
+        "text": "Download the clip, or extend it to make it longer."
+      }
+    ],
+    "tips": [
+      "Use a start and end image to control exactly how the clip moves.",
+      "Describe lighting and mood for a more cinematic look."
+    ],
+    "examplePrompt": "Drone shot flying over Hunza valley at sunrise, golden light on the mountains, slow forward movement, cinematic.",
+    "limitations": [
+      "Clips are short; longer videos need several clips joined together.",
+      "Credits run out quickly at higher quality."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Limited free use to try it; check the website for current limits.",
+    "cheapestPaidPlan": "Lite — about $9.99/month ($7.99/month yearly)",
+    "otherPlans": [
+      "Plus — about $30/month"
+    ],
+    "pricingNote": "US prices. Luma changed its plans in March 2026, so check the website for current credits.",
+    "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
   }

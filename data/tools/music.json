@@ -23,11 +23,26 @@
       "Extend and remix songs"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create a free account at suno.com." },
-      { "title": "Click Create", "text": "Describe the song: style, mood, instruments and topic." },
-      { "title": "Use Custom mode for your lyrics", "text": "Paste your own lyrics and describe the style separately." },
-      { "title": "Generate and pick", "text": "Each generation gives you two versions. Keep the better one." },
-      { "title": "Download", "text": "Download the song. Check the licence before using it commercially." }
+      {
+        "title": "Sign up",
+        "text": "Create a free account at suno.com."
+      },
+      {
+        "title": "Click Create",
+        "text": "Describe the song: style, mood, instruments and topic."
+      },
+      {
+        "title": "Use Custom mode for your lyrics",
+        "text": "Paste your own lyrics and describe the style separately."
+      },
+      {
+        "title": "Generate and pick",
+        "text": "Each generation gives you two versions. Keep the better one."
+      },
+      {
+        "title": "Download",
+        "text": "Download the song. Check the licence before using it commercially."
+      }
     ],
     "tips": [
       "Name the genre, tempo and instruments: \"slow acoustic, guitar and tabla, soft female vocals\".",
@@ -41,9 +56,139 @@
     "freePlan": true,
     "freePlanDetails": "Daily free credits for a few songs. No commercial use.",
     "cheapestPaidPlan": "Pro — $10/month ($8/month yearly)",
-    "otherPlans": ["Premier — about $30/month ($24/month yearly)"],
+    "otherPlans": [
+      "Premier — about $30/month ($24/month yearly)"
+    ],
     "pricingNote": "US prices. Paid plans include commercial use rights for new songs.",
     "priceCheckedOn": "2026-11-28",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "soundraw",
+    "name": "Soundraw",
+    "website": "https://soundraw.io",
+    "affiliateUrl": "",
+    "shortDescription": "Royalty-free AI background music you can customise for videos.",
+    "bestFor": "Royalty-free background music for YouTube and videos, customised to fit",
+    "about": [
+      "Soundraw makes instrumental background music with AI. Choose a mood, genre and length, and it creates tracks you can then shape: make the intro shorter, the chorus louder or remove instruments.",
+      "Paid plans include a licence to use the music in YouTube videos, ads and other projects."
+    ],
+    "useCases": [
+      "Background music for YouTube videos",
+      "Music for ads and reels",
+      "Podcast intros",
+      "Music for presentations"
+    ],
+    "features": [
+      "Choose mood, genre, length and tempo",
+      "Edit sections and instruments",
+      "Royalty-free licence on paid plans",
+      "Unlimited generations"
+    ],
+    "howToUse": [
+      {
+        "title": "Open Soundraw",
+        "text": "Go to soundraw.io."
+      },
+      {
+        "title": "Pick mood, genre and length",
+        "text": "Set how long your video is."
+      },
+      {
+        "title": "Listen to the tracks",
+        "text": "Play the options it makes and pick one."
+      },
+      {
+        "title": "Customise",
+        "text": "Change the energy of sections, the tempo or instruments."
+      },
+      {
+        "title": "Download",
+        "text": "Downloading with a licence needs a paid plan."
+      }
+    ],
+    "tips": [
+      "Set the exact length of your video so the music ends at the right moment.",
+      "Lower the energy under talking parts so your voice stays clear."
+    ],
+    "limitations": [
+      "Instrumental only, no singing.",
+      "Downloads and the licence need a paid plan."
+    ],
+    "freePlan": false,
+    "freePlanDetails": "You can make and listen to tracks for free, but downloading needs a paid plan.",
+    "cheapestPaidPlan": "Creator — about $19.99/month ($16.99/month yearly)",
+    "otherPlans": [
+      "Artist plans — from about $29.99/month"
+    ],
+    "pricingNote": "US prices. Prices can be different by country and during sales.",
+    "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "aiva",
+    "name": "AIVA",
+    "website": "https://www.aiva.ai",
+    "affiliateUrl": "",
+    "shortDescription": "AI composer for orchestral, cinematic and game music, with MIDI export.",
+    "bestFor": "Cinematic, orchestral and game soundtracks you can edit as MIDI",
+    "about": [
+      "AIVA composes instrumental music in many styles, especially cinematic, orchestral, piano and game music. You can start from a style or upload a reference track.",
+      "It exports MIDI, so musicians can open the music in their own software and edit every note."
+    ],
+    "useCases": [
+      "Soundtracks for short films and games",
+      "Background music for videos",
+      "Ideas for composers",
+      "Piano and orchestral pieces"
+    ],
+    "features": [
+      "Over 250 styles",
+      "Compose from a reference track",
+      "MIDI and audio export",
+      "Edit the music in the browser"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Create a free account at aiva.ai."
+      },
+      {
+        "title": "Create a track",
+        "text": "Pick a style, or upload a song as a reference."
+      },
+      {
+        "title": "Set length and mood",
+        "text": "Choose the key, tempo and duration."
+      },
+      {
+        "title": "Edit",
+        "text": "Change instruments or regenerate parts you don't like."
+      },
+      {
+        "title": "Download",
+        "text": "Export as MP3, or MIDI to edit elsewhere."
+      }
+    ],
+    "tips": [
+      "Upload a reference track to get music in a similar mood.",
+      "Musicians: export MIDI and finish the track in your own software."
+    ],
+    "limitations": [
+      "On Free and Standard plans, AIVA keeps the copyright; only Pro gives you full ownership.",
+      "Free tracks need credit to AIVA and can't be used commercially."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "3 downloads a month, non-commercial use, credit to AIVA required.",
+    "cheapestPaidPlan": "Standard — about €15/month (€11/month yearly)",
+    "otherPlans": [
+      "Pro — about €49/month (€33/month yearly), with full copyright"
+    ],
+    "pricingNote": "Prices are in euros. Standard allows earning money from videos on YouTube, TikTok and similar platforms.",
+    "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
   }

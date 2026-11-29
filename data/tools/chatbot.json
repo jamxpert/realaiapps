@@ -26,11 +26,26 @@
       "Memory and custom instructions so it remembers your preferences"
     ],
     "howToUse": [
-      { "title": "Create an account", "text": "Go to chatgpt.com or install the app and sign up with Google, Apple, Microsoft or an email address." },
-      { "title": "Say who you are and what you need", "text": "Start with context: \"I am a university student in Lahore. Help me...\". The more it knows, the better the answer." },
-      { "title": "Give the task and the format", "text": "Say exactly what you want back, for example \"5 bullet points\", \"a table\" or \"under 150 words\"." },
-      { "title": "Improve the answer in the same chat", "text": "Reply with changes: \"make it shorter\", \"more formal\", \"add examples\". You don't need to start again." },
-      { "title": "Check facts before you use them", "text": "Ask it to search the web and show sources for anything important, then open the links yourself." }
+      {
+        "title": "Create an account",
+        "text": "Go to chatgpt.com or install the app and sign up with Google, Apple, Microsoft or an email address."
+      },
+      {
+        "title": "Say who you are and what you need",
+        "text": "Start with context: \"I am a university student in Lahore. Help me...\". The more it knows, the better the answer."
+      },
+      {
+        "title": "Give the task and the format",
+        "text": "Say exactly what you want back, for example \"5 bullet points\", \"a table\" or \"under 150 words\"."
+      },
+      {
+        "title": "Improve the answer in the same chat",
+        "text": "Reply with changes: \"make it shorter\", \"more formal\", \"add examples\". You don't need to start again."
+      },
+      {
+        "title": "Check facts before you use them",
+        "text": "Ask it to search the web and show sources for anything important, then open the links yourself."
+      }
     ],
     "tips": [
       "You can type in Urdu or Roman Urdu and ask for the answer in either language.",
@@ -46,7 +61,9 @@
     "freePlan": true,
     "freePlanDetails": "Daily chat with limits on uploads, images and deep research.",
     "cheapestPaidPlan": "Go — $8/month",
-    "otherPlans": ["Plus — $20/month"],
+    "otherPlans": [
+      "Plus — $20/month"
+    ],
     "pricingNote": "US prices. App store prices in Pakistan may be different.",
     "priceCheckedOn": "2026-11-24",
     "urduSupport": "unknown",
@@ -77,10 +94,22 @@
       "Gemini Live for talking to it by voice on your phone"
     ],
     "howToUse": [
-      { "title": "Sign in with your Google account", "text": "Open gemini.google.com or the Gemini app. Your normal Gmail account is enough." },
-      { "title": "Ask your question", "text": "Type the task with some context and the format you want, just like any chatbot." },
-      { "title": "Turn on apps if you want them", "text": "In settings, connect Gmail, Drive or YouTube so you can ask things like \"find the invoice email from last week\"." },
-      { "title": "Use Deep Research for big questions", "text": "Choose Deep Research, describe what you need, approve the plan, and wait a few minutes for a report with sources." }
+      {
+        "title": "Sign in with your Google account",
+        "text": "Open gemini.google.com or the Gemini app. Your normal Gmail account is enough."
+      },
+      {
+        "title": "Ask your question",
+        "text": "Type the task with some context and the format you want, just like any chatbot."
+      },
+      {
+        "title": "Turn on apps if you want them",
+        "text": "In settings, connect Gmail, Drive or YouTube so you can ask things like \"find the invoice email from last week\"."
+      },
+      {
+        "title": "Use Deep Research for big questions",
+        "text": "Choose Deep Research, describe what you need, approve the plan, and wait a few minutes for a report with sources."
+      }
     ],
     "tips": [
       "Paste a YouTube link and ask \"give me the main points with timestamps\".",
@@ -96,7 +125,9 @@
     "freePlan": true,
     "freePlanDetails": "Check the website for current limits.",
     "cheapestPaidPlan": "Google AI Plus — $4.99/month",
-    "otherPlans": ["Google AI Pro — $19.99/month"],
+    "otherPlans": [
+      "Google AI Pro — $19.99/month"
+    ],
     "pricingNote": "US prices. App store prices in Pakistan may be different.",
     "priceCheckedOn": "2026-11-24",
     "urduSupport": "unknown",
@@ -127,10 +158,22 @@
       "Built into Word, Excel, PowerPoint and Outlook with Microsoft 365"
     ],
     "howToUse": [
-      { "title": "Open Copilot", "text": "Go to copilot.microsoft.com, open the Copilot app in Windows, or install the phone app." },
-      { "title": "Sign in with a Microsoft account", "text": "You can try it without signing in, but an account keeps your chat history and gives more use." },
-      { "title": "Ask your question", "text": "Write the task with context and the format you want." },
-      { "title": "Use it inside Office (paid)", "text": "With Microsoft 365, open Word or Excel and click the Copilot button to ask for help with that file." }
+      {
+        "title": "Open Copilot",
+        "text": "Go to copilot.microsoft.com, open the Copilot app in Windows, or install the phone app."
+      },
+      {
+        "title": "Sign in with a Microsoft account",
+        "text": "You can try it without signing in, but an account keeps your chat history and gives more use."
+      },
+      {
+        "title": "Ask your question",
+        "text": "Write the task with context and the format you want."
+      },
+      {
+        "title": "Use it inside Office (paid)",
+        "text": "With Microsoft 365, open Word or Excel and click the Copilot button to ask for help with that file."
+      }
     ],
     "tips": [
       "In Excel, ask \"explain this formula\" or \"add a column that calculates profit\".",
@@ -144,7 +187,9 @@
     "freePlan": true,
     "freePlanDetails": "Free chat, web search and image making with a Microsoft account.",
     "cheapestPaidPlan": "Microsoft 365 Personal — $9.99/month or $99.99/year",
-    "otherPlans": ["Microsoft 365 Premium — $19.99/month"],
+    "otherPlans": [
+      "Microsoft 365 Premium — $19.99/month"
+    ],
     "pricingNote": "US prices. Microsoft 365 also includes Word, Excel, PowerPoint and 1 TB of storage.",
     "priceCheckedOn": "2026-11-28",
     "urduSupport": "unknown",
@@ -174,10 +219,22 @@
       "Upload files and images to ask about them"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Open chat.deepseek.com or install the app and sign up with an email address or Google." },
-      { "title": "Choose the mode", "text": "Turn on DeepThink for hard maths or logic questions. Leave it off for quick everyday answers." },
-      { "title": "Ask your question", "text": "Paste the full problem, including any numbers, code or error messages." },
-      { "title": "Check the steps", "text": "Read the reasoning and check each step, especially for homework or work you will submit." }
+      {
+        "title": "Sign up",
+        "text": "Open chat.deepseek.com or install the app and sign up with an email address or Google."
+      },
+      {
+        "title": "Choose the mode",
+        "text": "Turn on DeepThink for hard maths or logic questions. Leave it off for quick everyday answers."
+      },
+      {
+        "title": "Ask your question",
+        "text": "Paste the full problem, including any numbers, code or error messages."
+      },
+      {
+        "title": "Check the steps",
+        "text": "Read the reasoning and check each step, especially for homework or work you will submit."
+      }
     ],
     "tips": [
       "For maths, ask it to \"solve step by step and check the answer at the end\".",
@@ -194,6 +251,67 @@
     "cheapestPaidPlan": "No paid chat plan. The API is pay as you go.",
     "pricingNote": "",
     "priceCheckedOn": "2026-11-28",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "grok",
+    "name": "Grok",
+    "website": "https://grok.com",
+    "affiliateUrl": "",
+    "shortDescription": "xAI's chatbot with live answers from the web and X (Twitter).",
+    "bestFor": "Up-to-date answers about news and trends, with live search of the web and X",
+    "about": [
+      "Grok is the AI chatbot from xAI. It can search the web and X (Twitter) in real time, so it's good for questions about what's happening right now.",
+      "It also writes, explains, makes images and has a voice mode, like other chatbots."
+    ],
+    "useCases": [
+      "Following news and trends",
+      "Summarising what people say about a topic on X",
+      "Everyday questions and writing",
+      "Making images"
+    ],
+    "features": [
+      "Live search of the web and X",
+      "Voice mode",
+      "Image generation",
+      "Works on the web, in apps and inside X"
+    ],
+    "howToUse": [
+      {
+        "title": "Open Grok",
+        "text": "Go to grok.com or open the Grok app. You can also use it inside X."
+      },
+      {
+        "title": "Sign in",
+        "text": "Use your X, Google or email account."
+      },
+      {
+        "title": "Ask your question",
+        "text": "Ask about news or trends to use its live search, or ask anything else."
+      },
+      {
+        "title": "Check the sources",
+        "text": "Open the links it shows before trusting an answer about news."
+      }
+    ],
+    "tips": [
+      "Ask \"what are people saying about...\" to get a summary of posts on X.",
+      "Posts on X can be wrong or one-sided, so check important facts elsewhere."
+    ],
+    "examplePrompt": "What are the main tech news stories today? Give me 5 short points with a source link for each.",
+    "limitations": [
+      "Answers based on X posts can repeat rumours or one-sided opinions.",
+      "Plans and limits changed in late 2026, so check what the free plan includes."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free with usage limits, including web and X search and voice mode.",
+    "cheapestPaidPlan": "SuperGrok — about $30/month",
+    "otherPlans": [
+      "Grok is also included in paid X subscriptions"
+    ],
+    "pricingNote": "US prices. xAI changed its plans in October 2026 and sources disagree on the new prices, so check grok.com before paying.",
+    "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
   }

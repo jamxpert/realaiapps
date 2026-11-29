@@ -23,10 +23,22 @@
       "Translate transcripts"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create a free account at turboscribe.ai." },
-      { "title": "Upload a file", "text": "Upload an audio or video file, or paste a link." },
-      { "title": "Choose the language", "text": "Pick the spoken language and turn on speaker labels if there is more than one speaker." },
-      { "title": "Download", "text": "When it is done, read the transcript and export it." }
+      {
+        "title": "Sign up",
+        "text": "Create a free account at turboscribe.ai."
+      },
+      {
+        "title": "Upload a file",
+        "text": "Upload an audio or video file, or paste a link."
+      },
+      {
+        "title": "Choose the language",
+        "text": "Pick the spoken language and turn on speaker labels if there is more than one speaker."
+      },
+      {
+        "title": "Download",
+        "text": "When it is done, read the transcript and export it."
+      }
     ],
     "tips": [
       "Clear audio with less background noise gives much better results.",
@@ -68,10 +80,22 @@
       "Chat with your meeting notes"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create an account at otter.ai and connect your calendar." },
-      { "title": "Let it join meetings", "text": "Otter's assistant can join scheduled meetings automatically, or you can add it to one." },
-      { "title": "Or record on your phone", "text": "Use the app to record an in-person meeting or lecture." },
-      { "title": "Review the summary", "text": "After the meeting, read the summary and share it." }
+      {
+        "title": "Sign up",
+        "text": "Create an account at otter.ai and connect your calendar."
+      },
+      {
+        "title": "Let it join meetings",
+        "text": "Otter's assistant can join scheduled meetings automatically, or you can add it to one."
+      },
+      {
+        "title": "Or record on your phone",
+        "text": "Use the app to record an in-person meeting or lecture."
+      },
+      {
+        "title": "Review the summary",
+        "text": "After the meeting, read the summary and share it."
+      }
     ],
     "tips": [
       "Always tell people the meeting is being recorded.",
@@ -113,10 +137,22 @@
       "Integrations with work apps"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create an account at fireflies.ai and connect your calendar." },
-      { "title": "Choose which meetings to join", "text": "Set it to join all meetings or only the ones you pick." },
-      { "title": "Read the notes", "text": "After each call, read the summary and transcript." },
-      { "title": "Connect your apps", "text": "Send notes automatically to Slack, Notion or your CRM." }
+      {
+        "title": "Sign up",
+        "text": "Create an account at fireflies.ai and connect your calendar."
+      },
+      {
+        "title": "Choose which meetings to join",
+        "text": "Set it to join all meetings or only the ones you pick."
+      },
+      {
+        "title": "Read the notes",
+        "text": "After each call, read the summary and transcript."
+      },
+      {
+        "title": "Connect your apps",
+        "text": "Send notes automatically to Slack, Notion or your CRM."
+      }
     ],
     "tips": [
       "Ask permission before recording anyone.",
@@ -131,6 +167,66 @@
     "cheapestPaidPlan": "Pro — $18/month or $10/month yearly",
     "pricingNote": "US prices, per seat.",
     "priceCheckedOn": "2026-11-28",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "notta",
+    "name": "Notta",
+    "website": "https://www.notta.ai",
+    "affiliateUrl": "",
+    "shortDescription": "Transcribes meetings, calls and files in many languages, with AI summaries.",
+    "bestFor": "Low-cost transcription of meetings and recordings in many languages",
+    "about": [
+      "Notta turns meetings, calls, voice notes and uploaded files into text, and writes summaries and action items.",
+      "It supports many languages and can join Zoom, Google Meet and Teams calls for you."
+    ],
+    "useCases": [
+      "Meeting notes",
+      "Transcribing interviews",
+      "Lecture recordings",
+      "Voice notes to text"
+    ],
+    "features": [
+      "Transcription in many languages",
+      "Joins Zoom, Meet and Teams",
+      "AI summaries",
+      "File upload and phone recording"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Create a free account at notta.ai."
+      },
+      {
+        "title": "Record or upload",
+        "text": "Record live, upload a file, or connect your calendar to join meetings."
+      },
+      {
+        "title": "Pick the language",
+        "text": "Choose the language spoken in the recording."
+      },
+      {
+        "title": "Get text and summary",
+        "text": "Read the transcript and the AI summary, then export."
+      }
+    ],
+    "tips": [
+      "Pick the right language before you start for the best accuracy.",
+      "Clear audio with one person speaking at a time gives much better results."
+    ],
+    "limitations": [
+      "The free plan limits each recording to a few minutes.",
+      "Accuracy drops with noisy audio or mixed languages."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "120 minutes a month, up to 3 minutes per recording.",
+    "cheapestPaidPlan": "Pro — about $13.99/month ($8.17/month yearly)",
+    "otherPlans": [
+      "Business — about $27.99/seat/month ($16.67 yearly)"
+    ],
+    "pricingNote": "US prices.",
+    "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
   }

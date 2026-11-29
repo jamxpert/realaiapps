@@ -23,11 +23,26 @@
       "Image to short video"
     ],
     "howToUse": [
-      { "title": "Subscribe", "text": "Sign in at midjourney.com and choose a plan. There is no free plan." },
-      { "title": "Write a prompt", "text": "Describe the subject, style, lighting and mood, for example \"a cosy tea stall in old Lahore at dusk, warm light, watercolour\"." },
-      { "title": "Pick and refine", "text": "You get several options. Make variations of the one you like, or upscale it." },
-      { "title": "Use references", "text": "Add a style or character reference image to keep a consistent look across images." },
-      { "title": "Download", "text": "Download the full-size image from your gallery." }
+      {
+        "title": "Subscribe",
+        "text": "Sign in at midjourney.com and choose a plan. There is no free plan."
+      },
+      {
+        "title": "Write a prompt",
+        "text": "Describe the subject, style, lighting and mood, for example \"a cosy tea stall in old Lahore at dusk, warm light, watercolour\"."
+      },
+      {
+        "title": "Pick and refine",
+        "text": "You get several options. Make variations of the one you like, or upscale it."
+      },
+      {
+        "title": "Use references",
+        "text": "Add a style or character reference image to keep a consistent look across images."
+      },
+      {
+        "title": "Download",
+        "text": "Download the full-size image from your gallery."
+      }
     ],
     "tips": [
       "Describe the style with art words: \"watercolour\", \"35mm photo\", \"flat vector\".",
@@ -71,10 +86,22 @@
       "Image to video"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create a free account at leonardo.ai." },
-      { "title": "Open Image Generation", "text": "Choose a model or preset that matches the style you want." },
-      { "title": "Write your prompt", "text": "Describe the subject, style and setting, and choose the image size." },
-      { "title": "Generate and edit", "text": "Pick the best result, then use the canvas to fix details or upscale." }
+      {
+        "title": "Sign up",
+        "text": "Create a free account at leonardo.ai."
+      },
+      {
+        "title": "Open Image Generation",
+        "text": "Choose a model or preset that matches the style you want."
+      },
+      {
+        "title": "Write your prompt",
+        "text": "Describe the subject, style and setting, and choose the image size."
+      },
+      {
+        "title": "Generate and edit",
+        "text": "Pick the best result, then use the canvas to fix details or upscale."
+      }
     ],
     "tips": [
       "Use the prompt enhance option if you are not sure how to describe a style.",
@@ -117,10 +144,22 @@
       "Canvas to edit and extend images"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create an account at ideogram.ai with Google or an email." },
-      { "title": "Put the text in quotes", "text": "Write the words you want inside the image in quotes, for example: a poster that says \"Grand Opening\"." },
-      { "title": "Choose a style and size", "text": "Pick a style and an aspect ratio, such as 9:16 for stories." },
-      { "title": "Generate and pick", "text": "Choose the best result and download it, or remix it." }
+      {
+        "title": "Sign up",
+        "text": "Create an account at ideogram.ai with Google or an email."
+      },
+      {
+        "title": "Put the text in quotes",
+        "text": "Write the words you want inside the image in quotes, for example: a poster that says \"Grand Opening\"."
+      },
+      {
+        "title": "Choose a style and size",
+        "text": "Pick a style and an aspect ratio, such as 9:16 for stories."
+      },
+      {
+        "title": "Generate and pick",
+        "text": "Choose the best result and download it, or remix it."
+      }
     ],
     "tips": [
       "Keep the text short. A few words work much better than a full sentence.",
@@ -163,10 +202,22 @@
       "Access to some partner models as well as Adobe's own"
     ],
     "howToUse": [
-      { "title": "Sign in", "text": "Go to firefly.adobe.com and sign in with a free Adobe account." },
-      { "title": "Choose a tool", "text": "Pick Text to Image, Generative Fill or video." },
-      { "title": "Describe what you want", "text": "Write your prompt and choose content type (photo or art) and size." },
-      { "title": "Refine", "text": "Use style references and settings, then download or open in Photoshop or Express." }
+      {
+        "title": "Sign in",
+        "text": "Go to firefly.adobe.com and sign in with a free Adobe account."
+      },
+      {
+        "title": "Choose a tool",
+        "text": "Pick Text to Image, Generative Fill or video."
+      },
+      {
+        "title": "Describe what you want",
+        "text": "Write your prompt and choose content type (photo or art) and size."
+      },
+      {
+        "title": "Refine",
+        "text": "Use style references and settings, then download or open in Photoshop or Express."
+      }
     ],
     "tips": [
       "Use Generative Fill to remove people or objects from a photo by brushing over them.",
@@ -182,6 +233,71 @@
     "cheapestPaidPlan": "Firefly Standard — $9.99/month (2,000 credits)",
     "pricingNote": "US prices. Prices differ by country.",
     "priceCheckedOn": "2026-11-28",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "recraft",
+    "name": "Recraft",
+    "website": "https://www.recraft.ai",
+    "affiliateUrl": "",
+    "shortDescription": "AI images, vector graphics, icons and mockups in a consistent brand style.",
+    "bestFor": "Logos, icons and vector graphics that you can edit and keep in one style",
+    "about": [
+      "Recraft makes AI images and, unusually, real vector graphics (SVG) that you can edit and scale without losing quality.",
+      "You can save a style and use it for every image, so icons, illustrations and social posts all look like they belong to the same brand."
+    ],
+    "useCases": [
+      "Icons and illustrations for apps and websites",
+      "Logo ideas",
+      "Social media graphics in a brand style",
+      "Product mockups"
+    ],
+    "features": [
+      "Vector (SVG) output",
+      "Custom brand styles",
+      "Text in images",
+      "Edit parts of an image"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Create a free account at recraft.ai."
+      },
+      {
+        "title": "Pick an image type",
+        "text": "Choose image, vector illustration or icon."
+      },
+      {
+        "title": "Describe what you want",
+        "text": "Write a prompt and pick a style."
+      },
+      {
+        "title": "Save a style",
+        "text": "Save colours and look as a style to reuse for matching images."
+      },
+      {
+        "title": "Export",
+        "text": "Download as PNG or SVG."
+      }
+    ],
+    "tips": [
+      "Use vector output for logos and icons so they stay sharp at any size.",
+      "Make a set of icons in one session with the same style for a consistent look."
+    ],
+    "examplePrompt": "A set of 6 simple flat icons for a food delivery app: home, search, cart, orders, profile, settings. Rounded lines, red and white.",
+    "limitations": [
+      "Images made on the free plan may be public and have limited commercial rights.",
+      "Credits don't roll over to the next month."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free daily credits, with limits on commercial use.",
+    "cheapestPaidPlan": "Basic — $12/month ($10/month yearly), 1,000 credits",
+    "otherPlans": [
+      "Pro — from $20/month ($16/month yearly), 2,000 credits and up"
+    ],
+    "pricingNote": "US prices. Check recraft.ai/pricing for the current credit amounts.",
+    "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
   }

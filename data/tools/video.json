@@ -25,11 +25,26 @@
       "Phone, desktop and web versions"
     ],
     "howToUse": [
-      { "title": "Install CapCut", "text": "Download the app on your phone or computer, or use the web version." },
-      { "title": "Start a new project", "text": "Tap New project and add your clips and photos." },
-      { "title": "Cut and arrange", "text": "Trim the start and end of each clip and drag them into order." },
-      { "title": "Add captions", "text": "Open Text > Auto captions, pick the language, and fix any wrong words." },
-      { "title": "Add music and export", "text": "Add sound, then export in 1080p and the right size, such as 9:16 for Reels." }
+      {
+        "title": "Install CapCut",
+        "text": "Download the app on your phone or computer, or use the web version."
+      },
+      {
+        "title": "Start a new project",
+        "text": "Tap New project and add your clips and photos."
+      },
+      {
+        "title": "Cut and arrange",
+        "text": "Trim the start and end of each clip and drag them into order."
+      },
+      {
+        "title": "Add captions",
+        "text": "Open Text > Auto captions, pick the language, and fix any wrong words."
+      },
+      {
+        "title": "Add music and export",
+        "text": "Add sound, then export in 1080p and the right size, such as 9:16 for Reels."
+      }
     ],
     "tips": [
       "Use templates to copy a trending style in minutes.",
@@ -74,11 +89,26 @@
       "AI voice to fix a word you said wrong"
     ],
     "howToUse": [
-      { "title": "Sign up and install", "text": "Create an account at descript.com and use the web or desktop app." },
-      { "title": "Import your video", "text": "Start a project and drag in your video or audio file. Descript writes the transcript." },
-      { "title": "Edit the text", "text": "Delete words and sentences in the transcript to cut them from the video." },
-      { "title": "Clean up", "text": "Remove filler words and turn on Studio Sound for better audio." },
-      { "title": "Export", "text": "Export the video or publish a link." }
+      {
+        "title": "Sign up and install",
+        "text": "Create an account at descript.com and use the web or desktop app."
+      },
+      {
+        "title": "Import your video",
+        "text": "Start a project and drag in your video or audio file. Descript writes the transcript."
+      },
+      {
+        "title": "Edit the text",
+        "text": "Delete words and sentences in the transcript to cut them from the video."
+      },
+      {
+        "title": "Clean up",
+        "text": "Remove filler words and turn on Studio Sound for better audio."
+      },
+      {
+        "title": "Export",
+        "text": "Export the video or publish a link."
+      }
     ],
     "tips": [
       "Fix transcript mistakes first so search and captions are correct.",
@@ -91,7 +121,9 @@
     "freePlan": true,
     "freePlanDetails": "60 media minutes per month and some free AI credits.",
     "cheapestPaidPlan": "Hobbyist — $16/month yearly or $24 monthly",
-    "otherPlans": ["Creator — $24/month yearly or $35 monthly"],
+    "otherPlans": [
+      "Creator — $24/month yearly or $35 monthly"
+    ],
     "pricingNote": "US prices, per person.",
     "priceCheckedOn": "2026-11-28",
     "urduSupport": "unknown",
@@ -121,11 +153,26 @@
       "Scheduler for social platforms"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create an account at opus.pro." },
-      { "title": "Add your video", "text": "Paste a YouTube link or upload a file." },
-      { "title": "Choose settings", "text": "Pick clip length, caption style and which part of the video to use." },
-      { "title": "Review the clips", "text": "Watch the suggested clips and edit the start, end and captions." },
-      { "title": "Export or schedule", "text": "Download the clips or post them directly." }
+      {
+        "title": "Sign up",
+        "text": "Create an account at opus.pro."
+      },
+      {
+        "title": "Add your video",
+        "text": "Paste a YouTube link or upload a file."
+      },
+      {
+        "title": "Choose settings",
+        "text": "Pick clip length, caption style and which part of the video to use."
+      },
+      {
+        "title": "Review the clips",
+        "text": "Watch the suggested clips and edit the start, end and captions."
+      },
+      {
+        "title": "Export or schedule",
+        "text": "Download the clips or post them directly."
+      }
     ],
     "tips": [
       "Clear speech and good audio give better clip choices.",
@@ -138,7 +185,9 @@
     "freePlan": true,
     "freePlanDetails": "60 credits per month, with a watermark.",
     "cheapestPaidPlan": "Starter — $15/month",
-    "otherPlans": ["Pro — $29/month (less billed yearly)"],
+    "otherPlans": [
+      "Pro — $29/month (less billed yearly)"
+    ],
     "pricingNote": "US prices. One credit is about one minute of video processed.",
     "priceCheckedOn": "2026-11-28",
     "urduSupport": "unknown",
@@ -168,10 +217,22 @@
       "Background noise removal"
     ],
     "howToUse": [
-      { "title": "Open VEED", "text": "Go to veed.io and create an account." },
-      { "title": "Upload your video", "text": "Upload a file or paste a link." },
-      { "title": "Add subtitles", "text": "Click Subtitles > Auto subtitle, choose the language, and fix any mistakes." },
-      { "title": "Edit and export", "text": "Trim, add text and music, then export." }
+      {
+        "title": "Open VEED",
+        "text": "Go to veed.io and create an account."
+      },
+      {
+        "title": "Upload your video",
+        "text": "Upload a file or paste a link."
+      },
+      {
+        "title": "Add subtitles",
+        "text": "Click Subtitles > Auto subtitle, choose the language, and fix any mistakes."
+      },
+      {
+        "title": "Edit and export",
+        "text": "Trim, add text and music, then export."
+      }
     ],
     "tips": [
       "Translate subtitles to reach viewers in other languages.",
@@ -186,6 +247,69 @@
     "cheapestPaidPlan": "Lite — from about $12/month billed yearly",
     "pricingNote": "US prices. The Lite prices we found ranged from $12 to $24 per month, so check the website.",
     "priceCheckedOn": "2026-11-28",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "clipchamp",
+    "name": "Clipchamp",
+    "website": "https://clipchamp.com",
+    "affiliateUrl": "",
+    "shortDescription": "Microsoft's free, easy video editor with auto-captions and AI voice-overs.",
+    "bestFor": "Simple, free video editing on Windows or in the browser, with no watermark",
+    "about": [
+      "Clipchamp is Microsoft's video editor. It comes with Windows 11 and also runs in the browser. It's simple to use, and the free plan exports in 1080p with no watermark.",
+      "It has AI tools like auto-captions, text-to-speech voice-overs and silence removal."
+    ],
+    "useCases": [
+      "School and office videos",
+      "YouTube videos",
+      "Social media clips",
+      "Screen recordings with voice-over"
+    ],
+    "features": [
+      "Free 1080p exports with no watermark",
+      "Auto-captions",
+      "AI text-to-speech voices",
+      "Screen and webcam recording",
+      "Templates and stock media"
+    ],
+    "howToUse": [
+      {
+        "title": "Open Clipchamp",
+        "text": "Find it in the Windows Start menu, or go to clipchamp.com."
+      },
+      {
+        "title": "Sign in",
+        "text": "Use a personal Microsoft account."
+      },
+      {
+        "title": "Add your clips",
+        "text": "Drag videos, photos and music into the timeline."
+      },
+      {
+        "title": "Add captions or a voice-over",
+        "text": "Use auto-captions, or type a script for an AI voice."
+      },
+      {
+        "title": "Export",
+        "text": "Save in 1080p for free."
+      }
+    ],
+    "tips": [
+      "Use the screen recorder for tutorials.",
+      "Templates are the fastest way to make a social media video."
+    ],
+    "limitations": [
+      "Fewer advanced effects than CapCut or professional editors.",
+      "Some templates, stock media and 4K export need Premium."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Core editing, free stock media and 1080p exports with no watermark.",
+    "cheapestPaidPlan": "Premium — price varies by country; see the Clipchamp website",
+    "otherPlans": [],
+    "pricingNote": "We couldn't confirm a current US price for Premium. Most people can do everything on the free plan.",
+    "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
   }

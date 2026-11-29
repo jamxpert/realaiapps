@@ -23,10 +23,22 @@
       "Deep research reports"
     ],
     "howToUse": [
-      { "title": "Open Perplexity", "text": "Go to perplexity.ai or install the app. You can search without an account." },
-      { "title": "Ask a full question", "text": "Write it like you would ask a person: \"What are the cheapest ways to send money from Dubai to Pakistan?\"" },
-      { "title": "Check the sources", "text": "Click the numbered links to see where each fact came from." },
-      { "title": "Ask follow-ups", "text": "Keep asking in the same thread to go deeper." }
+      {
+        "title": "Open Perplexity",
+        "text": "Go to perplexity.ai or install the app. You can search without an account."
+      },
+      {
+        "title": "Ask a full question",
+        "text": "Write it like you would ask a person: \"What are the cheapest ways to send money from Dubai to Pakistan?\""
+      },
+      {
+        "title": "Check the sources",
+        "text": "Click the numbered links to see where each fact came from."
+      },
+      {
+        "title": "Ask follow-ups",
+        "text": "Keep asking in the same thread to go deeper."
+      }
     ],
     "tips": [
       "Add a time, like \"in 2026\", for recent information.",
@@ -40,7 +52,9 @@
     "freePlan": true,
     "freePlanDetails": "A few Pro searches per day.",
     "cheapestPaidPlan": "Pro — $20/month",
-    "otherPlans": ["Education Pro — $10/month"],
+    "otherPlans": [
+      "Education Pro — $10/month"
+    ],
     "pricingNote": "US prices. App store prices in Pakistan may be different.",
     "priceCheckedOn": "2026-11-24",
     "urduSupport": "unknown",
@@ -70,11 +84,26 @@
       "Mind maps"
     ],
     "howToUse": [
-      { "title": "Sign in", "text": "Go to notebooklm.google.com with your Google account." },
-      { "title": "Create a notebook", "text": "Make one notebook per subject or project." },
-      { "title": "Add sources", "text": "Upload PDFs, paste text, or add links to websites and YouTube videos." },
-      { "title": "Ask questions", "text": "Ask in the chat. Click the numbers to see the exact source." },
-      { "title": "Make study material", "text": "Generate an Audio Overview, quiz, flashcards or study guide." }
+      {
+        "title": "Sign in",
+        "text": "Go to notebooklm.google.com with your Google account."
+      },
+      {
+        "title": "Create a notebook",
+        "text": "Make one notebook per subject or project."
+      },
+      {
+        "title": "Add sources",
+        "text": "Upload PDFs, paste text, or add links to websites and YouTube videos."
+      },
+      {
+        "title": "Ask questions",
+        "text": "Ask in the chat. Click the numbers to see the exact source."
+      },
+      {
+        "title": "Make study material",
+        "text": "Generate an Audio Overview, quiz, flashcards or study guide."
+      }
     ],
     "tips": [
       "Add only good sources: answers are only as good as what you upload.",
@@ -88,7 +117,9 @@
     "freePlan": true,
     "freePlanDetails": "100 notebooks, 50 sources each, with daily limits.",
     "cheapestPaidPlan": "Higher limits with Google AI Plus — $4.99/month",
-    "otherPlans": ["Google AI Pro — $19.99/month"],
+    "otherPlans": [
+      "Google AI Pro — $19.99/month"
+    ],
     "pricingNote": "US prices.",
     "priceCheckedOn": "2026-11-28",
     "urduSupport": "unknown",
@@ -118,10 +149,22 @@
       "Filters for study type and quality"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create an account at consensus.app." },
-      { "title": "Ask a research question", "text": "For example \"Does sleep affect exam performance?\"" },
-      { "title": "Read the summary", "text": "Check the summary and the Consensus Meter." },
-      { "title": "Open the papers", "text": "Click the papers to read the details and cite them properly." }
+      {
+        "title": "Sign up",
+        "text": "Create an account at consensus.app."
+      },
+      {
+        "title": "Ask a research question",
+        "text": "For example \"Does sleep affect exam performance?\""
+      },
+      {
+        "title": "Read the summary",
+        "text": "Check the summary and the Consensus Meter."
+      },
+      {
+        "title": "Open the papers",
+        "text": "Click the papers to read the details and cite them properly."
+      }
     ],
     "tips": [
       "Ask clear yes/no questions to get the Consensus Meter.",
@@ -163,11 +206,26 @@
       "Research reports with citations"
     ],
     "howToUse": [
-      { "title": "Sign up", "text": "Create an account at elicit.com." },
-      { "title": "Ask your research question", "text": "Write a specific question for best results." },
-      { "title": "Choose papers", "text": "Look through the found papers and keep the relevant ones." },
-      { "title": "Add columns", "text": "Add columns like \"sample size\" or \"main finding\" to extract details from each paper." },
-      { "title": "Export", "text": "Export the table to use in your review." }
+      {
+        "title": "Sign up",
+        "text": "Create an account at elicit.com."
+      },
+      {
+        "title": "Ask your research question",
+        "text": "Write a specific question for best results."
+      },
+      {
+        "title": "Choose papers",
+        "text": "Look through the found papers and keep the relevant ones."
+      },
+      {
+        "title": "Add columns",
+        "text": "Add columns like \"sample size\" or \"main finding\" to extract details from each paper."
+      },
+      {
+        "title": "Export",
+        "text": "Export the table to use in your review."
+      }
     ],
     "tips": [
       "Check extracted data against the paper: it can miss details.",
@@ -182,6 +240,66 @@
     "cheapestPaidPlan": "Plus — about $12/month",
     "pricingNote": "US prices. Sources showed $10 to $12, so check the website.",
     "priceCheckedOn": "2026-11-28",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "scispace",
+    "name": "SciSpace",
+    "website": "https://scispace.com",
+    "affiliateUrl": "",
+    "shortDescription": "Reads and explains research papers, and finds papers on any topic.",
+    "bestFor": "Understanding difficult research papers and finding papers for a topic",
+    "about": [
+      "SciSpace helps you find and understand research papers. Upload a PDF and ask questions about it, or ask it to explain a hard paragraph, a formula or a table in simple words.",
+      "It can also search millions of papers and summarise what they found."
+    ],
+    "useCases": [
+      "Understanding papers for assignments and theses",
+      "Finding papers on a topic",
+      "Literature reviews",
+      "Explaining formulas and tables"
+    ],
+    "features": [
+      "Chat with a PDF",
+      "Explain any highlighted text",
+      "Search millions of papers",
+      "Summaries and citations"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Create a free account at scispace.com."
+      },
+      {
+        "title": "Search or upload",
+        "text": "Search for a topic, or upload a paper's PDF."
+      },
+      {
+        "title": "Ask questions",
+        "text": "Ask about the method, results or limitations."
+      },
+      {
+        "title": "Highlight to explain",
+        "text": "Select a hard sentence or formula and ask for a simple explanation."
+      }
+    ],
+    "tips": [
+      "Ask \"explain this like I'm a first-year student\" for difficult parts.",
+      "Always cite the original paper, not SciSpace."
+    ],
+    "limitations": [
+      "Explanations can miss details; check important points in the paper.",
+      "The free plan has daily limits."
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free with daily limits.",
+    "cheapestPaidPlan": "Premium — about $20/month ($12/month yearly)",
+    "otherPlans": [
+      "Advanced — about $90/month, with stronger AI models"
+    ],
+    "pricingNote": "US prices. Students may find discounts on the website.",
+    "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
   }

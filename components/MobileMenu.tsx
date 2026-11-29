@@ -1,12 +1,15 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import type { NavLink } from "@/data/site";
+import { isActivePath } from "./MainNav";
 
 export function MobileMenu({ links }: { links: NavLink[] }) {
   const [open, setOpen] = useState(false);
   const buttonRef = useRef<HTMLButtonElement>(null);
+  const pathname = usePathname();
 
   useEffect(() => {
     if (!open) return;
@@ -28,7 +31,7 @@ export function MobileMenu({ links }: { links: NavLink[] }) {
         aria-controls="mobile-menu"
         aria-label={open ? "Close menu" : "Open menu"}
         onClick={() => setOpen(!open)}
-        className="grid size-11 place-items-center rounded-lg"
+        className="grid size-11 place-items-center rounded-lg transition-colors hover:bg-surface"
       >
         <svg
           aria-hidden="true"
@@ -50,17 +53,23 @@ export function MobileMenu({ links }: { links: NavLink[] }) {
         className="absolute inset-x-0 top-full max-h-[calc(100dvh-4rem)] overflow-y-auto border-b border-line bg-bg px-4 py-2"
       >
         <ul>
-          {links.map((link) => (
-            <li key={link.href}>
-              <Link
-                href={link.href}
-                onClick={() => setOpen(false)}
-                className="block rounded-lg px-2 py-3 text-lg font-medium hover:text-accent"
-              >
-                {link.label}
-              </Link>
-            </li>
-          ))}
+          {links.map((link) => {
+            const active = isActivePath(pathname, link.href);
+            return (
+              <li key={link.href}>
+                <Link
+                  href={link.href}
+                  onClick={() => setOpen(false)}
+                  aria-current={active ? "page" : undefined}
+                  className={`block rounded-lg border-l-4 px-3 py-3 text-lg font-medium transition-colors hover:bg-surface hover:text-accent ${
+                    active ? "border-accent bg-surface text-accent" : "border-transparent"
+                  }`}
+                >
+                  {link.label}
+                </Link>
+              </li>
+            );
+          })}
         </ul>
       </nav>
     </div>
