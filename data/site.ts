@@ -4,13 +4,13 @@ export interface NavLink {
 }
 
 const nav: NavLink[] = [
-  { label: "Blog", href: "/blog" },
   { label: "Reviews", href: "/reviews" },
   { label: "Best Tools", href: "/best" },
   { label: "Compare", href: "/compare" },
   { label: "Tutorials", href: "/tutorials" },
   { label: "Urdu Guides", href: "/urdu" },
   { label: "Tools", href: "/tools" },
+  { label: "Blog", href: "/blog" },
 ];
 
 const footerNav: NavLink[] = [
