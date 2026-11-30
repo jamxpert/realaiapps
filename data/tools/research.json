@@ -49,6 +49,157 @@
       "It can still misread a source. Check the links.",
       "The free plan gives only a few Pro searches per day."
     ],
+    "models": [
+      {
+        "name": "Best",
+        "maker": "Perplexity",
+        "kind": "auto",
+        "description": "The automatic option in Perplexity Search. Perplexity picks a model for each question. Free users use Best and Perplexity's own default model, which is tuned for quick searches.",
+        "howItWorks": [
+          "You ask a question.",
+          "Perplexity searches the web and picks a model to write the answer.",
+          "The answer comes with numbered sources you can check."
+        ],
+        "goodFor": [
+          "Most searches",
+          "Free users"
+        ],
+        "specs": [],
+        "plans": "All plans, including Free."
+      },
+      {
+        "name": "GPT-6.2 Sol",
+        "maker": "OpenAI",
+        "kind": "text",
+        "description": "OpenAI's main model, available as a choice in Perplexity Search.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Clear, well-organised answers",
+          "Coding questions"
+        ],
+        "specs": [],
+        "plans": "Pro and Max."
+      },
+      {
+        "name": "GPT-6.2 Astra",
+        "maker": "OpenAI",
+        "kind": "text",
+        "description": "OpenAI's most capable model, for the hardest questions.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Hard analysis and research questions"
+        ],
+        "specs": [],
+        "plans": "Max only."
+      },
+      {
+        "name": "Claude Sonnet 5.5",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "Anthropic's fast everyday model, good at clear writing and careful answers.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Well-written answers",
+          "Summaries of long sources"
+        ],
+        "specs": [],
+        "plans": "Pro and Max."
+      },
+      {
+        "name": "Claude Opus 5.5 and Claude Fable 5.2",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "Anthropic's two top models. Fable 5.2 is its most capable; Opus 5.5 is its main high-end model.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Complex research",
+          "Long, detailed answers"
+        ],
+        "specs": [],
+        "plans": "Max only."
+      },
+      {
+        "name": "Gemini 4 Neon",
+        "maker": "Google",
+        "kind": "text",
+        "description": "Google's frontier-level model for deeper analysis.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Detailed analysis"
+        ],
+        "specs": [],
+        "plans": "Pro and Max."
+      },
+      {
+        "name": "Gemini 4 Carbon",
+        "maker": "Google",
+        "kind": "text",
+        "description": "Google's strongest model.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "The hardest questions"
+        ],
+        "specs": [],
+        "plans": "Max only."
+      },
+      {
+        "name": "Grok 4.7",
+        "maker": "xAI",
+        "kind": "text",
+        "description": "xAI's most capable model.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Questions about current events"
+        ],
+        "specs": [],
+        "plans": "Pro and Max."
+      },
+      {
+        "name": "Kimi K3, GLM 5.3 and Nemotron 3.5 Super VL",
+        "maker": "Moonshot AI, Z.ai and NVIDIA",
+        "kind": "text",
+        "description": "Three more models you can pick in Search, from Moonshot AI, Z.ai and NVIDIA.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Comparing answers from different models"
+        ],
+        "specs": [],
+        "plans": "Pro and Max."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Comet Assistant",
@@ -182,6 +333,63 @@
       "The free plan has daily limits on chats and audio overviews.",
       "It doesn't search the web unless you add sources."
     ],
+    "models": [
+      {
+        "name": "Google Gemini",
+        "maker": "Google",
+        "kind": "text",
+        "description": "NotebookLM (which Google's help pages now call Gemini Notebook) runs on Google's Gemini models. Google does not name the exact version, but higher plans get more access.",
+        "howItWorks": [
+          "You add sources: PDFs, websites, YouTube videos, notes.",
+          "Gemini reads only those sources.",
+          "Its answers point to the exact part of your sources they came from."
+        ],
+        "goodFor": [
+          "Studying from your own notes",
+          "Asking questions about long documents"
+        ],
+        "specs": [],
+        "plans": "All plans. Gemini access is \"Higher\" on AI Pro and \"Highest\" on AI Ultra."
+      },
+      {
+        "name": "Audio Overviews",
+        "maker": "Google",
+        "kind": "voice",
+        "description": "Turns your sources into a podcast-style talk between two AI hosts.",
+        "howItWorks": [
+          "Choose a format: Deep Dive, The Brief, The Critique or The Debate.",
+          "Pick a length (in English: shorter, default or longer).",
+          "NotebookLM writes the script and voices it."
+        ],
+        "goodFor": [
+          "Learning while you walk or drive",
+          "Quick overviews of long material"
+        ],
+        "specs": [],
+        "plans": "All plans. Output in 80+ languages; Interactive mode is English only."
+      },
+      {
+        "name": "Video Overviews",
+        "maker": "Google",
+        "kind": "video",
+        "description": "Turns your sources into a narrated video. Google says these outputs are made with its Veo, Omni and Nano Banana models.",
+        "howItWorks": [
+          "Choose a format: Explainer, Short (about 60 seconds) or Cinematic (English only, 18+).",
+          "Pick a visual style such as Whiteboard, Watercolor, Anime or Custom.",
+          "Generation can take more than 30 minutes."
+        ],
+        "goodFor": [
+          "Class presentations",
+          "Explaining a topic visually"
+        ],
+        "specs": [],
+        "plans": "All plans, with limits by plan.",
+        "limits": [
+          "Can take over 30 minutes to make"
+        ]
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Deep Research",

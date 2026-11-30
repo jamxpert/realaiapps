@@ -55,6 +55,157 @@
       "The free plan can't be used commercially and requires credit to ElevenLabs.",
       "Urdu pronunciation can be uneven. Test before you publish."
     ],
+    "models": [
+      {
+        "name": "Eleven v4",
+        "maker": "ElevenLabs",
+        "kind": "voice",
+        "description": "ElevenLabs' most emotionally rich, expressive text-to-speech model.",
+        "howItWorks": [
+          "You paste text and choose a voice.",
+          "The model works out the right rhythm, stress and emotion for each sentence.",
+          "It produces the audio, which you can download or adjust."
+        ],
+        "goodFor": [
+          "Audiobooks and storytelling",
+          "Expressive voiceovers"
+        ],
+        "specs": [
+          {
+            "label": "Languages",
+            "value": "90+"
+          },
+          {
+            "label": "Characters per request",
+            "value": "100,000"
+          }
+        ],
+        "plans": "Concurrency depends on your plan."
+      },
+      {
+        "name": "Eleven v4 Turbo",
+        "maker": "ElevenLabs",
+        "kind": "voice",
+        "description": "A real-time version of v4 with about 100 ms response time.",
+        "howItWorks": [
+          "You paste text and choose a voice.",
+          "The model works out the right rhythm, stress and emotion for each sentence.",
+          "It produces the audio, which you can download or adjust."
+        ],
+        "goodFor": [
+          "Voice agents",
+          "Live apps"
+        ],
+        "specs": [
+          {
+            "label": "Latency",
+            "value": "About 100 ms"
+          },
+          {
+            "label": "Languages",
+            "value": "90+"
+          }
+        ],
+        "plans": "All plans."
+      },
+      {
+        "name": "Eleven v3 and Multilingual v2",
+        "maker": "ElevenLabs",
+        "kind": "voice",
+        "description": "Previous-generation models still offered. Multilingual v2 is still recommended for reading numbers correctly.",
+        "howItWorks": [
+          "You paste text and choose a voice.",
+          "The model works out the right rhythm, stress and emotion for each sentence.",
+          "It produces the audio, which you can download or adjust."
+        ],
+        "goodFor": [
+          "Projects already made with these voices"
+        ],
+        "specs": [
+          {
+            "label": "Languages",
+            "value": "70+ (v3), 29 (Multilingual v2)"
+          }
+        ],
+        "plans": "All plans."
+      },
+      {
+        "name": "Flash v2.5",
+        "maker": "ElevenLabs",
+        "kind": "voice",
+        "description": "A fast, low-cost model.",
+        "howItWorks": [
+          "You paste text and choose a voice.",
+          "The model works out the right rhythm, stress and emotion for each sentence.",
+          "It produces the audio, which you can download or adjust."
+        ],
+        "goodFor": [
+          "Cheap, fast speech"
+        ],
+        "specs": [
+          {
+            "label": "Latency",
+            "value": "About 100 ms"
+          },
+          {
+            "label": "Languages",
+            "value": "32"
+          }
+        ],
+        "plans": "All plans."
+      },
+      {
+        "name": "Scribe v3",
+        "maker": "ElevenLabs",
+        "kind": "voice",
+        "description": "ElevenLabs' most accurate speech-to-text model. Scribe v3 Live does it in real time.",
+        "howItWorks": [
+          "Upload audio or stream live speech.",
+          "Scribe writes down what is said, with speakers labelled."
+        ],
+        "goodFor": [
+          "Transcribing interviews and meetings"
+        ],
+        "specs": [
+          {
+            "label": "Languages",
+            "value": "90+"
+          }
+        ],
+        "plans": "All plans."
+      },
+      {
+        "name": "Eleven Music v2.5",
+        "maker": "ElevenLabs",
+        "kind": "music",
+        "description": "ElevenLabs' most advanced music model.",
+        "howItWorks": [
+          "Describe the music you want.",
+          "The model generates a track."
+        ],
+        "goodFor": [
+          "Background music"
+        ],
+        "specs": [],
+        "plans": "Paid plans (Free has no music concurrency)."
+      },
+      {
+        "name": "Sound Effects v3",
+        "maker": "ElevenLabs",
+        "kind": "music",
+        "description": "Creates sound effects from a text description.",
+        "howItWorks": [
+          "Describe the sound (\"door creaking\").",
+          "The model generates it."
+        ],
+        "goodFor": [
+          "Video and game sound effects"
+        ],
+        "specs": [],
+        "plans": "All plans."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "ElevenAgents (voice agents)",

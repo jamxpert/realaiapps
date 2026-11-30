@@ -54,6 +54,64 @@
       "No free plan and no free trial.",
       "On the cheaper plans, your images are public in the gallery."
     ],
+    "models": [
+      {
+        "name": "Midjourney V8",
+        "maker": "Midjourney",
+        "kind": "image",
+        "description": "Midjourney's current image model line. Midjourney announced V8.1 as the default model.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Artistic, high-quality images",
+          "Concept art and mood boards"
+        ],
+        "specs": [
+          {
+            "label": "Default version",
+            "value": "V8.1 (per Midjourney's update)"
+          }
+        ],
+        "plans": "All paid plans."
+      },
+      {
+        "name": "Niji 7",
+        "maker": "Midjourney and Spellbrush",
+        "kind": "image",
+        "description": "A separate model for anime and illustration styles, launched in January 2026.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Anime and manga art",
+          "Illustrated characters"
+        ],
+        "specs": [],
+        "plans": "All paid plans."
+      },
+      {
+        "name": "Video V1",
+        "maker": "Midjourney",
+        "kind": "video",
+        "description": "Midjourney's first video model, launched in June 2025. It animates your images into short clips.",
+        "howItWorks": [
+          "Create or upload an image.",
+          "Press Animate, with automatic or your own motion prompt.",
+          "Midjourney makes a short clip you can extend."
+        ],
+        "goodFor": [
+          "Bringing your images to life"
+        ],
+        "specs": [],
+        "plans": "Paid plans; video uses more GPU time than images."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "howItWorks": [
       "Midjourney's image model is a diffusion model. It starts from random noise and removes the noise step by step, guided by your prompt, until a picture appears that matches your words.",
       "Midjourney is known for its artistic, polished style. Settings like --ar (shape), --stylize and style references let you control the look. It can also turn images into short videos."
@@ -134,6 +192,85 @@
       "Free images are public, and the best models cost more tokens.",
       "Plan names and token prices change often."
     ],
+    "models": [
+      {
+        "name": "Phoenix",
+        "maker": "Leonardo AI",
+        "kind": "image",
+        "description": "Leonardo's own model, known for following prompts closely and drawing clear text. Versions 1.0 and 0.9 are available.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Posters and designs with text",
+          "Following detailed prompts"
+        ],
+        "specs": [
+          {
+            "label": "Modes",
+            "value": "Fast, Quality, Ultra"
+          }
+        ],
+        "plans": "Free and paid plans, using tokens."
+      },
+      {
+        "name": "Lucid Origin and Lucid Realism",
+        "maker": "Leonardo AI",
+        "kind": "image",
+        "description": "Leonardo's own models for vivid, detailed images (Origin) and realistic photos (Realism).",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Photo-like images",
+          "Product and portrait shots"
+        ],
+        "specs": [
+          {
+            "label": "Modes (Lucid Origin)",
+            "value": "Fast, Ultra"
+          }
+        ],
+        "plans": "Free and paid plans, using tokens."
+      },
+      {
+        "name": "Partner image models",
+        "maker": "Google, OpenAI, Ideogram, ByteDance, Krea",
+        "kind": "image",
+        "description": "Leonardo also offers Nano Banana Pro, Nano Banana 2.1, GPT Image 2.5 and 2.6, Ideogram 4.6, Seedream 5.5 and Krea 3.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Trying many models in one place"
+        ],
+        "specs": [],
+        "plans": "Paid plans, using tokens."
+      },
+      {
+        "name": "Video models",
+        "maker": "Kling AI, Google, ByteDance, Alibaba",
+        "kind": "video",
+        "description": "For video, Leonardo lists Kling 3.0, Veo 3.1, Seedance 2.5 and Wan 3.0.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "Turning images into short videos"
+        ],
+        "specs": [],
+        "plans": "Paid plans, using tokens."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "howItWorks": [
       "Leonardo's image model is a diffusion model. It starts from random noise and removes the noise step by step, guided by your prompt, until a picture appears that matches your words.",
       "Leonardo lets you choose between several models, including its own and others, and offers tools to edit images, make consistent characters and create short videos."
@@ -210,6 +347,127 @@
       "Images made on the free plan are public.",
       "Urdu text inside images is not reliable yet."
     ],
+    "models": [
+      {
+        "name": "Ideogram 4.6",
+        "maker": "Ideogram",
+        "kind": "image",
+        "description": "Ideogram's newest image model, with output up to 4K and up to 5 reference images.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Posters and designs with text",
+          "High-resolution images"
+        ],
+        "specs": [
+          {
+            "label": "Resolution",
+            "value": "Up to 4K"
+          },
+          {
+            "label": "Reference images",
+            "value": "Up to 5"
+          },
+          {
+            "label": "Quality settings",
+            "value": "Very low, Low, Medium, High"
+          }
+        ],
+        "plans": "Paid plans, using credits."
+      },
+      {
+        "name": "Ideogram 4.5",
+        "maker": "Ideogram",
+        "kind": "image",
+        "description": "Accepts reference images for editing and combining pictures, and supports Precise Edit inpainting.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Editing parts of an image",
+          "Combining images"
+        ],
+        "specs": [],
+        "plans": "Paid plans, using credits (3, 6 or 10 credits per image at Low, Medium or High)."
+      },
+      {
+        "name": "Ideogram 3.0",
+        "maker": "Ideogram",
+        "kind": "image",
+        "description": "The only Ideogram model with style presets, style references, negative prompts and color palettes. Ideogram suggests it for logos.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Logos",
+          "Matching a set style or colors"
+        ],
+        "specs": [],
+        "plans": "Paid plans, using credits."
+      },
+      {
+        "name": "Ideogram 4.0 and Transparent models",
+        "maker": "Ideogram",
+        "kind": "image",
+        "description": "Ideogram 4.0 supports very wide images for banners. The Transparent versions of 4.0 and 3.0 make images with no background.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Website banners and headers",
+          "Stickers and cut-out graphics"
+        ],
+        "specs": [
+          {
+            "label": "Wide formats",
+            "value": "3:1 and 23:9"
+          }
+        ],
+        "plans": "Paid plans, using credits."
+      },
+      {
+        "name": "Partner image models",
+        "maker": "OpenAI, Google and others",
+        "kind": "image",
+        "description": "Ideogram also offers GPT Image 2.0 and 2.5, Nano Banana 2, Nano Banana Pro and other partner models.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Comparing results from different models"
+        ],
+        "specs": [],
+        "plans": "Paid plans, using credits."
+      },
+      {
+        "name": "Seedance 2.5 (video)",
+        "maker": "ByteDance",
+        "kind": "video",
+        "description": "The default model in Ideogram's Create Videos app.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "Short videos from your images"
+        ],
+        "specs": [],
+        "plans": "Paid plans, using credits (10.3 to 61.4 credits per second, from 480p to 1080p)."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "howItWorks": [
       "Ideogram's image model is a diffusion model. It starts from random noise and removes the noise step by step, guided by your prompt, until a picture appears that matches your words.",
       "Ideogram is especially good at writing clear, correctly spelled text inside images, so it works well for posters, logos and social posts."
@@ -288,6 +546,75 @@
       "Premium features such as video use credits, and the free amount is small.",
       "Partner models may not have the same commercial-use protection as Adobe's own."
     ],
+    "models": [
+      {
+        "name": "Firefly Image 5",
+        "maker": "Adobe",
+        "kind": "image",
+        "description": "Adobe's own image model in Firefly. Adobe trains its Firefly models on content it has the rights to use, which is why many businesses choose it.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Commercial images",
+          "Work that goes into Photoshop or Express"
+        ],
+        "specs": [],
+        "plans": "Free (daily limit) and all paid plans."
+      },
+      {
+        "name": "Partner image models",
+        "maker": "Google, OpenAI, Black Forest Labs",
+        "kind": "image",
+        "description": "Firefly also lets you pick outside models: Gemini 3.1 with Nano Banana 2, GPT Image 1.5 and FLUX.2 [pro].",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Trying different styles in one app"
+        ],
+        "specs": [],
+        "plans": "Paid plans, using credits."
+      },
+      {
+        "name": "Partner video models",
+        "maker": "Runway, Kling AI, Luma AI, Topaz",
+        "kind": "video",
+        "description": "Video models from Runway (Gen-4.5), Kling AI, Luma AI (Ray3) and Topaz Astra (upscaling) are available in Firefly.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "Short videos",
+          "Upscaling video"
+        ],
+        "specs": [],
+        "plans": "Paid plans, using credits (about 20 five-second videos on Standard)."
+      },
+      {
+        "name": "ElevenLabs (audio)",
+        "maker": "ElevenLabs",
+        "kind": "voice",
+        "description": "Firefly uses ElevenLabs as a partner for audio.",
+        "howItWorks": [
+          "You paste text and choose a voice.",
+          "The model works out the right rhythm, stress and emotion for each sentence.",
+          "It produces the audio, which you can download or adjust."
+        ],
+        "goodFor": [
+          "Voiceovers for videos"
+        ],
+        "specs": [],
+        "plans": "Paid plans, using credits."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Firefly AI Assistant",
@@ -392,6 +719,82 @@
       "Images made on the free plan may be public and have limited commercial rights.",
       "Credits don't roll over to the next month."
     ],
+    "models": [
+      {
+        "name": "Recraft V4.1",
+        "maker": "Recraft",
+        "kind": "image",
+        "description": "Recraft's default model, good at photorealism and illustration.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Marketing images",
+          "Illustrations"
+        ],
+        "specs": [],
+        "plans": "All plans. API from $0.035 per image."
+      },
+      {
+        "name": "Recraft V4.1 Flash V2",
+        "maker": "Recraft",
+        "kind": "image",
+        "description": "A very fast version, about 1.1 seconds per image, with quality close to V4.1.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Quick drafts",
+          "Lots of images cheaply"
+        ],
+        "specs": [
+          {
+            "label": "Speed",
+            "value": "About 1.1 seconds per image"
+          }
+        ],
+        "plans": "API from $0.007 per image."
+      },
+      {
+        "name": "Recraft V4 and V4 Styles",
+        "maker": "Recraft",
+        "kind": "image",
+        "description": "V4 is known for design taste and production-ready vector graphics. V4 Styles copies a style from 1 to 10 reference images.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Vector graphics (SVG)",
+          "Keeping a brand style"
+        ],
+        "specs": [],
+        "plans": "API from $0.035 to $0.04 per image."
+      },
+      {
+        "name": "Recraft V3 and V2",
+        "maker": "Recraft",
+        "kind": "image",
+        "description": "Older models still offered. V3 has curated styles, negative prompts, text layout and inpainting; V2 is the cheapest vector option, good for icons.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Icons (V2)",
+          "Precise text layout (V3)"
+        ],
+        "specs": [],
+        "plans": "API: V3 from $0.04, V2 from $0.022 per image."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "howItWorks": [
       "Recraft makes images and also vector graphics, which you can resize without losing quality. That makes it good for logos, icons and illustrations.",
       "You can set a style once and keep all your images in the same brand look."
@@ -477,6 +880,75 @@
       "Different models use different amounts of compute units, which can be confusing.",
       "Commercial use needs a paid plan."
     ],
+    "models": [
+      {
+        "name": "Krea 3",
+        "maker": "Krea",
+        "kind": "image",
+        "description": "Krea's own newest image model, the default on its image page.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Stylish, realistic images",
+          "Fast iterations"
+        ],
+        "specs": [],
+        "plans": "Uses credits; paid plans give more."
+      },
+      {
+        "name": "Krea 2 (Large, Medium, Turbo)",
+        "maker": "Krea",
+        "kind": "image",
+        "description": "Krea's earlier models in three sizes: Large for quality, Turbo for speed.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Quick drafts (Turbo)",
+          "Detailed images (Large)"
+        ],
+        "specs": [],
+        "plans": "Uses credits; paid plans give more."
+      },
+      {
+        "name": "Partner image models",
+        "maker": "Google, OpenAI, Ideogram",
+        "kind": "image",
+        "description": "Krea also offers Nano Banana Pro, Nano Banana 2.1, GPT Image 2.5 and Ideogram 4.5.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Comparing models side by side"
+        ],
+        "specs": [],
+        "plans": "Paid plans give more use."
+      },
+      {
+        "name": "Video models",
+        "maker": "ByteDance, MiniMax, Google, Kling AI",
+        "kind": "video",
+        "description": "Featured video models include Seedance 2.5, MiniMax H3, Gemini Omni Flash and Kling 3.0.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "Short clips from text or images"
+        ],
+        "specs": [],
+        "plans": "Paid plans give more use; each video costs credits."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Krea Agent",

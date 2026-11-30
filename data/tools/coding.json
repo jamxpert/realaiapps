@@ -56,6 +56,84 @@
       "Paid plans use credits. Heavy use of the strongest models can run out fast.",
       "AI code can look right and still have bugs or security holes. Review and test it."
     ],
+    "models": [
+      {
+        "name": "Composer 2.5",
+        "maker": "Cursor",
+        "kind": "coding",
+        "description": "Cursor's own coding model, built to make edits across a project quickly. A Fast version trades cost for speed.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Everyday coding in Cursor's agent",
+          "Quick multi-file edits"
+        ],
+        "specs": [],
+        "plans": "All plans. On the cheapest paid plan it runs at fixed settings (Fast off, medium effort)."
+      },
+      {
+        "name": "Grok 4.7 (Cursor)",
+        "maker": "Cursor and xAI",
+        "kind": "coding",
+        "description": "Cursor lists Grok 4.7 among its own models, jointly trained by Cursor and xAI. There are Fast and 500k-context versions, and older Grok 4.6 and 4.5 versions are still listed.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Bigger coding tasks",
+          "Working with large codebases (500k version)"
+        ],
+        "specs": [
+          {
+            "label": "Context",
+            "value": "Standard and 500k-token versions"
+          }
+        ],
+        "plans": "All plans, from a weekly usage pool shared with Cursor's other own models."
+      },
+      {
+        "name": "Auto",
+        "maker": "Cursor",
+        "kind": "auto",
+        "description": "Lets Cursor pick the model for each request. Teams and Enterprise can also choose Balance or Intelligence modes through Cursor Router.",
+        "howItWorks": [
+          "You leave the model on Auto.",
+          "Cursor sends each request to a model that fits the job and your usage pool."
+        ],
+        "goodFor": [
+          "Not having to choose",
+          "Keeping costs down"
+        ],
+        "specs": [],
+        "plans": "All plans. Balance and Intelligence are on Teams and Enterprise."
+      },
+      {
+        "name": "Third-party models (Claude, GPT, Gemini)",
+        "maker": "Anthropic, OpenAI, Google and others",
+        "kind": "coding",
+        "description": "Cursor can also run outside models such as Claude Sonnet 5.5, Claude Opus 5.5, Claude Fable 5.2, GPT-5.6 Sol, Gemini 4 Argon and Kimi K3. Many are hidden by default and must be turned on in settings.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Using the model you trust most",
+          "Hard tasks that need a top model"
+        ],
+        "specs": [],
+        "plans": "Not on Free or the cheapest paid plan. Higher plans pay for them at API list price from prepaid credit.",
+        "limits": [
+          "Billed at API prices, so heavy use can get expensive"
+        ]
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Agent (in the editor)",
@@ -66,7 +144,7 @@
           "It edits the files and can run terminal commands, like installing a package or running tests.",
           "It reads errors and fixes them, then shows you every change so you can accept or reject it."
         ],
-        "plans": "Free plan with limited agent use. Pro ($20/month) and higher get much more.",
+        "plans": "Free plan with limited use. Plus ($8/month) and higher plans get more.",
         "example": "Find why the cart total is wrong when a discount code is used, fix it, and add a test for it."
       },
       {
@@ -116,7 +194,7 @@
     "faq": [
       {
         "question": "Is Cursor free?",
-        "answer": "Yes. The Hobby plan is free with limited agent use and completions. Pro costs $20/month."
+        "answer": "Yes. The free plan includes limited use of Cursor's own models. Paid plans start at $8/month (Plus)."
       },
       {
         "question": "Can I use Cursor without knowing how to code?",
@@ -128,14 +206,15 @@
       }
     ],
     "freePlan": true,
-    "freePlanDetails": "Hobby plan with limited AI completions and requests.",
-    "cheapestPaidPlan": "Pro — $20/month ($16/month billed yearly)",
+    "freePlanDetails": "Free plan with limited usage of Cursor's own models. No outside models like Claude or GPT.",
+    "cheapestPaidPlan": "Plus — $8/month",
     "otherPlans": [
-      "Pro+ — $60/month",
-      "Ultra — $200/month"
+      "Premium — $30/month (4x Plus usage)",
+      "Super — $100/month (15x Plus usage)",
+      "Ultra — $200/month (50x Plus usage)"
     ],
-    "pricingNote": "US prices. Paid plans include a monthly amount of AI usage.",
-    "priceCheckedOn": "2026-11-28",
+    "pricingNote": "US prices. Plus includes only Cursor's own models. On Premium and above, outside models (Claude, GPT, Gemini) are billed separately at API prices from prepaid credit. People on the older Pro plans keep them until they switch.",
+    "priceCheckedOn": "2026-11-30",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
   },
@@ -193,6 +272,91 @@
       "The free plan has a monthly limit on completions and chat.",
       "Suggestions can be outdated or insecure. Review them."
     ],
+    "models": [
+      {
+        "name": "Auto",
+        "maker": "GitHub",
+        "kind": "auto",
+        "description": "Copilot picks a model for you in chat, the CLI and the cloud agent. GitHub's docs list GPT-5.3-Codex as the fallback model.",
+        "howItWorks": [
+          "You leave the model picker on Auto.",
+          "Copilot chooses a model that fits the task and is available on your plan."
+        ],
+        "goodFor": [
+          "Everyday coding help"
+        ],
+        "specs": [],
+        "plans": "All plans."
+      },
+      {
+        "name": "OpenAI models (GPT-6.2 Sol, GPT-6 and Codex models)",
+        "maker": "OpenAI",
+        "kind": "coding",
+        "description": "GitHub supports many OpenAI models, including GPT-6.2 Sol, GPT-6.2 Astra, GPT-6 Sol, GPT-5.6 Sol and GPT-5.3-Codex.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Code completion and chat",
+          "Agent tasks in your repository"
+        ],
+        "specs": [],
+        "plans": "Depends on your plan; stronger models count as premium requests. Check GitHub's model table for your plan."
+      },
+      {
+        "name": "Anthropic models (Claude Sonnet 5.5, Opus 5.5, Fable 5.2)",
+        "maker": "Anthropic",
+        "kind": "coding",
+        "description": "Claude models are available in Copilot, from Haiku 5.5 up to Fable 5.2.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Larger refactors",
+          "Explaining unfamiliar code"
+        ],
+        "specs": [],
+        "plans": "Depends on your plan; top models use more premium requests."
+      },
+      {
+        "name": "Google models (Gemini 4 family)",
+        "maker": "Google",
+        "kind": "coding",
+        "description": "Gemini 4 Carbon, Neon, Hydrogen and Argon, plus Gemini 3.8 Flash.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Working with very large files",
+          "Fast answers (Flash)"
+        ],
+        "specs": [],
+        "plans": "Depends on your plan."
+      },
+      {
+        "name": "MAI Code 2 and MAI Code 2 Flash",
+        "maker": "Microsoft",
+        "kind": "coding",
+        "description": "Microsoft's own coding models, announced at Ignite in November 2026 for everyday coding at lower cost.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Everyday coding at lower cost"
+        ],
+        "specs": [],
+        "plans": "Depends on your plan."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Agent mode",
@@ -328,6 +492,127 @@
       "There is no free plan. Usage counts against your Claude plan's limits.",
       "Always review changes before you ship them."
     ],
+    "models": [
+      {
+        "name": "Opus (Claude Opus 5.5)",
+        "maker": "Anthropic",
+        "kind": "coding",
+        "description": "The default model in Claude Code on Pro, Max, Team and Enterprise. The opus alias is for complex reasoning.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Most coding work",
+          "Planning big changes"
+        ],
+        "specs": [
+          {
+            "label": "Alias",
+            "value": "opus (also best)"
+          },
+          {
+            "label": "Long context",
+            "value": "opus[1m] for 1M tokens"
+          }
+        ],
+        "plans": "Default on paid plans. Needs Claude Code v2.1.280 or later."
+      },
+      {
+        "name": "Sonnet (Claude Sonnet 5.5)",
+        "maker": "Anthropic",
+        "kind": "coding",
+        "description": "Anthropic describes the sonnet alias as the latest Sonnet model for daily coding tasks. It is faster and uses your limits more slowly than Opus.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Daily coding",
+          "Long sessions on a smaller plan"
+        ],
+        "specs": [
+          {
+            "label": "Alias",
+            "value": "sonnet"
+          },
+          {
+            "label": "Long context",
+            "value": "sonnet[1m]"
+          }
+        ],
+        "plans": "All plans that include Claude Code. Needs v2.1.284 or later."
+      },
+      {
+        "name": "Haiku (Claude Haiku 5.5)",
+        "maker": "Anthropic",
+        "kind": "coding",
+        "description": "The fast, low-cost model for simple tasks.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Small edits and quick questions"
+        ],
+        "specs": [
+          {
+            "label": "Alias",
+            "value": "haiku"
+          }
+        ],
+        "plans": "All plans that include Claude Code. Needs v2.1.293 or later."
+      },
+      {
+        "name": "Fable (Claude Fable 5.2)",
+        "maker": "Anthropic",
+        "kind": "coding",
+        "description": "Anthropic's most capable model. It is never the default; you switch to it for the hardest work.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "The hardest bugs and design problems"
+        ],
+        "specs": [
+          {
+            "label": "Alias",
+            "value": "fable"
+          }
+        ],
+        "plans": "Paid plans; on Pro it uses extra usage credits.",
+        "limits": [
+          "Uses limits much faster"
+        ]
+      },
+      {
+        "name": "opusplan",
+        "maker": "Anthropic",
+        "kind": "auto",
+        "description": "A mix: Claude Code uses Opus while planning and Sonnet while making the changes.",
+        "howItWorks": [
+          "Turn on plan mode and describe the task.",
+          "Opus writes the plan.",
+          "Sonnet carries out the plan to save usage."
+        ],
+        "goodFor": [
+          "Big tasks where planning matters"
+        ],
+        "specs": [
+          {
+            "label": "Alias",
+            "value": "opusplan"
+          }
+        ],
+        "plans": "All plans that include Claude Code."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Claude Code agent",
@@ -569,6 +854,56 @@
       "Every message uses credits. The free plan gives only a few per day.",
       "Complex apps still need a developer to review and maintain."
     ],
+    "models": [
+      {
+        "name": "Lovable's build agent",
+        "maker": "Lovable",
+        "kind": "coding",
+        "description": "The AI that writes and edits your app's code. Lovable does not name the model behind it, and says it is separate from the models your app can call.",
+        "howItWorks": [
+          "Describe the app or change you want.",
+          "The agent plans it and writes the code.",
+          "You see the result in the preview and ask for changes."
+        ],
+        "goodFor": [
+          "Building apps without coding"
+        ],
+        "specs": [],
+        "plans": "All plans, using credits."
+      },
+      {
+        "name": "Chat models for your app (GPT-6 Astra, Gemini 4, Claude)",
+        "maker": "OpenAI, Google, Anthropic",
+        "kind": "text",
+        "description": "If your app needs AI features (a chatbot, summaries), Lovable's built-in AI connector starts with GPT-6 Astra, with Gemini 4 models as alternatives. Newer apps can also use Claude models.",
+        "howItWorks": [
+          "Ask Lovable to add an AI feature to your app.",
+          "It connects the feature to a model (you can name one).",
+          "Your app's users then use that model."
+        ],
+        "goodFor": [
+          "Adding chat or summaries to your app"
+        ],
+        "specs": [],
+        "plans": "All plans get a small monthly AI grant (Lovable calls it temporary); more usage is paid."
+      },
+      {
+        "name": "Image, video and voice models for your app",
+        "maker": "OpenAI, Google, ElevenLabs",
+        "kind": "image",
+        "description": "For images the connector starts with GPT Image 2.5 Sunburst; for video, Gemini Omni 1.1 Flash; for music, Lyria 3 and Eleven Music v2; and GPT Transcribe for speech to text.",
+        "howItWorks": [
+          "Ask for an image, video or voice feature.",
+          "Lovable wires it to the right model."
+        ],
+        "goodFor": [
+          "Apps that create images or audio"
+        ],
+        "specs": [],
+        "plans": "Video concurrency is 1 on Free and 10 on paid plans."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Build mode (the Lovable agent)",
@@ -779,6 +1114,96 @@
       "The free plan has daily and weekly usage limits.",
       "AI-written code can contain bugs, so always review and test it."
     ],
+    "models": [
+      {
+        "name": "SWE-2.1",
+        "maker": "Cognition (Devin)",
+        "kind": "coding",
+        "description": "The latest in-house model in Devin Desktop (Windsurf). It has five reasoning levels, and SWE-2.1 Ultrafast is a quicker version.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Most coding tasks",
+          "Long agent sessions"
+        ],
+        "specs": [
+          {
+            "label": "Reasoning levels",
+            "value": "Low, Medium (default), High, XHigh, Max"
+          }
+        ],
+        "plans": "Free for self-serve plans until December 8, 2026 (promotional)."
+      },
+      {
+        "name": "SWE-2 Flash",
+        "maker": "Cognition (Devin)",
+        "kind": "coding",
+        "description": "A fast model with Medium, High and Max levels.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Quick edits",
+          "Free plan coding"
+        ],
+        "specs": [],
+        "plans": "Free plans can use Medium. Not available in Devin cloud."
+      },
+      {
+        "name": "SWE-1-mini",
+        "maker": "Cognition (Devin)",
+        "kind": "coding",
+        "description": "A small model that powers Tab, the passive suggestions that appear as you type.",
+        "howItWorks": [
+          "You type code.",
+          "SWE-1-mini predicts the next lines.",
+          "Press Tab to accept."
+        ],
+        "goodFor": [
+          "Autocomplete while typing"
+        ],
+        "specs": [],
+        "plans": "All plans."
+      },
+      {
+        "name": "swe-grep and swe-check",
+        "maker": "Cognition (Devin)",
+        "kind": "coding",
+        "description": "Helper models: swe-grep finds the right code to read (Fast Context), and swe-check powers Quick Review.",
+        "howItWorks": [
+          "swe-grep searches your codebase for relevant files.",
+          "swe-check reviews changes for problems."
+        ],
+        "goodFor": [
+          "Faster, more accurate context",
+          "Reviewing changes"
+        ],
+        "specs": [],
+        "plans": "Built into the editor."
+      },
+      {
+        "name": "Claude, Gemini and GPT models",
+        "maker": "Anthropic, Google, OpenAI",
+        "kind": "coding",
+        "description": "Outside models are also listed, including Claude Fable 5.2, Gemini 4 Argon and Gemini 3.8 Flash.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Using a specific outside model"
+        ],
+        "specs": [],
+        "plans": "Self-serve plans; pricing per model is shown in the editor."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Devin (local agent)",
@@ -897,6 +1322,58 @@
       "Big or complex apps use tokens quickly.",
       "Have a developer check apps that handle payments or private data."
     ],
+    "models": [
+      {
+        "name": "Standard agent",
+        "maker": "Bolt",
+        "kind": "auto",
+        "description": "Bolt's balanced agent for everyday building. Bolt chooses the model behind the scenes and doesn't name it.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Most app building"
+        ],
+        "specs": [],
+        "plans": "All plans, including Free."
+      },
+      {
+        "name": "Max agent",
+        "maker": "Bolt",
+        "kind": "auto",
+        "description": "Bolt's agent with maximum reasoning for complex tasks.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Complex features",
+          "Hard bugs"
+        ],
+        "specs": [],
+        "plans": "Paid plans only."
+      },
+      {
+        "name": "Bolt Forge",
+        "maker": "Bolt",
+        "kind": "auto",
+        "description": "Builds with open-source AI models, with extra usage included.",
+        "howItWorks": [
+          "You describe what you want in plain words, inside your project.",
+          "The model reads the relevant files, plans the change and writes the code.",
+          "In agent mode it runs commands and tests, reads the errors and fixes them until the task works."
+        ],
+        "goodFor": [
+          "Building more for the same usage"
+        ],
+        "specs": [],
+        "plans": "Only if your account has access."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Bolt agent",

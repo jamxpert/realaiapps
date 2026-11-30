@@ -53,6 +53,42 @@
       "Free credits are one-time, not monthly.",
       "Exports to PowerPoint can need small layout fixes."
     ],
+    "models": [
+      {
+        "name": "Generation levels: Lite, Standard and Max",
+        "maker": "Gamma",
+        "kind": "auto",
+        "description": "Gamma doesn't name its text models. Instead you choose a level: Lite, Standard or Max. Higher levels use stronger models for better content.",
+        "howItWorks": [
+          "Choose a level in the prompt area.",
+          "Describe the presentation you want.",
+          "Gamma writes the outline and slides with that level's models."
+        ],
+        "goodFor": [
+          "Quick drafts (Lite)",
+          "Polished decks (Max)"
+        ],
+        "specs": [],
+        "plans": "Free and Plus: Lite and Standard. Pro and above: all three."
+      },
+      {
+        "name": "GPT Image 2 and GPT Image 2 Mini",
+        "maker": "OpenAI",
+        "kind": "image",
+        "description": "The image models Gamma's agent uses: GPT Image 2 Mini at Lite and Standard, GPT Image 2 at Max.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Slide images and illustrations"
+        ],
+        "specs": [],
+        "plans": "Set by your generation level."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Gamma Agent",

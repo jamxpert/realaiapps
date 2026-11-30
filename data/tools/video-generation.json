@@ -53,6 +53,65 @@
       "Free generations are slower and may have a watermark.",
       "Hands, text and fast action can still look wrong."
     ],
+    "models": [
+      {
+        "name": "Kling 4.0",
+        "maker": "Kuaishou",
+        "kind": "video",
+        "description": "Kling's newest video model, for video with sound and steady motion. Kling also advertises native 4K output.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "Realistic short videos",
+          "Videos with audio"
+        ],
+        "specs": [],
+        "plans": "Credits; paid plans give more credits and higher quality."
+      },
+      {
+        "name": "Video 3.0 and Video 3.0 Omni",
+        "maker": "Kuaishou",
+        "kind": "video",
+        "description": "The previous video generation, plus an Omni version that accepts more types of input. Motion Control lets you copy movement from a reference video.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "Copying motion from a video",
+          "Lower credit cost"
+        ],
+        "specs": [],
+        "plans": "Credits."
+      },
+      {
+        "name": "Kling Image 4.0",
+        "maker": "Kuaishou",
+        "kind": "image",
+        "description": "Kling's new image model with native 8K output, text in images, matching image sets and long-image editing.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "High-resolution images",
+          "Starting frames for videos"
+        ],
+        "specs": [
+          {
+            "label": "Resolution",
+            "value": "Up to 8K"
+          }
+        ],
+        "plans": "Credits."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "howItWorks": [
       "Kling is made by Kuaishou, a Chinese tech company. Its video model learned from huge amounts of video, so it can create realistic movement from a text prompt or a photo.",
       "You can set the first and last frame, add sound, and extend clips."
@@ -129,6 +188,75 @@
       "Credits go quickly: the Standard plan gives under a minute of the top model.",
       "Plan credits expire each month."
     ],
+    "models": [
+      {
+        "name": "Gen-4.5",
+        "maker": "Runway",
+        "kind": "video",
+        "description": "Runway's top video model, launched in December 2025. It ranked first on the Artificial Analysis text-to-video board at launch.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "Cinematic short videos",
+          "Following detailed prompts"
+        ],
+        "specs": [],
+        "plans": "All paid plans (not Free). 60 credits per 5 seconds."
+      },
+      {
+        "name": "Aleph 2.0",
+        "maker": "Runway",
+        "kind": "video",
+        "description": "A model for editing existing video: change objects, angles, lighting or style in footage you already have.",
+        "howItWorks": [
+          "Upload a video clip.",
+          "Describe the change (\"make it night\", \"remove the car\").",
+          "Aleph returns an edited version of the clip."
+        ],
+        "goodFor": [
+          "Editing real footage",
+          "Changing style or lighting"
+        ],
+        "specs": [],
+        "plans": "Paid plans. 140 credits per 5 seconds."
+      },
+      {
+        "name": "Gen-4 Image",
+        "maker": "Runway",
+        "kind": "image",
+        "description": "Runway's image model, also used to make consistent starting frames.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Consistent characters and scenes"
+        ],
+        "specs": [],
+        "plans": "Paid plans, using credits."
+      },
+      {
+        "name": "Partner models (Kling 4.0, Seedance 2.0 Pro)",
+        "maker": "Kuaishou, ByteDance",
+        "kind": "video",
+        "description": "Runway also offers outside video models in the same app.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "Comparing models"
+        ],
+        "specs": [],
+        "plans": "Paid plans, using credits."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "howItWorks": [
       "Runway makes video with its own Gen models, from text, images or other videos.",
       "Its video-to-video tools can change an existing clip: replace objects, change the lighting or style, or show the scene from a new angle."
@@ -212,6 +340,90 @@
       "Free videos are short and limited in number.",
       "Avatars can still look slightly unnatural in long videos."
     ],
+    "models": [
+      {
+        "name": "Avatar 6",
+        "maker": "HeyGen",
+        "kind": "avatar",
+        "description": "HeyGen's newest avatar model, announced in November 2026, replacing Avatar V. It makes a talking video of a person from a script.",
+        "howItWorks": [
+          "Choose a stock avatar or create one from your photo or video.",
+          "Type or upload the script.",
+          "The model animates the face, lips, head and hands to match the speech."
+        ],
+        "goodFor": [
+          "Training and explainer videos",
+          "Talking-head videos without filming"
+        ],
+        "specs": [],
+        "plans": "Free (3 videos a month with watermark) and paid plans. Avatar 6 Turbo is on Creator and above; Avatar 6 Pro is on Pro and Business."
+      },
+      {
+        "name": "Avatar Lipsync",
+        "maker": "HeyGen",
+        "kind": "avatar",
+        "description": "Matches lip movement in a video to new audio, for example when translating.",
+        "howItWorks": [
+          "Upload a video and new audio or script.",
+          "HeyGen redraws the mouth to match the new words."
+        ],
+        "goodFor": [
+          "Video translation",
+          "Fixing lines without refilming"
+        ],
+        "specs": [],
+        "plans": "Creator plan and above."
+      },
+      {
+        "name": "HeyGen Video 1",
+        "maker": "HeyGen",
+        "kind": "video",
+        "description": "HeyGen's video model for text-to-video, image-to-video and reference-to-video.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "B-roll and scenes around your avatar"
+        ],
+        "specs": [],
+        "plans": "Creator plan and above."
+      },
+      {
+        "name": "HeyGen Voice 1",
+        "maker": "HeyGen",
+        "kind": "voice",
+        "description": "HeyGen's text-to-speech model.",
+        "howItWorks": [
+          "You paste text and choose a voice.",
+          "The model works out the right rhythm, stress and emotion for each sentence.",
+          "It produces the audio, which you can download or adjust."
+        ],
+        "goodFor": [
+          "Voices for avatar videos"
+        ],
+        "specs": [],
+        "plans": "Creator plan and above (10 hours)."
+      },
+      {
+        "name": "Seedance 2.5",
+        "maker": "ByteDance",
+        "kind": "video",
+        "description": "An outside video model available inside HeyGen.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "Cinematic scenes"
+        ],
+        "specs": [],
+        "plans": "Pro plan."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Video Agent",
@@ -388,6 +600,79 @@
       "Clips are short, a few seconds each.",
       "Free videos have a watermark and limited credits."
     ],
+    "models": [
+      {
+        "name": "Pika H3 Flex",
+        "maker": "Pika (based on MiniMax H3)",
+        "kind": "video",
+        "description": "Pika's newest video model, released in October 2026. Pika says it is a post-trained version of MiniMax H3 with open weights and 4K output.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "High-quality clips",
+          "4K output"
+        ],
+        "specs": [
+          {
+            "label": "Resolution",
+            "value": "Up to 4K"
+          }
+        ],
+        "plans": "All plans (every individual plan includes all models), using credits."
+      },
+      {
+        "name": "Pika 2.5",
+        "maker": "Pika",
+        "kind": "video",
+        "description": "Pika's earlier video model: 720p, 5 seconds for 20 credits.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "Cheap, quick clips"
+        ],
+        "specs": [],
+        "plans": "All plans, using credits."
+      },
+      {
+        "name": "Pikaframes",
+        "maker": "Pika",
+        "kind": "video",
+        "description": "Creates a video that moves between keyframes you upload.",
+        "howItWorks": [
+          "Upload a start and end image (or more).",
+          "Pika fills in the motion between them."
+        ],
+        "goodFor": [
+          "Smooth transitions",
+          "Controlled storytelling"
+        ],
+        "specs": [],
+        "plans": "All plans, using credits."
+      },
+      {
+        "name": "Pika audio models",
+        "maker": "Pika",
+        "kind": "music",
+        "description": "Pika Audio, Music, Soundtrack, SFX and Speech add sound, music and voices to clips.",
+        "howItWorks": [
+          "Pick a clip.",
+          "Choose sound effects, music or speech.",
+          "Pika generates matching audio."
+        ],
+        "goodFor": [
+          "Adding sound to videos"
+        ],
+        "specs": [],
+        "plans": "All plans, using credits."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "howItWorks": [
       "Pika makes short video clips from text or images with its own video models.",
       "It has fun effects, like making objects melt, squish or explode, and tools to add or swap things in a video."
@@ -467,6 +752,77 @@
       "Clips are short; longer videos need several clips joined together.",
       "Credits run out quickly at higher quality."
     ],
+    "models": [
+      {
+        "name": "Ray3.2",
+        "maker": "Luma AI",
+        "kind": "video",
+        "description": "Luma's current video model, announced in June 2026. It supports up to 16 keyframes per clip, 1080p, 16-bit HDR and EXR export.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "Directing shots with keyframes",
+          "HDR video for professional editing"
+        ],
+        "specs": [
+          {
+            "label": "Length",
+            "value": "5 or 10 seconds"
+          },
+          {
+            "label": "Resolution",
+            "value": "Up to 1080p"
+          },
+          {
+            "label": "Keyframes",
+            "value": "Up to 16"
+          }
+        ],
+        "plans": "Credits: 100 for a 5-second 720p clip, 400 for 1080p. HDR costs 2x, HDR + EXR 3x."
+      },
+      {
+        "name": "Modify Video V2",
+        "maker": "Luma AI",
+        "kind": "video",
+        "description": "Changes existing video, up to 20 seconds at 24 frames per second. Reframe changes the aspect ratio.",
+        "howItWorks": [
+          "Upload a clip.",
+          "Describe the change or a new frame size.",
+          "Luma returns the modified video."
+        ],
+        "goodFor": [
+          "Restyling footage",
+          "Making vertical versions"
+        ],
+        "specs": [
+          {
+            "label": "Length",
+            "value": "Up to 20 seconds"
+          }
+        ],
+        "plans": "Credits."
+      },
+      {
+        "name": "UNI-1",
+        "maker": "Luma AI",
+        "kind": "image",
+        "description": "Luma's image model, which Luma describes as built around brand intelligence.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model starts from random noise and shapes it, step by step, into an image that matches your words.",
+          "You pick the best result, then edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "On-brand images"
+        ],
+        "specs": [],
+        "plans": "Credits."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "howItWorks": [
       "Luma makes videos and images with its own models, called Ray (video) and Photon (images), in its Dream Machine app.",
       "It's known for smooth, realistic camera movement and quick results."
@@ -496,6 +852,287 @@
     ],
     "pricingNote": "US prices. Luma changed its plans in March 2026, so check the website for current credits.",
     "priceCheckedOn": "2026-11-29",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "hailuo-ai",
+    "name": "Hailuo AI",
+    "website": "https://hailuoai.video",
+    "affiliateUrl": "",
+    "shortDescription": "MiniMax's AI video and image generator, running the MiniMax H3 video model with reference images.",
+    "bestFor": "Realistic AI video clips with strong motion, from text or a reference image",
+    "about": [
+      "Hailuo AI is the video and image app from MiniMax, an AI company. You describe a scene or upload an image, and it creates a short video clip.",
+      "It runs MiniMax H3, MiniMax's newest video model, which can use a reference image to keep a person or object the same. It also has an image model and an agent that helps plan a video."
+    ],
+    "useCases": [
+      "Short clips for Reels, Shorts and TikTok",
+      "Animating a product photo",
+      "Testing ad and story ideas",
+      "Game and animation art"
+    ],
+    "features": [
+      "MiniMax H3 video model",
+      "Omni Reference to keep a subject consistent",
+      "MiniMax H3 Image with 4K output",
+      "Hailuo Agent for planning videos",
+      "Text-to-video and image-to-video"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Go to hailuoai.video and create an account."
+      },
+      {
+        "title": "Choose Create Video",
+        "text": "Type a prompt describing the scene, camera movement and mood."
+      },
+      {
+        "title": "Add a reference (optional)",
+        "text": "Upload an image so the person or product stays the same."
+      },
+      {
+        "title": "Generate and download",
+        "text": "Wait for the clip, then download it or try again with a changed prompt."
+      }
+    ],
+    "tips": [
+      "Describe camera movement (\"slow zoom in\", \"tracking shot\") for more cinematic clips.",
+      "Use a clear, well-lit reference image for better consistency.",
+      "Credits expire each month, so use them before renewal."
+    ],
+    "examplePrompt": "A street food vendor in Lahore flipping parathas at night, warm lights, steam rising, slow camera push in, cinematic.",
+    "limitations": [
+      "Clips are short; longer videos need editing together.",
+      "Monthly credits don't roll over.",
+      "Results vary; you often need a few tries."
+    ],
+    "models": [
+      {
+        "name": "MiniMax H3",
+        "maker": "MiniMax",
+        "kind": "video",
+        "description": "MiniMax's newest video model, live on Hailuo. It makes high-quality clips and supports reference images through Omni Reference.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "Realistic motion",
+          "Keeping a subject consistent with a reference"
+        ],
+        "specs": [],
+        "plans": "Credits on all plans. About 143 seconds of 768p video on the Standard plan, according to a November 2026 pricing guide."
+      },
+      {
+        "name": "MiniMax H3 Image",
+        "maker": "MiniMax",
+        "kind": "image",
+        "description": "MiniMax's image model, aimed at animation and game art, with native 4K output and image understanding.",
+        "howItWorks": [
+          "You write a prompt, and can add reference images.",
+          "The model builds an image that matches your words.",
+          "Use it on its own or as the first frame of a video."
+        ],
+        "goodFor": [
+          "Animation and game art",
+          "4K images",
+          "Starting frames for videos"
+        ],
+        "specs": [
+          {
+            "label": "Resolution",
+            "value": "Native 4K"
+          }
+        ],
+        "plans": "Credits on all plans."
+      },
+      {
+        "name": "Hailuo Agent",
+        "maker": "MiniMax",
+        "kind": "auto",
+        "description": "An assistant inside Hailuo that helps turn an idea into a finished video by planning the steps and choosing tools.",
+        "howItWorks": [
+          "Describe the video you want.",
+          "The agent plans scenes and generates them.",
+          "You review and adjust the result."
+        ],
+        "goodFor": [
+          "Turning an idea into a multi-scene video"
+        ],
+        "specs": [],
+        "plans": "Uses credits."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
+    "howItWorks": [
+      "Hailuo sends your prompt and any reference image to MiniMax's video model, which generates all the frames of the clip together.",
+      "Each generation uses credits from your plan, and longer or higher-quality clips cost more."
+    ],
+    "platforms": [
+      "Web (hailuoai.video)"
+    ],
+    "privacy": [
+      "Don't upload photos of people without their permission.",
+      "Read MiniMax's privacy policy before uploading private or client material."
+    ],
+    "faq": [
+      {
+        "question": "Who makes Hailuo AI?",
+        "answer": "MiniMax, an AI company that also makes text, speech and music models."
+      },
+      {
+        "question": "Is Hailuo AI free?",
+        "answer": "New users can try it with trial credits. For regular use you need a paid plan, which starts at $14.99 a month."
+      },
+      {
+        "question": "Do unused credits roll over?",
+        "answer": "No. Monthly subscription credits expire at the end of each month."
+      }
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Trial credits for new users to test the video and image models.",
+    "cheapestPaidPlan": "Standard — $14.99/month (1,000 credits)",
+    "otherPlans": [
+      "Pro — $54.99/month (4,500 credits)",
+      "Master — $119.99/month (10,500 credits)",
+      "Max — $216/month (27,000 credits)"
+    ],
+    "pricingNote": "List prices for monthly billing; yearly billing and sales are often cheaper. Credits expire each month.",
+    "priceCheckedOn": "2026-11-30",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "google-flow",
+    "name": "Google Flow",
+    "website": "https://labs.google/flow",
+    "affiliateUrl": "",
+    "shortDescription": "Google's AI filmmaking tool for making video clips and scenes with Google's video and image models.",
+    "bestFor": "Making AI video scenes with Google's models using your Google AI plan",
+    "about": [
+      "Flow is Google's AI filmmaking tool. You describe shots, add images of characters or places, and Flow turns them into video clips you can arrange into scenes.",
+      "It uses Google's own models, such as Gemini Omni Flash for video and Nano Banana for images. It is included with Google AI plans, which give you monthly Flow credits."
+    ],
+    "useCases": [
+      "Short films and story scenes",
+      "Ad and social video ideas",
+      "Animating characters you designed",
+      "Storyboards"
+    ],
+    "features": [
+      "Text-to-video and image-to-video",
+      "Keep characters and places consistent across shots",
+      "Arrange clips into scenes",
+      "Image creation with Nano Banana",
+      "Monthly credits with Google AI plans"
+    ],
+    "howToUse": [
+      {
+        "title": "Open Flow",
+        "text": "Go to labs.google/flow and sign in with your Google account."
+      },
+      {
+        "title": "Start a project",
+        "text": "Create a new project and describe your first shot."
+      },
+      {
+        "title": "Add ingredients",
+        "text": "Upload or create images of your characters and places so they stay the same."
+      },
+      {
+        "title": "Build the scene",
+        "text": "Generate clips, then arrange and extend them into a scene and download."
+      }
+    ],
+    "tips": [
+      "Make a reference image of each character first, then reuse it in every shot.",
+      "Write each shot like a film direction: subject, action, camera, light.",
+      "Check your credits; higher plans give many more."
+    ],
+    "examplePrompt": "Wide shot of a girl flying a kite on a rooftop in Karachi at sunset, the camera slowly rises above the city.",
+    "limitations": [
+      "Free access is limited.",
+      "Each clip is short.",
+      "Credits run out quickly on longer projects."
+    ],
+    "models": [
+      {
+        "name": "Gemini Omni Flash",
+        "maker": "Google",
+        "kind": "video",
+        "description": "Google's model that creates short videos with sound from text, images or video. Google's plan page lists Flow credits for it.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake with a changed prompt."
+        ],
+        "goodFor": [
+          "Short scenes with audio",
+          "Animating characters"
+        ],
+        "specs": [
+          {
+            "label": "Clip length (API)",
+            "value": "Up to 15 seconds"
+          }
+        ],
+        "plans": "Google AI plans: Plus 200 credits, Pro 1,000, Ultra 10,000 or 25,000 a month. Free users get limited access."
+      },
+      {
+        "name": "Nano Banana Pro",
+        "maker": "Google",
+        "kind": "image",
+        "description": "Google's high-quality image model, used in Flow to create characters, places and starting frames.",
+        "howItWorks": [
+          "Describe a character or place, or upload a photo.",
+          "Nano Banana Pro creates the image.",
+          "Reuse it as an ingredient so it looks the same in every shot."
+        ],
+        "goodFor": [
+          "Character and location designs",
+          "Starting frames"
+        ],
+        "specs": [],
+        "plans": "Free users get limited access in Flow; paid Google AI plans get more."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
+    "howItWorks": [
+      "Flow sends your shot description and any ingredient images to Google's video model, which generates the clip with sound.",
+      "Each generation uses Flow credits from your Google AI plan."
+    ],
+    "platforms": [
+      "Web (labs.google/flow)"
+    ],
+    "integrations": [
+      "Google account and Google AI plans"
+    ],
+    "privacy": [
+      "Google adds a SynthID watermark to content made with its AI models.",
+      "Only upload images you have the right to use."
+    ],
+    "faq": [
+      {
+        "question": "Is Google Flow free?",
+        "answer": "Free users get limited access. Google AI plans include monthly Flow credits: 200 on Plus, 1,000 on Pro and 10,000 or 25,000 on Ultra."
+      },
+      {
+        "question": "Which models does Flow use?",
+        "answer": "Google's own models, such as Gemini Omni Flash for video and Nano Banana for images."
+      }
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Limited access with a Google account, including limited Nano Banana Pro.",
+    "cheapestPaidPlan": "Google AI Plus — $4.99/month (200 Flow credits)",
+    "otherPlans": [
+      "Google AI Pro — $19.99/month (1,000 Flow credits)",
+      "Google AI Ultra (10,000 or 25,000 Flow credits)"
+    ],
+    "pricingNote": "US prices. Flow credits come with Google AI plans, which also include Gemini and storage.",
+    "priceCheckedOn": "2026-11-30",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
   }

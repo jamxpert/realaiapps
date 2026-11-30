@@ -53,6 +53,56 @@
       "Songs made on the free plan can't be used commercially.",
       "AI music law is still changing. Check Suno's current terms before using songs in paid work."
     ],
+    "models": [
+      {
+        "name": "v6",
+        "maker": "Suno",
+        "kind": "music",
+        "description": "Suno's advanced song model. It writes music, lyrics and vocals together from a short description. Custom Models are tuned on v6.",
+        "howItWorks": [
+          "Describe the song (style, mood, topic) or paste your own lyrics.",
+          "The model generates the music and singing together, as one audio track.",
+          "You can then extend, remix or cover the song."
+        ],
+        "goodFor": [
+          "Full songs with vocals",
+          "Custom styles"
+        ],
+        "specs": [],
+        "plans": "Pro, Premier and Platinum."
+      },
+      {
+        "name": "v6-wild",
+        "maker": "Suno",
+        "kind": "music",
+        "description": "A more experimental version of v6 for unusual, surprising results.",
+        "howItWorks": [
+          "Pick v6-wild in the model menu.",
+          "Generate as usual; results are less predictable."
+        ],
+        "goodFor": [
+          "Creative experiments"
+        ],
+        "specs": [],
+        "plans": "Pro, Premier and Platinum."
+      },
+      {
+        "name": "v6-mini",
+        "maker": "Suno",
+        "kind": "music",
+        "description": "Suno's best free model.",
+        "howItWorks": [
+          "Describe a song.",
+          "v6-mini generates it."
+        ],
+        "goodFor": [
+          "Trying Suno for free"
+        ],
+        "specs": [],
+        "plans": "Free (50 credits a day, no downloads, no commercial use)."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "howItWorks": [
       "Suno makes full songs, with singing, lyrics and instruments, from a short description. Its music model learned patterns of melody, rhythm and voice from a large amount of audio.",
       "Suno Studio is a music editor in your browser: you can edit sections, separate vocals and instruments, and work with MIDI."

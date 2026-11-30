@@ -55,6 +55,131 @@
       "The free plan has usage limits that reset over time.",
       "It can still make mistakes. Check facts and numbers."
     ],
+    "models": [
+      {
+        "name": "Claude Opus 5.5",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "Anthropic's main high-end model, released in September 2026. It is the default model on Claude's paid plans and is strong at writing, analysis, coding and long tasks.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Long writing and editing",
+          "Complex analysis and research",
+          "Coding and agent work"
+        ],
+        "specs": [
+          {
+            "label": "Context window",
+            "value": "1M tokens"
+          },
+          {
+            "label": "Max output",
+            "value": "128K tokens"
+          },
+          {
+            "label": "API price",
+            "value": "$4 input / $20 output per million tokens"
+          }
+        ],
+        "plans": "Paid plans (Pro and above), where it is the default."
+      },
+      {
+        "name": "Claude Sonnet 5.5",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "A fast, capable model for daily work. It costs less to run than Opus, so you get more messages, and it handles most writing and coding well.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Everyday writing and questions",
+          "Daily coding",
+          "Working through many messages quickly"
+        ],
+        "specs": [
+          {
+            "label": "Context window",
+            "value": "1M tokens"
+          },
+          {
+            "label": "Max output",
+            "value": "128K tokens"
+          },
+          {
+            "label": "API price",
+            "value": "$2 input / $10 output per million tokens"
+          }
+        ],
+        "plans": "All plans, including Free."
+      },
+      {
+        "name": "Claude Haiku 5.5",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "Anthropic's fastest and cheapest model, released in October 2026. Good for quick, simple tasks.",
+        "howItWorks": [
+          "You send a message and the model reads the conversation so far.",
+          "It answers straight away, without a long thinking step, so replies come back in a second or two."
+        ],
+        "goodFor": [
+          "Quick answers and short rewrites",
+          "Sorting or tagging lots of text",
+          "Simple tasks where speed matters"
+        ],
+        "specs": [
+          {
+            "label": "Context window",
+            "value": "1M tokens"
+          },
+          {
+            "label": "API price",
+            "value": "From $0.10 input / $0.50 output per million tokens"
+          }
+        ],
+        "plans": "All plans."
+      },
+      {
+        "name": "Claude Fable 5.2",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "Anthropic's most capable model, released in November 2026. It sits above Opus and is meant for the hardest and longest tasks.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "The hardest coding and reasoning tasks",
+          "Long research and agent work",
+          "Work where top quality matters more than cost"
+        ],
+        "specs": [
+          {
+            "label": "Context window",
+            "value": "1M tokens"
+          },
+          {
+            "label": "Max output",
+            "value": "128K tokens"
+          },
+          {
+            "label": "API price",
+            "value": "$8 input / $40 output per million tokens"
+          }
+        ],
+        "plans": "Paid plans. On Pro it uses extra usage credits.",
+        "limits": [
+          "Uses your limits much faster than Sonnet"
+        ]
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Claude on your computer (formerly Cowork)",

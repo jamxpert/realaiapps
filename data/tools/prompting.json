@@ -54,6 +54,181 @@
       "Free use has rate limits, and Google may use free-tier data to improve its products.",
       "It is a testing tool, not a polished chat app."
     ],
+    "models": [
+      {
+        "name": "Gemini 4 Carbon",
+        "maker": "Google",
+        "kind": "text",
+        "description": "Google's strongest reasoning model in the API.",
+        "howItWorks": [
+          "You choose the model by its ID in the console or in your code.",
+          "You send a prompt (and files or images if the model accepts them).",
+          "You pay per token: a token is roughly three-quarters of a word, counted for both what you send and what comes back."
+        ],
+        "goodFor": [
+          "Hard coding and reasoning",
+          "Long agent tasks"
+        ],
+        "specs": [
+          {
+            "label": "Model ID",
+            "value": "gemini-4-carbon"
+          },
+          {
+            "label": "Context",
+            "value": "1M tokens"
+          },
+          {
+            "label": "Max output",
+            "value": "64K tokens"
+          },
+          {
+            "label": "Input",
+            "value": "Text, images, audio, video, PDF"
+          }
+        ],
+        "plans": "Free to try in AI Studio with limits; paid API for more."
+      },
+      {
+        "name": "Gemini 4 Neon, Hydrogen and Argon",
+        "maker": "Google",
+        "kind": "text",
+        "description": "The rest of the Gemini 4 family: Neon is frontier-level, Hydrogen is for everyday coding and agents, and Argon is an efficient frontier model.",
+        "howItWorks": [
+          "You choose the model by its ID in the console or in your code.",
+          "You send a prompt (and files or images if the model accepts them).",
+          "You pay per token: a token is roughly three-quarters of a word, counted for both what you send and what comes back."
+        ],
+        "goodFor": [
+          "Apps and agents",
+          "Balancing cost and quality"
+        ],
+        "specs": [
+          {
+            "label": "Model IDs",
+            "value": "gemini-4-neon, gemini-4-hydrogen, gemini-4-argon"
+          },
+          {
+            "label": "Context",
+            "value": "1M tokens"
+          }
+        ],
+        "plans": "Free to try in AI Studio with limits; paid API for more."
+      },
+      {
+        "name": "Gemini 3.8 Flash and Flash-Lite",
+        "maker": "Google",
+        "kind": "text",
+        "description": "Fast, low-cost stable models for high-volume work.",
+        "howItWorks": [
+          "You choose the model by its ID in the console or in your code.",
+          "You send a prompt (and files or images if the model accepts them).",
+          "You pay per token: a token is roughly three-quarters of a word, counted for both what you send and what comes back."
+        ],
+        "goodFor": [
+          "Chatbots and high-volume tasks",
+          "Low cost"
+        ],
+        "specs": [
+          {
+            "label": "Model IDs",
+            "value": "gemini-3.8-flash, gemini-3.5-flash-lite"
+          }
+        ],
+        "plans": "Free tier and paid API."
+      },
+      {
+        "name": "Nano Banana 2.1",
+        "maker": "Google",
+        "kind": "image",
+        "description": "Google's newest image model, for creating and editing images. Nano Banana Pro (gemini-3-pro-image) offers 4K output.",
+        "howItWorks": [
+          "Send a prompt, or an image plus edit instructions.",
+          "The model returns the new image."
+        ],
+        "goodFor": [
+          "Image creation and editing in apps"
+        ],
+        "specs": [
+          {
+            "label": "Model ID",
+            "value": "gemini-nano-banana-2.1"
+          }
+        ],
+        "plans": "Paid API; try in AI Studio."
+      },
+      {
+        "name": "Gemini Omni 1.2 Flash",
+        "maker": "Google",
+        "kind": "video",
+        "description": "A model that creates short videos with native audio from text, images or video.",
+        "howItWorks": [
+          "Describe the clip or give a starting image.",
+          "The model returns a video of up to 15 seconds with sound."
+        ],
+        "goodFor": [
+          "Short video clips"
+        ],
+        "specs": [
+          {
+            "label": "Model ID",
+            "value": "gemini-omni-1.2-flash"
+          },
+          {
+            "label": "Length",
+            "value": "Up to 15 seconds"
+          }
+        ],
+        "plans": "Paid API."
+      },
+      {
+        "name": "Lyria 3.5",
+        "maker": "Google",
+        "kind": "music",
+        "description": "Google's flagship music model; it makes full songs.",
+        "howItWorks": [
+          "Describe the style, mood and instruments.",
+          "Lyria returns a full track."
+        ],
+        "goodFor": [
+          "Background music",
+          "Song ideas"
+        ],
+        "specs": [
+          {
+            "label": "Model ID",
+            "value": "lyria-3.5"
+          }
+        ],
+        "plans": "Paid API."
+      },
+      {
+        "name": "Gemini 3.8 Flash TTS and Gemini 3.8 Live",
+        "maker": "Google",
+        "kind": "voice",
+        "description": "Text-to-speech in 130 languages, and a live model for real-time voice conversations.",
+        "howItWorks": [
+          "TTS: send text, get spoken audio.",
+          "Live: stream your voice and get spoken replies in real time."
+        ],
+        "goodFor": [
+          "Voice apps and assistants",
+          "Reading text aloud"
+        ],
+        "specs": [
+          {
+            "label": "Model IDs",
+            "value": "gemini-3.8-flash-tts, gemini-3.8-live"
+          },
+          {
+            "label": "TTS languages",
+            "value": "130"
+          }
+        ],
+        "plans": "Paid API."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Build mode",
@@ -152,6 +327,135 @@
       "There is no free plan. You need API credit, and you pay with a card that works for international payments.",
       "A ChatGPT Plus subscription does not include API credit."
     ],
+    "models": [
+      {
+        "name": "GPT-6.2 Astra",
+        "maker": "OpenAI",
+        "kind": "text",
+        "description": "OpenAI's most capable API model.",
+        "howItWorks": [
+          "You choose the model by its ID in the console or in your code.",
+          "You send a prompt (and files or images if the model accepts them).",
+          "You pay per token: a token is roughly three-quarters of a word, counted for both what you send and what comes back."
+        ],
+        "goodFor": [
+          "The hardest tasks",
+          "Complex agents"
+        ],
+        "specs": [
+          {
+            "label": "Model ID",
+            "value": "gpt-6.2-astra"
+          },
+          {
+            "label": "Context",
+            "value": "1.05M tokens"
+          },
+          {
+            "label": "Max output",
+            "value": "128K tokens"
+          },
+          {
+            "label": "Price",
+            "value": "$8 input / $40 output per million tokens"
+          }
+        ],
+        "plans": "Pay as you go."
+      },
+      {
+        "name": "GPT-6.2 Sol",
+        "maker": "OpenAI",
+        "kind": "text",
+        "description": "OpenAI's go-to model for most work.",
+        "howItWorks": [
+          "You choose the model by its ID in the console or in your code.",
+          "You send a prompt (and files or images if the model accepts them).",
+          "You pay per token: a token is roughly three-quarters of a word, counted for both what you send and what comes back."
+        ],
+        "goodFor": [
+          "Most apps and agents"
+        ],
+        "specs": [
+          {
+            "label": "Model ID",
+            "value": "gpt-6.2-sol"
+          },
+          {
+            "label": "Price",
+            "value": "$2 input / $10 output per million tokens"
+          }
+        ],
+        "plans": "Pay as you go."
+      },
+      {
+        "name": "GPT-6.1 Terra and GPT-6 Luna",
+        "maker": "OpenAI",
+        "kind": "text",
+        "description": "Faster, cheaper models: Terra for speed, Luna for very low-cost, high-volume jobs.",
+        "howItWorks": [
+          "You choose the model by its ID in the console or in your code.",
+          "You send a prompt (and files or images if the model accepts them).",
+          "You pay per token: a token is roughly three-quarters of a word, counted for both what you send and what comes back."
+        ],
+        "goodFor": [
+          "High-volume tasks",
+          "Low-cost chatbots"
+        ],
+        "specs": [
+          {
+            "label": "Model IDs",
+            "value": "gpt-6.1-terra, gpt-6-luna"
+          },
+          {
+            "label": "Price",
+            "value": "Terra $1 / $5, Luna $0.10 / $0.50 per million tokens"
+          }
+        ],
+        "plans": "Pay as you go."
+      },
+      {
+        "name": "GPT Image 2.6 (Sunburst and Flare)",
+        "maker": "OpenAI",
+        "kind": "image",
+        "description": "OpenAI's image models: Sunburst for detailed work, Flare for fast iteration.",
+        "howItWorks": [
+          "Send a prompt or an image to edit.",
+          "The model returns the image."
+        ],
+        "goodFor": [
+          "Product images and graphics"
+        ],
+        "specs": [
+          {
+            "label": "Model IDs",
+            "value": "gpt-image-2.6-sunburst, gpt-image-2.6-flare"
+          }
+        ],
+        "plans": "Pay as you go."
+      },
+      {
+        "name": "Realtime and voice models",
+        "maker": "OpenAI",
+        "kind": "voice",
+        "description": "gpt-live-1.1 holds full two-way voice conversations; gpt-realtime-2.1 powers voice agents; gpt-transcribe turns speech into text.",
+        "howItWorks": [
+          "Stream audio to the model.",
+          "It replies with speech, or returns a transcript."
+        ],
+        "goodFor": [
+          "Voice assistants",
+          "Transcription"
+        ],
+        "specs": [
+          {
+            "label": "Model IDs",
+            "value": "gpt-live-1.1, gpt-realtime-2.1, gpt-transcribe"
+          }
+        ],
+        "plans": "Pay as you go."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "howItWorks": [
       "The OpenAI Playground is part of OpenAI's developer platform. You test prompts on OpenAI's models, change settings, and see the cost and code for each request.",
       "You can save prompts and reuse them in your app through the API."
@@ -238,6 +542,137 @@
       "No free plan. You need API credit, paid with a card that works for international payments.",
       "A Claude Pro subscription does not include API credit."
     ],
+    "models": [
+      {
+        "name": "Claude Fable 5.2",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "Anthropic's most capable model.",
+        "howItWorks": [
+          "You choose the model by its ID in the console or in your code.",
+          "You send a prompt (and files or images if the model accepts them).",
+          "You pay per token: a token is roughly three-quarters of a word, counted for both what you send and what comes back."
+        ],
+        "goodFor": [
+          "The hardest tasks and long agents"
+        ],
+        "specs": [
+          {
+            "label": "Model ID",
+            "value": "claude-fable-5-2"
+          },
+          {
+            "label": "Context",
+            "value": "1M tokens"
+          },
+          {
+            "label": "Max output",
+            "value": "128K tokens"
+          },
+          {
+            "label": "Price",
+            "value": "$8 input / $40 output per million tokens"
+          }
+        ],
+        "plans": "Pay as you go."
+      },
+      {
+        "name": "Claude Opus 5.5",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "Anthropic's main high-end model.",
+        "howItWorks": [
+          "You choose the model by its ID in the console or in your code.",
+          "You send a prompt (and files or images if the model accepts them).",
+          "You pay per token: a token is roughly three-quarters of a word, counted for both what you send and what comes back."
+        ],
+        "goodFor": [
+          "Complex coding and analysis"
+        ],
+        "specs": [
+          {
+            "label": "Model ID",
+            "value": "claude-opus-5-5"
+          },
+          {
+            "label": "Context",
+            "value": "1M tokens"
+          },
+          {
+            "label": "Max output",
+            "value": "128K tokens"
+          },
+          {
+            "label": "Price",
+            "value": "$4 input / $20 output per million tokens"
+          }
+        ],
+        "plans": "Pay as you go."
+      },
+      {
+        "name": "Claude Sonnet 5.5",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "A fast, capable model for most apps.",
+        "howItWorks": [
+          "You choose the model by its ID in the console or in your code.",
+          "You send a prompt (and files or images if the model accepts them).",
+          "You pay per token: a token is roughly three-quarters of a word, counted for both what you send and what comes back."
+        ],
+        "goodFor": [
+          "Most apps and agents"
+        ],
+        "specs": [
+          {
+            "label": "Model ID",
+            "value": "claude-sonnet-5-5"
+          },
+          {
+            "label": "Context",
+            "value": "1M tokens"
+          },
+          {
+            "label": "Max output",
+            "value": "128K tokens"
+          },
+          {
+            "label": "Price",
+            "value": "$2 input / $10 output per million tokens"
+          }
+        ],
+        "plans": "Pay as you go."
+      },
+      {
+        "name": "Claude Haiku 5.5",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "The fastest, cheapest Claude model.",
+        "howItWorks": [
+          "You choose the model by its ID in the console or in your code.",
+          "You send a prompt (and files or images if the model accepts them).",
+          "You pay per token: a token is roughly three-quarters of a word, counted for both what you send and what comes back."
+        ],
+        "goodFor": [
+          "High-volume, simple tasks"
+        ],
+        "specs": [
+          {
+            "label": "Model ID",
+            "value": "claude-haiku-5-5"
+          },
+          {
+            "label": "Context",
+            "value": "1M tokens"
+          },
+          {
+            "label": "Price",
+            "value": "From $0.10 input / $0.50 output per million tokens"
+          }
+        ],
+        "plans": "Pay as you go."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Claude Managed Agents",

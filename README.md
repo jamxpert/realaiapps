@@ -158,6 +158,8 @@ full guide, because the tool page shows it:
 | `tips` | 1 to 6 tips for better results |
 | `examplePrompt` | Optional: a prompt readers can copy and try |
 | `limitations` | 1 to 5 honest limits |
+| `models` | Optional, up to 10: the AI models the tool uses, each `{ "name", "maker", "kind", "description", "howItWorks": [1 to 5 steps], "goodFor": [1 to 5], "specs": [{ "label", "value" }] (optional, up to 6), "limits" (optional), "plans" }`. `kind` is one of `auto`, `text`, `coding`, `image`, `video`, `voice`, `music`, `avatar`. |
+| `modelsCheckedOn` | Date the model list was checked (`YYYY-MM-DD`). Required when `models` is filled in, and shown on the page. |
 | `agents` | Optional, up to 6: the tool's AI agents, each `{ "name", "description", "howItWorks": [2 to 6 steps], "plans", "example" (optional) }` |
 | `howItWorks` | Optional, 1 to 4 paragraphs: how the tool works behind the scenes |
 | `platforms` | Optional list: where it runs, like `"Web"`, `"iPhone"`, `"Windows"` |

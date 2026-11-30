@@ -58,6 +58,116 @@
       "The free plan has limits on uploads, images and deep research.",
       "Don't paste passwords, bank details or private documents you aren't allowed to share."
     ],
+    "models": [
+      {
+        "name": "GPT-6.2",
+        "maker": "OpenAI",
+        "kind": "text",
+        "description": "OpenAI's newest model in ChatGPT for paid plans. The default \"Latest\" option in the model picker uses it, and you can run it as Instant for quick replies or with Thinking for harder work.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "With Instant it replies at once. With Thinking it works through the problem first, and a slider sets how long it thinks (Medium, High or Extra High).",
+          "It can search the web, read files, write and run code, and create images in the same chat."
+        ],
+        "goodFor": [
+          "Everyday questions, writing and planning",
+          "Hard maths, coding and analysis with Thinking",
+          "Long documents and research"
+        ],
+        "specs": [
+          {
+            "label": "Modes",
+            "value": "Instant and Thinking"
+          },
+          {
+            "label": "Thinking levels",
+            "value": "Medium, High, Extra High (by plan)"
+          }
+        ],
+        "plans": "Plus and above. Plus gets the Medium and High thinking levels; Pro, Business and Enterprise also get Extra High."
+      },
+      {
+        "name": "GPT-6 Pro (GPT-6 Astra)",
+        "maker": "OpenAI",
+        "kind": "text",
+        "description": "The Pro option in ChatGPT, powered by GPT-6 Astra, OpenAI's most capable model. It thinks for longer than the normal models to get difficult answers right.",
+        "howItWorks": [
+          "You pick Pro in the model picker (shown as \"GPT-6 > Pro\" or \"6 Pro\").",
+          "The model spends much more time reasoning before it answers, checking its own work along the way.",
+          "Answers take longer, sometimes minutes, but are aimed at the hardest problems."
+        ],
+        "goodFor": [
+          "Very hard maths, science and coding problems",
+          "Long, careful research and analysis",
+          "Work where a mistake is costly"
+        ],
+        "specs": [],
+        "plans": "Pro, Business and Enterprise only. Not on Free, Go or Plus. On Pro it has a weekly limit.",
+        "limits": [
+          "Slow compared with normal chat",
+          "Weekly usage limit, after which ChatGPT switches to a lighter model"
+        ]
+      },
+      {
+        "name": "GPT-5.6 Sol",
+        "maker": "OpenAI",
+        "kind": "text",
+        "description": "An earlier flagship that is still in the model picker. OpenAI describes it for complex work across coding, research, science, computer use and design.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Complex, multi-step work",
+          "Coding and research",
+          "Keeping the older model you are used to"
+        ],
+        "specs": [],
+        "plans": "Plus and Pro. GPT-5.6 Sol Pro, its highest level, is on Pro only."
+      },
+      {
+        "name": "Luna (Free and Go model)",
+        "maker": "OpenAI",
+        "kind": "text",
+        "description": "The efficient model behind ChatGPT's Free and Go plans. OpenAI's pages name it GPT-6 Luna and GPT-5.6 Luna. A Think option gives it more time for harder questions.",
+        "howItWorks": [
+          "You send a message and the model reads the conversation so far.",
+          "It answers straight away, without a long thinking step, so replies come back in a second or two.",
+          "Press Think when a question is hard, and it reasons first before answering."
+        ],
+        "goodFor": [
+          "Everyday questions and chat",
+          "Short writing, translation and summaries",
+          "Using ChatGPT for free"
+        ],
+        "specs": [],
+        "plans": "Free and Go (also available on paid plans). Free and Go do not get the Medium, High, Extra High or Pro levels.",
+        "limits": [
+          "Less capable than GPT-6.2 on hard tasks",
+          "Free usage has limits"
+        ]
+      },
+      {
+        "name": "ChatGPT image generation",
+        "maker": "OpenAI",
+        "kind": "image",
+        "description": "ChatGPT can create and edit images from a text description, right inside the chat. OpenAI does not name the image model on its ChatGPT pricing page.",
+        "howItWorks": [
+          "Describe the image you want, or upload a photo and say what to change.",
+          "The model draws the image and shows it in the chat.",
+          "Ask for changes in plain words (\"make the sky darker\") and it edits the same picture."
+        ],
+        "goodFor": [
+          "Posters, thumbnails and social posts",
+          "Editing your own photos",
+          "Pictures with readable text"
+        ],
+        "specs": [],
+        "plans": "Free (limited), Go, Plus and Pro. \"Image generation with Thinking\" is on Plus and Pro."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "ChatGPT Work",
@@ -203,6 +313,138 @@
       "Like all chatbots it can make mistakes, so check important facts.",
       "Features arrive in different countries at different times."
     ],
+    "models": [
+      {
+        "name": "Auto",
+        "maker": "Google",
+        "kind": "auto",
+        "description": "The default setting in the Gemini app. For each message Gemini picks Hydrogen or a lighter, faster model, plus a thinking level, so simple questions use less of your limit.",
+        "howItWorks": [
+          "You type a message without choosing a model.",
+          "Gemini judges how hard the request is.",
+          "It sends easy requests to a fast model and harder ones to Hydrogen with more thinking."
+        ],
+        "goodFor": [
+          "Everyday use when you don't want to choose",
+          "Saving your usage limit"
+        ],
+        "specs": [],
+        "plans": "All plans, including Free."
+      },
+      {
+        "name": "Gemini 4 Hydrogen",
+        "maker": "Google",
+        "kind": "text",
+        "description": "Google's fast, capable model for normal chat and tasks. It is the model free users get, and it works across text, images, files and voice.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Everyday questions and writing",
+          "Summaries of files, photos and YouTube videos",
+          "Quick coding help"
+        ],
+        "specs": [
+          {
+            "label": "Context in the app",
+            "value": "32k tokens (Free), 128k (Plus), 1M (Pro and Ultra)"
+          },
+          {
+            "label": "Thinking levels",
+            "value": "Low, Medium, High"
+          }
+        ],
+        "plans": "All plans. Free and Google AI Plus use it for chats and tasks."
+      },
+      {
+        "name": "Gemini 4 Neon",
+        "maker": "Google",
+        "kind": "text",
+        "description": "A frontier-level model for deeper analysis and complex workflows. It thinks more than Hydrogen and handles long, detailed jobs better.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Long reports and research",
+          "Analysing big documents and spreadsheets",
+          "Multi-step tasks"
+        ],
+        "specs": [
+          {
+            "label": "Context in the app",
+            "value": "Up to 1M tokens (Pro and Ultra)"
+          }
+        ],
+        "plans": "Google AI Pro and Ultra."
+      },
+      {
+        "name": "Gemini 4 Carbon",
+        "maker": "Google",
+        "kind": "text",
+        "description": "Google's strongest model, built for advanced coding and the hardest long problems. Google announced it in October 2026 and made it available in November 2026.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Advanced coding",
+          "The hardest maths and science questions",
+          "Long tasks that need careful planning"
+        ],
+        "specs": [
+          {
+            "label": "Context in the app",
+            "value": "Up to 1M tokens"
+          }
+        ],
+        "plans": "Google AI Ultra only in the Gemini app.",
+        "limits": [
+          "Ultra is Google's most expensive plan"
+        ]
+      },
+      {
+        "name": "Nano Banana 2 and Nano Banana Pro",
+        "maker": "Google",
+        "kind": "image",
+        "description": "Google's image models in Gemini. Nano Banana 2 creates and edits images; Nano Banana Pro gives higher-quality results and can redo images.",
+        "howItWorks": [
+          "Describe an image, or upload a photo and say what to change.",
+          "The model creates the picture, keeping faces and details when you edit.",
+          "Ask for more changes in the same chat."
+        ],
+        "goodFor": [
+          "Editing photos with words",
+          "Posters, thumbnails and product shots",
+          "Keeping the same person across images"
+        ],
+        "specs": [],
+        "plans": "Nano Banana 2 on all plans. Nano Banana Pro needs a paid plan in Gemini (Free gets limited Pro use in Google Flow)."
+      },
+      {
+        "name": "Veo 3.1",
+        "maker": "Google",
+        "kind": "video",
+        "description": "Google's video model in Gemini. It makes short video clips with sound from a text description or an image.",
+        "howItWorks": [
+          "Describe the scene, or upload a starting image.",
+          "Veo generates a short clip with matching audio.",
+          "Download it or make a new version with a changed prompt."
+        ],
+        "goodFor": [
+          "Short social videos",
+          "Bringing a photo to life",
+          "Testing video ideas"
+        ],
+        "specs": [],
+        "plans": "Google AI Ultra includes Veo 3.1. Google AI Pro gets a limited trial of Veo 3.1 Lite. Free does not include video generation."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Gemini Tasks",
@@ -347,6 +589,45 @@
       "Copilot inside Word and Excel needs a paid Microsoft 365 plan.",
       "Answers can be wrong. Open the source links for anything important."
     ],
+    "models": [
+      {
+        "name": "Smart mode",
+        "maker": "OpenAI models, run by Microsoft",
+        "kind": "auto",
+        "description": "Copilot's default mode. Microsoft says it is powered by OpenAI's GPT-5 family, and it decides by itself whether a question needs a quick answer or deeper reasoning.",
+        "howItWorks": [
+          "You type or speak a question.",
+          "Smart mode works out how hard it is.",
+          "It answers fast for simple questions and thinks longer for harder ones."
+        ],
+        "goodFor": [
+          "Everyday questions",
+          "Writing help and summaries",
+          "Not having to pick a mode"
+        ],
+        "specs": [],
+        "plans": "All Copilot users, including free."
+      },
+      {
+        "name": "Think Deeper",
+        "maker": "OpenAI models, run by Microsoft",
+        "kind": "text",
+        "description": "A mode that uses OpenAI's reasoning models and takes extra time to give a more thoughtful answer.",
+        "howItWorks": [
+          "Pick Think Deeper before you send the question.",
+          "Copilot reasons through the problem first.",
+          "It replies with a more careful, step-by-step answer."
+        ],
+        "goodFor": [
+          "Comparing options",
+          "Maths and logic",
+          "Planning"
+        ],
+        "specs": [],
+        "plans": "Copilot app, with usage limits that vary by plan."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Agent Mode in Word, Excel and PowerPoint",
@@ -481,6 +762,71 @@
       "Answers on some political topics are restricted.",
       "It can be busy and slow at peak times."
     ],
+    "models": [
+      {
+        "name": "DeepSeek-V4-Pro",
+        "maker": "DeepSeek",
+        "kind": "text",
+        "description": "DeepSeek's most capable model. It became generally available in the app, on the web and in the API in August 2026. Its weights are open under the MIT licence.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "You can set how hard it thinks: low, high or max."
+        ],
+        "goodFor": [
+          "Maths, logic and coding",
+          "Long documents",
+          "Free, high-quality reasoning"
+        ],
+        "specs": [
+          {
+            "label": "Context window",
+            "value": "1M tokens"
+          },
+          {
+            "label": "Max output",
+            "value": "384K tokens"
+          },
+          {
+            "label": "Images",
+            "value": "No image input"
+          }
+        ],
+        "plans": "Free in the DeepSeek app and website."
+      },
+      {
+        "name": "DeepSeek-V4.1-Flash",
+        "maker": "DeepSeek",
+        "kind": "text",
+        "description": "A faster model that also understands images. DeepSeek updated the app and web model to the V4.1-Flash-1017 version in October 2026.",
+        "howItWorks": [
+          "You send a message or an image.",
+          "It can answer at once or switch on thinking for harder questions.",
+          "It replies quickly and can search the web and read files."
+        ],
+        "goodFor": [
+          "Quick everyday answers",
+          "Questions about photos and screenshots",
+          "Fast replies"
+        ],
+        "specs": [
+          {
+            "label": "Context window",
+            "value": "1M tokens"
+          },
+          {
+            "label": "Max output",
+            "value": "384K tokens"
+          },
+          {
+            "label": "Images",
+            "value": "Yes"
+          }
+        ],
+        "plans": "Free in the DeepSeek app and website."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "howItWorks": [
       "DeepSeek is made by a Chinese AI company of the same name. Its models are open-weight: anyone can download them and run them on their own computers or servers.",
       "Its \"DeepThink\" mode is a reasoning model. Before it answers, it works through the problem step by step, which helps with maths, logic and code. You can read its thinking.",
@@ -571,6 +917,104 @@
       "Answers based on X posts can repeat rumours or one-sided opinions.",
       "Plans and limits changed in late 2026, so check what the free plan includes."
     ],
+    "models": [
+      {
+        "name": "Auto",
+        "maker": "xAI",
+        "kind": "auto",
+        "description": "Grok's default setting. It picks the right model for each question.",
+        "howItWorks": [
+          "You send a message without choosing a mode.",
+          "Grok judges the request and routes it to a fast or a stronger model."
+        ],
+        "goodFor": [
+          "Everyday use"
+        ],
+        "specs": [],
+        "plans": "All plans."
+      },
+      {
+        "name": "Fast",
+        "maker": "xAI",
+        "kind": "text",
+        "description": "A mode that puts speed first, for quick answers.",
+        "howItWorks": [
+          "You send a message and the model reads the conversation so far.",
+          "It answers straight away, without a long thinking step, so replies come back in a second or two."
+        ],
+        "goodFor": [
+          "Quick facts and short replies",
+          "Fast chat"
+        ],
+        "specs": [],
+        "plans": "All plans."
+      },
+      {
+        "name": "Expert (Grok 4.7)",
+        "maker": "xAI",
+        "kind": "text",
+        "description": "A mode for deeper analysis that uses xAI's top model. xAI's developer docs call Grok 4.7 its most capable model, and reports from the app say Expert runs on it.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Hard questions and analysis",
+          "Coding",
+          "Research with live X and web results"
+        ],
+        "specs": [
+          {
+            "label": "Context window (API)",
+            "value": "500K tokens"
+          },
+          {
+            "label": "Knowledge cutoff (API)",
+            "value": "May 2026"
+          }
+        ],
+        "plans": "Limits depend on your plan; SuperGrok gets much more."
+      },
+      {
+        "name": "Heavy",
+        "maker": "xAI",
+        "kind": "text",
+        "description": "Grok's most powerful mode. It works on a problem with several AI agents in parallel and compares their answers.",
+        "howItWorks": [
+          "You pick Heavy and send a hard question.",
+          "Several agents work on it at the same time.",
+          "Grok combines their work into one answer."
+        ],
+        "goodFor": [
+          "The hardest problems",
+          "Deep research"
+        ],
+        "specs": [],
+        "plans": "SuperGrok Heavy only.",
+        "limits": [
+          "Slow and on the most expensive plan"
+        ]
+      },
+      {
+        "name": "Grok Imagine",
+        "maker": "xAI",
+        "kind": "video",
+        "description": "xAI's image and video model. It turns text or a picture into images and short videos.",
+        "howItWorks": [
+          "Describe a scene or upload an image.",
+          "Grok Imagine creates the image or video.",
+          "Change the prompt to make new versions."
+        ],
+        "goodFor": [
+          "Fun images and short clips",
+          "Animating a photo"
+        ],
+        "specs": [],
+        "plans": "In the Grok app; how much you can make depends on your plan."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "DeepSearch",
@@ -686,6 +1130,79 @@
       "The free plan has a daily message limit, and Mistral doesn't say the exact number.",
       "Fewer extra features and integrations than ChatGPT."
     ],
+    "models": [
+      {
+        "name": "Mistral Medium 3.5",
+        "maker": "Mistral AI",
+        "kind": "text",
+        "description": "Mistral's current Medium model. Mistral says it powers the remote agents in Mistral Vibe, which handle long tasks in Work mode.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Long tasks in Work mode",
+          "Writing and research",
+          "Everyday chat"
+        ],
+        "specs": [],
+        "plans": "Mistral does not list which plan uses which model. Paid plans get higher limits."
+      },
+      {
+        "name": "Mistral Large 4",
+        "maker": "Mistral AI",
+        "kind": "text",
+        "description": "Mistral's biggest model, released in October 2026 with open weights. It combines normal answers, reasoning and agent work in one model, and understands images.",
+        "howItWorks": [
+          "You send a message, files or images, and the model reads the whole conversation so far.",
+          "For a harder question it first thinks through the problem in hidden steps before it answers.",
+          "It writes the answer word by word, and can search the web or run tools when the question needs it."
+        ],
+        "goodFor": [
+          "Hard reasoning and coding",
+          "Image understanding",
+          "Running the model yourself (open weights)"
+        ],
+        "specs": [],
+        "plans": "Available through Mistral's platform; Mistral does not say exactly where it is used in Vibe."
+      },
+      {
+        "name": "Devstral 2",
+        "maker": "Mistral AI",
+        "kind": "coding",
+        "description": "Mistral's coding agent model. It launched with the Mistral Vibe command-line tool in December 2025.",
+        "howItWorks": [
+          "You describe a coding task in your project.",
+          "It reads the code, plans the changes and edits files.",
+          "It runs commands and tests to check its work."
+        ],
+        "goodFor": [
+          "Coding in Vibe's Code mode",
+          "Fixing bugs across many files"
+        ],
+        "specs": [],
+        "plans": "Through Mistral Vibe and Mistral's API."
+      },
+      {
+        "name": "Voxtral 3",
+        "maker": "Mistral AI",
+        "kind": "voice",
+        "description": "Mistral's speech models, released in October 2026. They turn speech into text in 40 to 50+ languages and also read text aloud.",
+        "howItWorks": [
+          "You speak or upload audio.",
+          "Voxtral writes down what was said.",
+          "Text-to-speech versions read answers aloud."
+        ],
+        "goodFor": [
+          "Voice input",
+          "Transcribing recordings"
+        ],
+        "specs": [],
+        "plans": "Through Mistral's apps and API."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "agents": [
       {
         "name": "Work mode",
@@ -802,6 +1319,49 @@
       "Features differ by country.",
       "Paid plans are only being tested in a few countries."
     ],
+    "models": [
+      {
+        "name": "Muse Spark",
+        "maker": "Meta",
+        "kind": "text",
+        "description": "Meta's current model family (it replaced Llama as the brand). Meta says Meta AI is now \"smarter and more capable with Muse Spark\", with Instant for fast answers and Thinking for complex questions.",
+        "howItWorks": [
+          "You chat in the Meta AI app, WhatsApp, Instagram, Messenger or on Meta glasses.",
+          "Instant answers straight away; Thinking reasons first for harder questions.",
+          "It can search the web for current information."
+        ],
+        "goodFor": [
+          "Quick answers inside apps you already use",
+          "Planning and writing help",
+          "Questions about what you see (on glasses)"
+        ],
+        "specs": [
+          {
+            "label": "Modes",
+            "value": "Instant and Thinking"
+          }
+        ],
+        "plans": "Free."
+      },
+      {
+        "name": "Muse Image",
+        "maker": "Meta",
+        "kind": "image",
+        "description": "Meta's new image model, used for image creation in Meta AI.",
+        "howItWorks": [
+          "Ask Meta AI to imagine a picture.",
+          "Muse Image creates it in the chat.",
+          "Ask for changes to get new versions."
+        ],
+        "goodFor": [
+          "Fun images to share",
+          "Stickers and quick visuals"
+        ],
+        "specs": [],
+        "plans": "Free."
+      }
+    ],
+    "modelsCheckedOn": "2026-11-30",
     "howItWorks": [
       "Meta AI runs on Meta's own AI models. It's built into Meta's apps so you can use it without switching apps.",
       "Free use has limits that Meta doesn't publish. In a few test countries, paid Meta One plans raise the limits for images, video and thinking mode."

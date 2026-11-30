@@ -57,6 +57,19 @@ export const categoryLabels = Object.fromEntries(
   categories.map((c) => [c, categoryInfo[c].label]),
 ) as Record<Category, string>;
 
+export const modelKinds = ["auto", "text", "coding", "image", "video", "voice", "music", "avatar"] as const;
+
+export const modelKindLabels: Record<(typeof modelKinds)[number], string> = {
+  auto: "Picks a model for you",
+  text: "Chat, writing and reasoning",
+  coding: "Coding",
+  image: "Images",
+  video: "Video",
+  voice: "Voice and speech",
+  music: "Music and sound",
+  avatar: "AI avatars",
+};
+
 export const urduSupportLabels: Record<Tool["urduSupport"], string> = {
   yes: "Yes",
   partial: "Partly",

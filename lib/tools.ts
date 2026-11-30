@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import { type Category, categories, categoryInfo, sortTools } from "./tool-utils";
+import { type Category, categories, categoryInfo, modelKinds, sortTools } from "./tool-utils";
 
 // Every category has its own file: data/tools/<category>.json, holding a list of tools.
 // The file name sets the tool's category, so tools don't repeat it.
@@ -27,6 +27,25 @@ const agentSchema = z.strictObject({
   example: text.optional(),
 });
 
+// An AI model the tool uses: the "brain" that writes, draws, speaks or codes.
+const modelSchema = z.strictObject({
+  name: text.max(80),
+  /** The company that made the model, for example "OpenAI" or "Google". */
+  maker: text.max(60),
+  kind: z.enum(modelKinds),
+  description: text,
+  howItWorks: list(1, 5),
+  goodFor: list(1, 5),
+  /** Short facts such as context window, output length or speed. */
+  specs: z
+    .array(z.strictObject({ label: text.max(40), value: text.max(160) }))
+    .max(6, "Use at most 6 specs")
+    .default([]),
+  limits: list(1, 4).optional(),
+  /** Which plans include it. */
+  plans: text.max(200),
+});
+
 // strictObject: a misspelled key (for example "freeplan") fails the build
 // instead of being silently ignored.
 const toolSchema = z
@@ -49,6 +68,9 @@ const toolSchema = z
     examplePrompt: text.optional(),
     limitations: list(1, 5),
     // More detail. All optional: a section is shown only when it has content.
+    models: z.array(modelSchema).max(10, "Use at most 10 models").default([]),
+    /** When the model list was last checked. Required when there are models. */
+    modelsCheckedOn: isoDate.optional(),
     agents: z.array(agentSchema).max(6, "Use at most 6 agents").default([]),
     howItWorks: list(1, 4).optional(),
     platforms: list(1, 10).optional(),
@@ -76,6 +98,14 @@ const toolSchema = z
   .refine((tool) => !tool.sponsored || tool.sponsoredUntil !== undefined, {
     message: "A sponsored tool needs a sponsoredUntil date (YYYY-MM-DD)",
     path: ["sponsoredUntil"],
+  })
+  .refine((tool) => tool.models.length === 0 || tool.modelsCheckedOn !== undefined, {
+    message: "A tool with models needs a modelsCheckedOn date (YYYY-MM-DD)",
+    path: ["modelsCheckedOn"],
+  })
+  .refine((tool) => new Set(tool.models.map((m) => m.name)).size === tool.models.length, {
+    message: "Two models have the same name",
+    path: ["models"],
   });
 
 export type Tool = z.output<typeof toolSchema> & {

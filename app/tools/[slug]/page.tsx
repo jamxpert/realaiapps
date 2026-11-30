@@ -15,6 +15,7 @@ import {
   categoryInfo,
   categoryLabels,
   internationalCardLabel,
+  modelKindLabels,
   toolLink,
   urduSupportLabels,
 } from "@/lib/tool-utils";
@@ -108,6 +109,7 @@ export default async function ToolPage({ params }: Props) {
   const contents: [string, string, boolean][] = [
     ["about", `What is ${tool.name}?`, true],
     ["how-it-works", "How it works", tool.howItWorks !== undefined],
+    ["models", "AI models", tool.models.length > 0],
     ["uses", "What you can use it for", true],
     ["agents", "AI agents", tool.agents.length > 0],
     ["how-to", "How to use it", true],
@@ -191,6 +193,61 @@ export default async function ToolPage({ params }: Props) {
               {paragraph}
             </p>
           ))}
+        </Section>
+      )}
+
+      {tool.models.length > 0 && (
+        <Section id="models" title={`AI models in ${tool.name}`}>
+          <p className="mt-4">
+            A <strong>model</strong> is the AI &quot;brain&quot; behind a tool. It was trained on huge amounts of
+            text, images, audio or video, and it is what actually writes, draws, speaks or codes when you send a
+            request. {tool.name} uses {tool.models.length === 1 ? "this model" : `these ${tool.models.length} models`}:
+          </p>
+          <p className="mt-3 text-sm text-muted">
+            Checked on <time dateTime={tool.modelsCheckedOn}>{formatDate(tool.modelsCheckedOn ?? "")}</time>. AI
+            companies rename and replace models often, so the list in the app may be newer.
+          </p>
+          <div className="mt-6 space-y-5">
+            {tool.models.map((model) => (
+              <article key={model.name} className="rounded-2xl border border-line p-5">
+                <h3 className="text-xl font-bold">{model.name}</h3>
+                <p className="mt-1 text-sm text-muted">
+                  By {model.maker} · {modelKindLabels[model.kind]}
+                </p>
+                <p className="mt-3">{model.description}</p>
+                {model.specs.length > 0 && (
+                  <dl className="mt-4 grid gap-x-6 gap-y-2 rounded-xl bg-surface p-3 text-sm sm:grid-cols-2">
+                    {model.specs.map((spec) => (
+                      <div key={spec.label}>
+                        <dt className="font-semibold">{spec.label}</dt>
+                        <dd className="text-muted">{spec.value}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                )}
+                <p className="mt-4 font-semibold">How it works</p>
+                <ol className="mt-2 list-decimal space-y-1.5 pl-5 marker:font-semibold marker:text-accent">
+                  {model.howItWorks.map((step) => (
+                    <li key={step} className="pl-1">
+                      {step}
+                    </li>
+                  ))}
+                </ol>
+                <p className="mt-4 font-semibold">Good for</p>
+                <BulletList items={model.goodFor} />
+                {model.limits && (
+                  <>
+                    <p className="mt-4 font-semibold">Keep in mind</p>
+                    <BulletList items={model.limits} />
+                  </>
+                )}
+                <p className="mt-4 text-sm text-muted">
+                  <span className="font-semibold text-fg">Available on: </span>
+                  {model.plans}
+                </p>
+              </article>
+            ))}
+          </div>
         </Section>
       )}
 
