@@ -55,6 +55,76 @@
       "Some effects and AI tools need CapCut Pro.",
       "Read the terms: CapCut's licence on uploaded content has worried some creators."
     ],
+    "models": [
+      {
+        "name": "Dreamina Seedance 2.0 and 2.5",
+        "maker": "ByteDance",
+        "kind": "video",
+        "description": "ByteDance's video models (CapCut is made by ByteDance). They turn text or images into video clips. A smaller Seedance 2.0 Mini is also offered.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake."
+        ],
+        "goodFor": [
+          "Short clips for Reels and TikTok",
+          "Animating photos"
+        ],
+        "specs": [],
+        "plans": "Free to try with limits; more with Pro."
+      },
+      {
+        "name": "Sora 2 and Veo 3.1",
+        "maker": "OpenAI and Google",
+        "kind": "video",
+        "description": "CapCut also offers outside video models: OpenAI's Sora 2 and Google's Veo 3.1 (and Veo 3 Fast).",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake."
+        ],
+        "goodFor": [
+          "Trying different video styles in one app"
+        ],
+        "specs": [],
+        "plans": "Uses CapCut credits; more with Pro."
+      },
+      {
+        "name": "Seedream 5.0 and 5.5",
+        "maker": "ByteDance",
+        "kind": "image",
+        "description": "ByteDance's image models in CapCut, including Seedream 5.0 Pro.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model shapes random noise, step by step, into an image that matches your words.",
+          "You pick a result and edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Thumbnails and posters",
+          "Images for videos"
+        ],
+        "specs": [],
+        "plans": "Free to try with limits; more with Pro."
+      },
+      {
+        "name": "GPT Image 2 and Nano Banana Pro",
+        "maker": "OpenAI and Google",
+        "kind": "image",
+        "description": "Outside image models also available in CapCut.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model shapes random noise, step by step, into an image that matches your words.",
+          "You pick a result and edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Images with readable text",
+          "Photo edits"
+        ],
+        "specs": [],
+        "plans": "Uses CapCut credits; more with Pro."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "CapCut is a video editor made by ByteDance, the company behind TikTok. Its AI tools add captions automatically, remove backgrounds, clean up sound and suggest edits.",
       "Templates let you make trending-style videos by just adding your clips."
@@ -142,6 +212,66 @@
       "Transcription works best for English and some other major languages.",
       "The free plan has a small amount of media time per month."
     ],
+    "models": [
+      {
+        "name": "Underlord: Auto",
+        "maker": "Descript",
+        "kind": "auto",
+        "description": "Underlord is Descript's AI co-editor (still in beta). It edits video, adds captions, translates and reformats clips. On Auto it picks the model for you.",
+        "howItWorks": [
+          "Ask Underlord for an edit in plain words (\"remove the ums and add captions\").",
+          "It plans the steps and runs Descript's editing tools.",
+          "You review the changes in your project."
+        ],
+        "goodFor": [
+          "Editing without learning every tool"
+        ],
+        "specs": [],
+        "plans": "All plans, using AI credits."
+      },
+      {
+        "name": "Underlord: GPT, Claude and Gemini models",
+        "maker": "OpenAI, Anthropic, Google, xAI",
+        "kind": "text",
+        "description": "You can choose the model Underlord thinks with: GPT 6 Luna, GPT 6.1 Sol, Claude Sonnet 5.5, Claude Opus 5.5 and Gemini 4 Argon, plus more under \"More models\" (for example Claude Fable 5.1, GPT 6 Astra and Grok 4.5).",
+        "howItWorks": [
+          "Open the model picker in Underlord.",
+          "Choose a model.",
+          "Underlord uses it to plan and carry out your edits; each tool it runs also uses credits."
+        ],
+        "goodFor": [
+          "Harder edits that need a stronger model"
+        ],
+        "specs": [],
+        "plans": "Premium models need a paid plan.",
+        "limits": [
+          "Credits are charged for the thinking and for each tool Underlord runs"
+        ]
+      },
+      {
+        "name": "AI voices (ElevenLabs)",
+        "maker": "ElevenLabs",
+        "kind": "voice",
+        "description": "Descript's stock voices and voice clones are powered by ElevenLabs. You can pick Multilingual v2, ElevenLabs v3 or ElevenLabs v4.",
+        "howItWorks": [
+          "You send text and choose a voice.",
+          "The model works out rhythm, stress and emotion for each sentence.",
+          "It returns the audio, often streaming it as it is made."
+        ],
+        "goodFor": [
+          "Fixing a word without re-recording",
+          "Voice-overs"
+        ],
+        "specs": [
+          {
+            "label": "Languages",
+            "value": "About 20"
+          }
+        ],
+        "plans": "Paid plans for voice clones; about 20 languages."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Underlord",
@@ -242,6 +372,41 @@
       "Free clips have a watermark and expire after a few days.",
       "Works best with talking videos, not music or gameplay."
     ],
+    "models": [
+      {
+        "name": "ClipAnything",
+        "maker": "OpusClip",
+        "kind": "video",
+        "description": "OpusClip's newest clipping model. It watches any kind of long video (vlogs, gaming, sports, interviews) and picks the best moments as short clips.",
+        "howItWorks": [
+          "Upload a long video or paste a link.",
+          "ClipAnything finds the strongest moments.",
+          "It cuts them into short clips with captions, ready to edit or post."
+        ],
+        "goodFor": [
+          "Turning podcasts and streams into Shorts"
+        ],
+        "specs": [],
+        "plans": "Free (60 credits a month, with watermark) and paid plans."
+      },
+      {
+        "name": "ReframeAnything",
+        "maker": "OpusClip",
+        "kind": "video",
+        "description": "Resizes video for any platform, using AI object tracking to keep the speaker or action in the frame.",
+        "howItWorks": [
+          "Pick a clip and a new size (for example 9:16).",
+          "The model tracks the main subject.",
+          "It reframes the video around it."
+        ],
+        "goodFor": [
+          "Making vertical videos from wide ones"
+        ],
+        "specs": [],
+        "plans": "Free and paid plans."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "OpusClip clipping agent",
@@ -490,6 +655,90 @@
       "AI-made clips use a lot of credits, so heavy use needs a costly plan.",
       "Stock footage can look generic."
     ],
+    "models": [
+      {
+        "name": "Agent Two (Lite, Pro, Ultra)",
+        "maker": "invideo",
+        "kind": "auto",
+        "description": "invideo's agent that turns your idea into a full video. It writes the script, picks or generates footage, adds voice and edits it on a timeline.",
+        "howItWorks": [
+          "Describe the video you want.",
+          "The agent plans scenes and chooses models for footage, voice and music.",
+          "You edit the result in the timeline editor."
+        ],
+        "goodFor": [
+          "Full videos from one prompt",
+          "Faceless channel videos"
+        ],
+        "specs": [],
+        "plans": "Basic gets Agent Two Lite only. Pro and Ultra get Lite, Pro and Ultra."
+      },
+      {
+        "name": "Seedance 2.5 and 2.0",
+        "maker": "ByteDance",
+        "kind": "video",
+        "description": "invideo's main generated-video models. Seedance 2.5 makes 1080p clips, Seedance 2.0 up to 4K.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake."
+        ],
+        "goodFor": [
+          "Realistic generated scenes"
+        ],
+        "specs": [],
+        "plans": "Basic gets Seedance 2.0 Fast and Mini only. Pro gets Seedance 2.5 (1080p) and 2.0 (4K). Ultra gets both at 4K."
+      },
+      {
+        "name": "Other video models",
+        "maker": "Google, Kuaishou, MiniMax, Alibaba, PixVerse",
+        "kind": "video",
+        "description": "invideo also offers Google Veo 3.1, Gemini Omni Flash, Kling 4.0, MiniMax H3, Wan 3.0 and PixVerse.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake."
+        ],
+        "goodFor": [
+          "Picking the best model for each shot"
+        ],
+        "specs": [],
+        "plans": "Paid plans; invideo says all models are charged at their original API price in credits."
+      },
+      {
+        "name": "Image models",
+        "maker": "OpenAI, Google, ByteDance, Ideogram and others",
+        "kind": "image",
+        "description": "GPT Image 2.5, Nano Banana Pro, Seedream, Ideogram, Flux 2 and Qwen, for images and starting frames.",
+        "howItWorks": [
+          "You write a prompt describing the picture, and can add reference images.",
+          "The model shapes random noise, step by step, into an image that matches your words.",
+          "You pick a result and edit, upscale or make variations."
+        ],
+        "goodFor": [
+          "Thumbnails and scene images"
+        ],
+        "specs": [],
+        "plans": "Paid plans, using credits."
+      },
+      {
+        "name": "Voice and music models",
+        "maker": "ElevenLabs, MiniMax, Google",
+        "kind": "voice",
+        "description": "Voice-overs from ElevenLabs, and music from ElevenLabs Music, MiniMax Music and Google Lyria.",
+        "howItWorks": [
+          "You send text and choose a voice.",
+          "The model works out rhythm, stress and emotion for each sentence.",
+          "It returns the audio, often streaming it as it is made."
+        ],
+        "goodFor": [
+          "Voice-overs and background music"
+        ],
+        "specs": [],
+        "plans": "Paid plans, using credits."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "invideo AI agent",
@@ -526,14 +775,13 @@
     ],
     "freePlan": true,
     "freePlanDetails": "10 minutes of video generation and 4 exports per week, with a watermark.",
-    "cheapestPaidPlan": "Plus — about $20/month",
+    "cheapestPaidPlan": "Basic — $9/seat/month (190 credits)",
     "otherPlans": [
-      "Max — about $100/month",
-      "Generative — about $200/month",
-      "Cheaper per month if you pay yearly"
+      "Pro — $30/seat/month (1,000 credits)",
+      "Ultra — $80/seat/month or $72 billed yearly (3,000 credits)"
     ],
-    "pricingNote": "US prices. Each plan gives a set number of credits per month, and AI-generated clips use more credits than stock footage.",
-    "priceCheckedOn": "2026-11-29",
+    "pricingNote": "US prices, billed monthly unless noted. Generated video and images use credits at each model's API price.",
+    "priceCheckedOn": "2026-12-01",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
   },

@@ -747,6 +747,70 @@
       "Agent work uses credits, and big projects can cost more than the plan price.",
       "You still need to check security before real users sign up."
     ],
+    "models": [
+      {
+        "name": "Free Mode (automatic)",
+        "maker": "Replit",
+        "kind": "auto",
+        "description": "Replit Agent's free mode uses intelligent model routing: Replit picks the model for each task, and you can't choose one yourself.",
+        "howItWorks": [
+          "You leave the model on Auto (or the default setting).",
+          "The tool looks at the job and sends it to a model that fits it."
+        ],
+        "goodFor": [
+          "Building and fixing apps without spending credits"
+        ],
+        "specs": [],
+        "plans": "Core and Pro (allowance refreshes every five hours). Older Starter plans keep a limited allowance."
+      },
+      {
+        "name": "Power Mode",
+        "maker": "Replit (models from Anthropic, OpenAI and Kimi)",
+        "kind": "coding",
+        "description": "A balance of speed and capability for most work. You can leave it on Auto or pick a model yourself and set its effort.",
+        "howItWorks": [
+          "You describe what you want in plain words.",
+          "The model plans the change and writes the code.",
+          "The agent runs the app, reads errors and fixes them until it works."
+        ],
+        "goodFor": [
+          "Most app building"
+        ],
+        "specs": [
+          {
+            "label": "Effort",
+            "value": "Low up to Max, per model"
+          }
+        ],
+        "plans": "Core and Pro, using monthly credits."
+      },
+      {
+        "name": "Max Mode",
+        "maker": "Replit (models from Anthropic, OpenAI and Kimi)",
+        "kind": "coding",
+        "description": "Replit's most capable option for complex, ambitious work. Replit's docs show GPT-5.6 Sol as one model you can choose here.",
+        "howItWorks": [
+          "You describe what you want in plain words.",
+          "The model plans the change and writes the code.",
+          "The agent runs the app, reads errors and fixes them until it works."
+        ],
+        "goodFor": [
+          "Big features",
+          "Hard bugs"
+        ],
+        "specs": [
+          {
+            "label": "Effort",
+            "value": "Low up to Max, per model"
+          }
+        ],
+        "plans": "Core and Pro, using monthly credits.",
+        "limits": [
+          "Uses credits faster than Power Mode"
+        ]
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Replit Agent",
@@ -1013,6 +1077,74 @@
       "The free plan has small monthly credits and a daily message limit.",
       "Best with Next.js and React. Other frameworks need more work."
     ],
+    "models": [
+      {
+        "name": "v0 Mini",
+        "maker": "Vercel",
+        "kind": "coding",
+        "description": "Vercel describes it as lightning-fast with near-frontier intelligence.",
+        "howItWorks": [
+          "You describe what you want in plain words.",
+          "The model plans the change and writes the code.",
+          "The agent runs the app, reads errors and fixes them until it works."
+        ],
+        "goodFor": [
+          "Quick changes",
+          "Saving credits"
+        ],
+        "specs": [
+          {
+            "label": "Price",
+            "value": "$0.10 input / $0.50 output per million tokens"
+          }
+        ],
+        "plans": "Paid plans (\"access to all models\"), billed from your credits."
+      },
+      {
+        "name": "v0 Pro",
+        "maker": "Vercel",
+        "kind": "coding",
+        "description": "A balance of speed and intelligence.",
+        "howItWorks": [
+          "You describe what you want in plain words.",
+          "The model plans the change and writes the code.",
+          "The agent runs the app, reads errors and fixes them until it works."
+        ],
+        "goodFor": [
+          "Most app and website building"
+        ],
+        "specs": [
+          {
+            "label": "Price",
+            "value": "$2 input / $10 output per million tokens"
+          }
+        ],
+        "plans": "Paid plans, billed from your credits."
+      },
+      {
+        "name": "v0 Max",
+        "maker": "Vercel",
+        "kind": "coding",
+        "description": "v0's most intelligent model, for complex work. v0 Max Fast gives the same intelligence with 2.5x faster output, at double the price.",
+        "howItWorks": [
+          "You describe what you want in plain words.",
+          "The model plans the change and writes the code.",
+          "The agent runs the app, reads errors and fixes them until it works."
+        ],
+        "goodFor": [
+          "Complex apps",
+          "Hard design and logic problems"
+        ],
+        "specs": [
+          {
+            "label": "Price",
+            "value": "$4 / $20 per million tokens (Max Fast: $8 / $40)"
+          }
+        ],
+        "plans": "Paid plans, billed from your credits."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "v0 agent",

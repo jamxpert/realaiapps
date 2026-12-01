@@ -52,6 +52,105 @@
       "The free plan has a small monthly task limit.",
       "It gets expensive with lots of tasks."
     ],
+    "models": [
+      {
+        "name": "Standard tier (1x)",
+        "maker": "OpenAI, Google, DeepSeek, Z.ai, Anthropic",
+        "kind": "text",
+        "description": "Low-cost models such as GPT-6 Luna, Gemini 3.5 Flash Lite, DeepSeek V4.1 Flash and Claude Haiku 5.5. Each AI step costs 1 task, but these models can't use tools.",
+        "howItWorks": [
+          "Add an \"AI by Zapier\" step to a Zap and choose the Standard tier (or Auto within it).",
+          "When the Zap runs, the step sends your data and instructions to the model.",
+          "The model's answer is passed to the next steps in your Zap."
+        ],
+        "goodFor": [
+          "Simple sorting, summaries and rewrites"
+        ],
+        "specs": [
+          {
+            "label": "Cost",
+            "value": "1 task per step"
+          },
+          {
+            "label": "Tools",
+            "value": "Not supported"
+          }
+        ],
+        "plans": "Professional, Team and Enterprise. Free can only preview it."
+      },
+      {
+        "name": "Advanced tier (3x)",
+        "maker": "OpenAI, Anthropic, Google, Z.ai",
+        "kind": "text",
+        "description": "Mid-range models such as Gemini 3.8 Flash, GPT-4.1, Claude Haiku 4.5 and GLM 5.3. They can use tools.",
+        "howItWorks": [
+          "Choose the Advanced tier in the AI step.",
+          "The model can call tools (other apps) while it works.",
+          "Its result feeds the rest of the Zap."
+        ],
+        "goodFor": [
+          "Steps that need to look things up or act in other apps"
+        ],
+        "specs": [
+          {
+            "label": "Cost",
+            "value": "3 tasks per step"
+          },
+          {
+            "label": "Tools",
+            "value": "Supported"
+          }
+        ],
+        "plans": "Paid plans."
+      },
+      {
+        "name": "Premium tier (5x)",
+        "maker": "OpenAI, Anthropic, Google, Moonshot AI",
+        "kind": "text",
+        "description": "Top models such as GPT-6 Sol, Claude Sonnet 5.5, Claude Opus 5.5, Gemini 3.1 Pro and Kimi K3. This is the default for new AI steps.",
+        "howItWorks": [
+          "New AI steps start on Premium.",
+          "Choose a model, or Auto to let Zapier pick the best one in the tier.",
+          "The model can use tools while it works."
+        ],
+        "goodFor": [
+          "Complex, high-quality AI steps"
+        ],
+        "specs": [
+          {
+            "label": "Cost",
+            "value": "5 tasks per step"
+          },
+          {
+            "label": "Tools",
+            "value": "Supported"
+          }
+        ],
+        "plans": "Paid plans."
+      },
+      {
+        "name": "Bring your own key",
+        "maker": "Your AI provider",
+        "kind": "text",
+        "description": "Connect your own AI provider account and pay that provider directly. Zapier then counts the step as 1 task.",
+        "howItWorks": [
+          "Add your provider's API key in Zapier.",
+          "Pick an Advanced or Premium model.",
+          "The provider bills you for usage."
+        ],
+        "goodFor": [
+          "Heavy AI use at lower task cost"
+        ],
+        "specs": [
+          {
+            "label": "Cost",
+            "value": "1 task per step"
+          }
+        ],
+        "plans": "Paid plans."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "AI by Zapier (formerly Zapier Agents)",
@@ -264,6 +363,26 @@
       "Self-hosting needs technical knowledge and a server.",
       "The cloud plan counts every workflow run, so frequent triggers add up."
     ],
+    "models": [
+      {
+        "name": "Bring your own model",
+        "maker": "OpenAI, Anthropic, Google and others",
+        "kind": "text",
+        "description": "n8n doesn't come with its own AI model. Its AI nodes connect to the provider you choose, such as OpenAI, Anthropic or Google, using your own account.",
+        "howItWorks": [
+          "Add an AI Agent or model node to your workflow.",
+          "Connect it with your provider's API key and pick a model.",
+          "When the workflow runs, n8n sends the data to that model and uses its answer in the next steps."
+        ],
+        "goodFor": [
+          "AI agents inside your automations",
+          "Choosing the model and price yourself"
+        ],
+        "specs": [],
+        "plans": "All plans, including self-hosted. You pay the AI provider separately."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "AI Agent node",

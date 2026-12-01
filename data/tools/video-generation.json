@@ -520,6 +520,61 @@
       "Video minutes are limited each month and don't roll over.",
       "Better for business videos than for entertainment."
     ],
+    "models": [
+      {
+        "name": "Stock AI avatars",
+        "maker": "Synthesia",
+        "kind": "avatar",
+        "description": "Synthesia's ready-made presenters (180+ on Pro). You type a script and an avatar reads it on screen.",
+        "howItWorks": [
+          "Choose an avatar and a voice.",
+          "Type your script and add slides or media.",
+          "Synthesia renders a video of the avatar presenting it."
+        ],
+        "goodFor": [
+          "Training and onboarding videos",
+          "Videos in many languages"
+        ],
+        "specs": [],
+        "plans": "All plans; more avatars on paid plans."
+      },
+      {
+        "name": "Studio Express-1 Avatar",
+        "maker": "Synthesia",
+        "kind": "avatar",
+        "description": "A custom avatar of you, filmed in a studio-quality style. Processing can take up to 10 days.",
+        "howItWorks": [
+          "Record yourself following Synthesia's guide.",
+          "Synthesia trains an avatar on your footage.",
+          "Use it like any stock avatar."
+        ],
+        "goodFor": [
+          "A personal avatar that looks like you"
+        ],
+        "specs": [],
+        "plans": "Paid add-on: $1,000 a year, for annual-plan customers only.",
+        "limits": [
+          "Takes up to 10 days to process"
+        ]
+      },
+      {
+        "name": "Seedance 2.5 (in Syren)",
+        "maker": "ByteDance",
+        "kind": "video",
+        "description": "Synthesia's Syren video tool includes premium video models, for example Seedance 2.5.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a short clip to download, extend or remake."
+        ],
+        "goodFor": [
+          "Generated scenes around your avatar"
+        ],
+        "specs": [],
+        "plans": "Pro plan and above."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "Synthesia makes videos where AI presenters read your script, in 140+ languages. It's built for companies making training, onboarding and how-to videos.",
       "You build a video like slides: add scenes, text, images and a presenter. Its newer avatars can move their whole body and use gestures."
@@ -543,12 +598,17 @@
       }
     ],
     "freePlan": true,
-    "freePlanDetails": "A free plan with a few minutes of video. Check the website for limits.",
-    "cheapestPaidPlan": "Starter — about $18/month billed yearly",
-    "pricingNote": "US prices. Monthly billing costs more.",
-    "priceCheckedOn": "2026-11-28",
+    "freePlanDetails": "Basic plan: 500 credits and 10 minutes of video a month, one editor.",
+    "cheapestPaidPlan": "Starter — $19/month ($14/month billed yearly)",
+    "pricingNote": "US prices. Custom Studio Express-1 avatars are a $1,000/year add-on for annual plans.",
+    "priceCheckedOn": "2026-12-01",
     "urduSupport": "unknown",
-    "needsInternationalCard": "unknown"
+    "needsInternationalCard": "unknown",
+    "otherPlans": [
+      "Pro — $89/month ($59/month billed yearly)",
+      "Team — about $99/month ($79/month billed yearly)",
+      "Enterprise — custom"
+    ]
   },
   {
     "slug": "pika",

@@ -306,6 +306,72 @@
       "Voice time on the cheapest plan is about 2 hours a month.",
       "Downloads and commercial use need a paid plan."
     ],
+    "models": [
+      {
+        "name": "Murf Falcon 2",
+        "maker": "Murf",
+        "kind": "voice",
+        "description": "Murf's fast text-to-speech model, built for voice agents.",
+        "howItWorks": [
+          "You send text and choose a voice.",
+          "The model works out rhythm, stress and emotion for each sentence.",
+          "It returns the audio, often streaming it as it is made."
+        ],
+        "goodFor": [
+          "AI phone and voice agents",
+          "Real-time apps"
+        ],
+        "specs": [
+          {
+            "label": "Speed",
+            "value": "About 55 ms model time, 130 ms end to end (Murf's figures)"
+          },
+          {
+            "label": "Price",
+            "value": "$0.01 per minute"
+          }
+        ],
+        "plans": "Murf API, from 1 cent per minute."
+      },
+      {
+        "name": "Murf Speech Gen 2",
+        "maker": "Murf",
+        "kind": "voice",
+        "description": "Murf's main text-to-speech model, with 150+ voices and control over pitch, speed and pauses.",
+        "howItWorks": [
+          "You send text and choose a voice.",
+          "The model works out rhythm, stress and emotion for each sentence.",
+          "It returns the audio, often streaming it as it is made."
+        ],
+        "goodFor": [
+          "Voice-overs for videos and e-learning",
+          "Fine control of delivery"
+        ],
+        "specs": [
+          {
+            "label": "Voices",
+            "value": "150+"
+          }
+        ],
+        "plans": "Murf Studio plans and the API."
+      },
+      {
+        "name": "Murf Finch",
+        "maker": "Murf",
+        "kind": "voice",
+        "description": "Murf's streaming speech-to-text model for voice agents.",
+        "howItWorks": [
+          "Stream audio to Finch.",
+          "It writes down the speech as it happens."
+        ],
+        "goodFor": [
+          "Understanding callers in voice agents"
+        ],
+        "specs": [],
+        "plans": "Murf API."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "Murf uses AI voices to turn your script into a voice-over. You can change speed, pitch and emphasis for each word, and sync the voice to a video or slides."
     ],
@@ -381,6 +447,56 @@
       "The free plan has fewer voices and lower speeds.",
       "Premium is expensive if you pay monthly."
     ],
+    "models": [
+      {
+        "name": "Simba 3.5",
+        "maker": "Speechify",
+        "kind": "voice",
+        "description": "Speechify's newest voice model on its developer platform, recommended for most uses.",
+        "howItWorks": [
+          "You send text and choose a voice.",
+          "The model works out rhythm, stress and emotion for each sentence.",
+          "It returns the audio, often streaming it as it is made."
+        ],
+        "goodFor": [
+          "Natural voices in 48 languages",
+          "Voice cloning (paid API plans)"
+        ],
+        "specs": [
+          {
+            "label": "Languages",
+            "value": "48"
+          },
+          {
+            "label": "Model ID",
+            "value": "simba-3.5"
+          }
+        ],
+        "plans": "Speechify API: $15 per million characters on Starter. The API is billed separately from the reading app."
+      },
+      {
+        "name": "Simba 3.2 and Simba 3.0",
+        "maker": "Speechify",
+        "kind": "voice",
+        "description": "Simba 3.2 is built for streaming in English; Simba 3.0 covers 6 languages and is the default when no model is chosen.",
+        "howItWorks": [
+          "You send text and choose a voice.",
+          "The model works out rhythm, stress and emotion for each sentence.",
+          "It returns the audio, often streaming it as it is made."
+        ],
+        "goodFor": [
+          "Fast streaming speech"
+        ],
+        "specs": [
+          {
+            "label": "Model IDs",
+            "value": "simba-3.2, simba-3.0"
+          }
+        ],
+        "plans": "Speechify API, including the free tier (500K characters a month)."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "Speechify reads text out loud with natural AI voices. It works on web pages, PDFs, documents and photos of printed text (it reads the text from the picture).",
       "You can speed it up as you get used to listening."
