@@ -162,6 +162,42 @@
       "AI phone calls may not work in every country.",
       "Agents can make mistakes. Check the result before you send, post or pay for anything."
     ],
+    "models": [
+      {
+        "name": "Mixture-of-Agents",
+        "maker": "Genspark",
+        "kind": "auto",
+        "description": "Genspark's own option: several models answer your question, then an aggregator combines their answers into one reply.",
+        "howItWorks": [
+          "Pick Mixture-of-Agents in AI Chat.",
+          "Several models work on the question at the same time.",
+          "An aggregator model writes one combined answer."
+        ],
+        "goodFor": [
+          "Important questions where you want a second opinion built in"
+        ],
+        "specs": [],
+        "plans": "All plans, using credits."
+      },
+      {
+        "name": "40+ models from many makers",
+        "maker": "OpenAI, Anthropic, Google, xAI, DeepSeek and others",
+        "kind": "text",
+        "description": "Genspark's AI Chat model picker lists more than 40 models, grouped by maker, including GPT, Claude, Gemini, Grok and DeepSeek models. Genspark says the picker itself is the up-to-date list.",
+        "howItWorks": [
+          "You type a request.",
+          "The tool sends it, with the right context from your work, to the model.",
+          "The model writes the answer, and the tool shows it or puts it into your page or workflow."
+        ],
+        "goodFor": [
+          "Comparing models in one app",
+          "Using top models without separate subscriptions"
+        ],
+        "specs": [],
+        "plans": "Free accounts get 100 credits a day. On Plus and Pro, core models are free within a 5-hour window and flagship models use credits (for subscriptions from September 18, 2026)."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Super Agent",
@@ -273,6 +309,41 @@
       "Usage limits aren't always clear.",
       "Agents can make mistakes. Check the result before you send, post or pay for anything."
     ],
+    "models": [
+      {
+        "name": "DeepSeek V4 Flash (default for most tasks)",
+        "maker": "DeepSeek",
+        "kind": "text",
+        "description": "In June 2026 Lindy said it moved most of its managed model traffic from Claude Sonnet and Gemini to DeepSeek V4 Flash, cutting costs on those routes by about 90%.",
+        "howItWorks": [
+          "You give your Lindy agent a task.",
+          "Lindy routes most normal steps to DeepSeek V4 Flash.",
+          "Harder steps can go to a stronger model."
+        ],
+        "goodFor": [
+          "Everyday agent work at low cost"
+        ],
+        "specs": [],
+        "plans": "All plans, using credits."
+      },
+      {
+        "name": "Claude Sonnet and other models",
+        "maker": "Anthropic and others",
+        "kind": "text",
+        "description": "You can still choose a model from the dropdown below the task bar, and set one as your default. Lindy says Sonnet runs when you select it or when a task needs higher intelligence.",
+        "howItWorks": [
+          "Open the model dropdown below the task bar.",
+          "Pick a model, and click Set as default if you want.",
+          "Your agent uses it for that conversation."
+        ],
+        "goodFor": [
+          "Tasks that need extra care"
+        ],
+        "specs": [],
+        "plans": "All plans; stronger models use more credits."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Lindy assistant",

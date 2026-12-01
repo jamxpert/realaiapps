@@ -496,6 +496,58 @@
       "Free exports have a watermark.",
       "Big files can be slow to upload on a weak internet connection."
     ],
+    "models": [
+      {
+        "name": "Video models (Veo, Sora, Kling and more)",
+        "maker": "Google, OpenAI, Kuaishou, MiniMax and others",
+        "kind": "video",
+        "description": "VEED's AI Playground offers many outside video models, including Veo 3.1 and Veo 4, Sora 2 and Sora 2 Pro, Kling 3.0 and Kling O1, MiniMax Hailuo 2.3, Wan 2.5, LTX Video and PixVerse.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth.",
+          "You get a short clip to use in your VEED project."
+        ],
+        "goodFor": [
+          "B-roll and scenes for your edits",
+          "Comparing models side by side"
+        ],
+        "specs": [],
+        "plans": "Some models free to try; premium models on paid plans."
+      },
+      {
+        "name": "Image models (Nano Banana, Imagen, Flux and more)",
+        "maker": "Google, Black Forest Labs, ByteDance, Recraft, Ideogram",
+        "kind": "image",
+        "description": "Image models in VEED include Nano Banana and Nano Banana Pro, Imagen 4, Flux 2 Pro, Seedream 4.5, Recraft V3 and Ideogram v3.",
+        "howItWorks": [
+          "You write a prompt, and can add reference images.",
+          "The model builds an image that matches your words.",
+          "You place it in your project or make variations."
+        ],
+        "goodFor": [
+          "Thumbnails and images for videos"
+        ],
+        "specs": [],
+        "plans": "Some free; premium models on paid plans."
+      },
+      {
+        "name": "VEED Fabric 1.0",
+        "maker": "VEED",
+        "kind": "avatar",
+        "description": "VEED's own model that turns a photo into a talking video. Fabric Emotions adds facial expressions. VEED Animate and VEED Motion are its other in-house tools.",
+        "howItWorks": [
+          "Upload a photo of a person or character.",
+          "Add a script or audio.",
+          "Fabric animates the face to speak the words."
+        ],
+        "goodFor": [
+          "Talking avatars and explainers"
+        ],
+        "specs": [],
+        "plans": "Paid plans, using credits."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "VEED is an online video editor that runs in your browser. Its AI adds subtitles, translates them, removes background noise and can make avatar videos."
     ],
@@ -575,6 +627,31 @@
       "Fewer advanced effects than CapCut or professional editors.",
       "Some templates, stock media and 4K export need Premium."
     ],
+    "models": [
+      {
+        "name": "Azure AI Speech (text to speech)",
+        "maker": "Microsoft",
+        "kind": "voice",
+        "description": "Clipchamp's AI voiceovers use Microsoft's Azure AI Speech. You can choose from 400+ voices in many languages and change pace and pitch.",
+        "howItWorks": [
+          "Open the text-to-speech tool in the editor.",
+          "Type your script, pick a language and voice.",
+          "Clipchamp adds the voiceover to your timeline."
+        ],
+        "goodFor": [
+          "Voiceovers without recording",
+          "Videos in other languages"
+        ],
+        "specs": [
+          {
+            "label": "Voices",
+            "value": "400+"
+          }
+        ],
+        "plans": "Free and paid plans."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "Clipchamp is Microsoft's video editor. It comes with Windows 11 and also runs in the browser. Its AI adds captions, makes voice-overs and suggests edits."
     ],

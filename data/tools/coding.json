@@ -1556,5 +1556,164 @@
     "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "google-antigravity",
+    "name": "Google Antigravity",
+    "website": "https://antigravity.google",
+    "affiliateUrl": "",
+    "shortDescription": "Google's agent-first coding platform: an app, IDE, CLI and SDK where AI agents plan, write and test code for you.",
+    "bestFor": "Developers who want Gemini-powered coding agents, with a free plan",
+    "about": [
+      "Antigravity is Google's agentic development platform. Instead of only suggesting code, its agents take a task, plan it, write the code, run it and check it in a browser.",
+      "It comes as a desktop app, an IDE, a command-line tool, editor extensions and a Python SDK. The free plan uses Gemini 4 Hydrogen; Google AI Pro and Ultra add stronger Gemini and Claude models."
+    ],
+    "useCases": [
+      "Building features across a whole project",
+      "Running several agents in parallel",
+      "Testing web apps with browser use",
+      "Scheduled coding tasks"
+    ],
+    "features": [
+      "Parallel background agents and subagents",
+      "Browser use for testing",
+      "Scheduled tasks",
+      "App, IDE, CLI, extensions and Python SDK",
+      "Gemini and Claude models"
+    ],
+    "howToUse": [
+      {
+        "title": "Download",
+        "text": "Get Antigravity from antigravity.google for macOS, Windows or Linux."
+      },
+      {
+        "title": "Sign in",
+        "text": "Sign in with your personal Google account."
+      },
+      {
+        "title": "Open a project",
+        "text": "Open a folder and describe the task for the agent."
+      },
+      {
+        "title": "Review",
+        "text": "Check the agent's plan and changes, then accept or ask for fixes."
+      }
+    ],
+    "tips": [
+      "Ask the agent to write a plan first, then approve it.",
+      "Run independent tasks in parallel agents.",
+      "Use /boost for deeper reasoning on hard problems (paid plans)."
+    ],
+    "examplePrompt": "Add a dark mode toggle to the settings page, save the choice, and test it in the browser.",
+    "limitations": [
+      "The free plan has a weekly quota.",
+      "Google AI Pro and Ultra need a personal Google account.",
+      "Always review agent changes before shipping."
+    ],
+    "models": [
+      {
+        "name": "Gemini 4 Hydrogen",
+        "maker": "Google",
+        "kind": "coding",
+        "description": "Google's fast, capable model, included on the free plan.",
+        "howItWorks": [
+          "You describe the task in plain words.",
+          "The agent plans the work, edits files and runs commands.",
+          "It tests the result in a browser or terminal and fixes problems until the task is done."
+        ],
+        "goodFor": [
+          "Everyday coding tasks"
+        ],
+        "specs": [],
+        "plans": "All plans, including Free (weekly quota)."
+      },
+      {
+        "name": "Gemini 4 Neon and Gemini 4 Carbon",
+        "maker": "Google",
+        "kind": "coding",
+        "description": "Google's stronger models: Neon is frontier-level and Carbon is Google's strongest model for advanced coding.",
+        "howItWorks": [
+          "You describe the task in plain words.",
+          "The agent plans the work, edits files and runs commands.",
+          "It tests the result in a browser or terminal and fixes problems until the task is done."
+        ],
+        "goodFor": [
+          "Big, complex changes",
+          "Hard bugs"
+        ],
+        "specs": [],
+        "plans": "Google AI Pro and Ultra (Pro quota refreshes every 5 hours)."
+      },
+      {
+        "name": "Orchestrator",
+        "maker": "Google",
+        "kind": "auto",
+        "description": "Coordinates several agents working as a team on one task.",
+        "howItWorks": [
+          "Give a large task.",
+          "The Orchestrator splits it among agents.",
+          "It combines their work."
+        ],
+        "goodFor": [
+          "Large multi-part tasks"
+        ],
+        "specs": [],
+        "plans": "Google AI Pro and Ultra."
+      },
+      {
+        "name": "Claude Sonnet 5.5 and Claude Opus 5.5",
+        "maker": "Anthropic",
+        "kind": "coding",
+        "description": "Anthropic's models with thinking, available as partner models in Antigravity.",
+        "howItWorks": [
+          "You describe the task in plain words.",
+          "The agent plans the work, edits files and runs commands.",
+          "It tests the result in a browser or terminal and fixes problems until the task is done."
+        ],
+        "goodFor": [
+          "Using Claude inside Antigravity"
+        ],
+        "specs": [],
+        "plans": "Google AI Pro (not on trials) and Ultra."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
+    "howItWorks": [
+      "Antigravity's agents send your task and project context to the chosen model, then carry out its plan with tools: editing files, running the terminal and using a browser.",
+      "Usage comes from a quota that depends on your Google AI plan."
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "Googlebook",
+      "Web app",
+      "CLI and IDE extensions"
+    ],
+    "privacy": [
+      "Read Google's privacy policy before using it on private code.",
+      "Google AI Pro and Ultra need a personal Google account; businesses use the Google Cloud plans."
+    ],
+    "faq": [
+      {
+        "question": "Is Google Antigravity free?",
+        "answer": "Yes. The free plan includes the app, CLI, extensions and SDK with Gemini 4 Hydrogen and a weekly quota."
+      },
+      {
+        "question": "Can I use Claude in Antigravity?",
+        "answer": "Yes, Claude Sonnet 5.5 and Opus 5.5 are available on paid Google AI Pro (not trials) and Ultra plans."
+      }
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free for individuals with Gemini 4 Hydrogen and a weekly agent quota.",
+    "cheapestPaidPlan": "Google AI Pro — $19.99/month",
+    "otherPlans": [
+      "Google AI Ultra (highest quota, Gemini 4 Carbon)",
+      "Business via Google Cloud — from $30/seat/month"
+    ],
+    "pricingNote": "US prices. Antigravity's paid tiers come with Google AI plans, which also include Gemini and storage.",
+    "priceCheckedOn": "2026-12-01",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
   }
 ]

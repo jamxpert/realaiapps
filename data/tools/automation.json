@@ -265,6 +265,58 @@
       "Harder to learn than Zapier.",
       "Credits expire at the end of each period."
     ],
+    "models": [
+      {
+        "name": "Make AI Provider: Claude models",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "Make's built-in AI Provider has offered Claude since July 2026, with no Anthropic account or API key needed. Recent additions include Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 and Fable 5.1.",
+        "howItWorks": [
+          "Add an AI module or Make AI Agent to your scenario.",
+          "Choose a Claude model from Make's AI Provider.",
+          "Usage is billed from your Make credits."
+        ],
+        "goodFor": [
+          "AI agents and text steps in automations"
+        ],
+        "specs": [],
+        "plans": "Paid through Make credits; input and output tokens are priced separately since August 2026."
+      },
+      {
+        "name": "Make AI Provider: GPT, Gemini and Grok models",
+        "maker": "OpenAI, Google, xAI",
+        "kind": "text",
+        "description": "OpenAI models such as GPT-6 Sol, GPT-6 Luna, GPT-6.1 Sol and GPT-6.1 Terra, plus Gemini Flash models and Grok 4.7, are also in Make's AI Provider.",
+        "howItWorks": [
+          "Choose the model in the AI module.",
+          "Make sends your data and instructions to it when the scenario runs.",
+          "The answer flows into the next modules."
+        ],
+        "goodFor": [
+          "Fast, low-cost steps (Luna, Flash)",
+          "Complex agent work (Sol)"
+        ],
+        "specs": [],
+        "plans": "Paid through Make credits."
+      },
+      {
+        "name": "GPT Image 2.5 (Sunburst and Flare)",
+        "maker": "OpenAI",
+        "kind": "image",
+        "description": "OpenAI's image models, added to Make in September 2026 for creating images inside automations.",
+        "howItWorks": [
+          "You write a prompt, and can add reference images.",
+          "The model builds an image that matches your words.",
+          "You place it in your project or make variations."
+        ],
+        "goodFor": [
+          "Making social images automatically"
+        ],
+        "specs": [],
+        "plans": "Paid through Make credits."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Make AI Agents",

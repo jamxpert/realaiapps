@@ -48,6 +48,43 @@
       "Full AI features need the Business plan.",
       "It can feel slow with very large workspaces."
     ],
+    "models": [
+      {
+        "name": "Auto",
+        "maker": "Notion",
+        "kind": "auto",
+        "description": "Notion's default setting. Auto is a model router, not Notion's own model: it picks a model from several AI providers for each task, based on Notion's tests and the models your workspace allows. Notion doesn't publish a fixed list of the models it uses.",
+        "howItWorks": [
+          "You ask Notion AI or Notion Agent for something.",
+          "Auto reads the task and picks the model that best balances quality, speed and cost.",
+          "On longer tasks it may switch models along the way."
+        ],
+        "goodFor": [
+          "Everyday use",
+          "Saving credits (Notion says up to 10x fewer than picking a top model)"
+        ],
+        "specs": [],
+        "plans": "All plans with Notion AI. On Business and Enterprise, Auto uses Standard credits."
+      },
+      {
+        "name": "Claude, GPT, Gemini and Grok models",
+        "maker": "Anthropic, OpenAI, Google, xAI",
+        "kind": "text",
+        "description": "You can open the model picker in Notion Agent and choose a model yourself, for example Claude Sonnet, Claude Fable, recent GPT models, Gemini or Grok. The picker shows a scorecard for speed, intelligence and cost.",
+        "howItWorks": [
+          "Click Auto in Notion Agent chat to open the picker.",
+          "Choose a model.",
+          "Notion uses it for that chat, drawing on your pages and connected apps."
+        ],
+        "goodFor": [
+          "Using a model you prefer",
+          "Hard tasks that need a top model"
+        ],
+        "specs": [],
+        "plans": "Business and Enterprise. Picking a model yourself uses Select credits; high-cost models (such as Claude Fable) must be turned on by a workspace owner."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Notion Agent",

@@ -1195,5 +1195,237 @@
     "priceCheckedOn": "2026-11-30",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"
+  },
+  {
+    "slug": "higgsfield",
+    "name": "Higgsfield AI",
+    "website": "https://higgsfield.ai",
+    "affiliateUrl": "",
+    "shortDescription": "An AI studio for images, video and voice that combines 35+ top models, including Seedance, Kling and Nano Banana.",
+    "bestFor": "Creators who want many top video and image models, plus cinematic presets, in one subscription",
+    "about": [
+      "Higgsfield AI is a creative studio that puts more than 35 leading AI models in one place, such as Seedance 2.5 for video and Nano Banana Pro and GPT Image 2.6 for images.",
+      "It adds its own tools on top: camera-movement presets, its Soul image model, an AI agent and Canvas for planning projects. Paid plans include unlimited use of some image models."
+    ],
+    "useCases": [
+      "Cinematic short videos and ads",
+      "Social content for Reels and TikTok",
+      "Consistent characters across images",
+      "Product shots and fashion images"
+    ],
+    "features": [
+      "35+ image, video and audio models",
+      "Seedance 2.5 video in up to 4K",
+      "Unlimited use of selected image models on paid plans",
+      "Soul image model and cinematic presets",
+      "AI agent, Canvas and MCP connector for Claude"
+    ],
+    "howToUse": [
+      {
+        "title": "Sign up",
+        "text": "Create an account at higgsfield.ai."
+      },
+      {
+        "title": "Pick a tool",
+        "text": "Choose image or video, then pick a model or preset."
+      },
+      {
+        "title": "Write a prompt",
+        "text": "Describe the scene, add a reference image if you want, and generate."
+      },
+      {
+        "title": "Refine and download",
+        "text": "Try another model or upscale, then download your result."
+      }
+    ],
+    "tips": [
+      "Use the unlimited image models for testing ideas before spending credits on video.",
+      "Start video from a strong image you made first.",
+      "Annual plans cost much less per month."
+    ],
+    "examplePrompt": "Slow dolly shot of a cup of chai on a Lahore rooftop at golden hour, steam rising, kites in the sky, cinematic.",
+    "limitations": [
+      "Credits run out fast on video.",
+      "The free plan has no monthly credits.",
+      "Unlimited generations only work on the website, not in the API or MCP."
+    ],
+    "models": [
+      {
+        "name": "Seedance 2.5 and 2.0",
+        "maker": "ByteDance",
+        "kind": "video",
+        "description": "ByteDance's video models; Higgsfield calls Seedance 2.5 its most advanced video model, with up to 4K output.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a clip to download, extend or remake."
+        ],
+        "goodFor": [
+          "Cinematic, realistic video",
+          "4K clips"
+        ],
+        "specs": [
+          {
+            "label": "Resolution",
+            "value": "Up to 4K (Seedance 2.5)"
+          }
+        ],
+        "plans": "Starter gets Seedance 2.0 Fast and 2.0 Mini. Plus and Ultra get all Seedance models."
+      },
+      {
+        "name": "Kling 3.0",
+        "maker": "Kuaishou",
+        "kind": "video",
+        "description": "Kling's video model, offered on Higgsfield's team plans.",
+        "howItWorks": [
+          "You describe the scene, or upload a starting image.",
+          "The model generates every frame together so motion stays smooth and the subject stays the same.",
+          "You get a clip to download, extend or remake."
+        ],
+        "goodFor": [
+          "Smooth motion"
+        ],
+        "specs": [],
+        "plans": "Team (annual) and Scale (annual) plans only."
+      },
+      {
+        "name": "Nano Banana and Nano Banana Pro",
+        "maker": "Google",
+        "kind": "image",
+        "description": "Google's image models for creating and editing images.",
+        "howItWorks": [
+          "You write a prompt, and can add reference images.",
+          "The model builds an image that matches your words.",
+          "You pick a result, edit it or use it as a video's first frame."
+        ],
+        "goodFor": [
+          "Photo edits",
+          "Consistent characters"
+        ],
+        "specs": [],
+        "plans": "Nano Banana is unlimited on Plus and Ultra. Nano Banana Pro is 7-day unlimited on Plus (annual) and Ultra."
+      },
+      {
+        "name": "GPT Image 2.6",
+        "maker": "OpenAI",
+        "kind": "image",
+        "description": "OpenAI's image model, good for detailed images and text in pictures.",
+        "howItWorks": [
+          "You write a prompt, and can add reference images.",
+          "The model builds an image that matches your words.",
+          "You pick a result, edit it or use it as a video's first frame."
+        ],
+        "goodFor": [
+          "Posters and images with text"
+        ],
+        "specs": [],
+        "plans": "Credits; 7-day unlimited on Plus (annual) and Ultra."
+      },
+      {
+        "name": "Seedream 5.0 and 4.5",
+        "maker": "ByteDance",
+        "kind": "image",
+        "description": "ByteDance's image models: Seedream 5.0 Pro and Lite, and Seedream 4.5.",
+        "howItWorks": [
+          "You write a prompt, and can add reference images.",
+          "The model builds an image that matches your words.",
+          "You pick a result, edit it or use it as a video's first frame."
+        ],
+        "goodFor": [
+          "High-volume image creation"
+        ],
+        "specs": [],
+        "plans": "Seedream 5.0 Lite is unlimited even on Starter. Seedream 4.5 is unlimited on Plus and Ultra."
+      },
+      {
+        "name": "Flux.2 Pro",
+        "maker": "Black Forest Labs",
+        "kind": "image",
+        "description": "A sharp, detailed image model.",
+        "howItWorks": [
+          "You write a prompt, and can add reference images.",
+          "The model builds an image that matches your words.",
+          "You pick a result, edit it or use it as a video's first frame."
+        ],
+        "goodFor": [
+          "Realistic photos"
+        ],
+        "specs": [],
+        "plans": "Unlimited at 1K on Starter and 2K on Plus and Ultra."
+      },
+      {
+        "name": "Higgsfield Soul (Soul V2 and Cinema)",
+        "maker": "Higgsfield",
+        "kind": "image",
+        "description": "Higgsfield's own image model, known for fashion and cinematic looks.",
+        "howItWorks": [
+          "You write a prompt, and can add reference images.",
+          "The model builds an image that matches your words.",
+          "You pick a result, edit it or use it as a video's first frame."
+        ],
+        "goodFor": [
+          "Fashion and editorial images",
+          "Cinematic stills"
+        ],
+        "specs": [],
+        "plans": "Free generations each month: 300 on Starter, 3,000 on Plus, 5,000 on Ultra (monthly)."
+      },
+      {
+        "name": "Seed Audio 1.5",
+        "maker": "ByteDance",
+        "kind": "music",
+        "description": "An audio model for adding sound to your videos.",
+        "howItWorks": [
+          "Choose a clip.",
+          "Describe the sound or music.",
+          "The model creates matching audio."
+        ],
+        "goodFor": [
+          "Sound for clips"
+        ],
+        "specs": [],
+        "plans": "Credits."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
+    "howItWorks": [
+      "Higgsfield sends your prompt and references to the model you pick (or that its presets pick) and returns the result in your library.",
+      "Each generation uses credits, except the models your plan makes unlimited."
+    ],
+    "platforms": [
+      "Web (higgsfield.ai)",
+      "Mobile web",
+      "MCP connector for Claude"
+    ],
+    "privacy": [
+      "Higgsfield's Team plan does not include a no-training guarantee; only Enterprise lists \"No training on your data\".",
+      "Only upload faces and images you have permission to use."
+    ],
+    "faq": [
+      {
+        "question": "Is Higgsfield free?",
+        "answer": "There is a free plan with limited access to selected models, but no monthly credits. Paid plans start at $19/month (Starter, 270 credits)."
+      },
+      {
+        "question": "Which video models does Higgsfield have?",
+        "answer": "Seedance 2.5 and 2.0 on individual plans, and Kling 3.0 on annual team plans, among others."
+      },
+      {
+        "question": "What does unlimited mean on Higgsfield?",
+        "answer": "Some image models (for example Seedream 5.0 Lite and Flux.2 Pro) don't use credits on paid plans. This only works on the website."
+      }
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free plan with limited access to selected models, no monthly credits, one generation at a time.",
+    "cheapestPaidPlan": "Starter — $19/month (270 credits)",
+    "otherPlans": [
+      "Plus — $59/month or $45/month billed yearly (1,200 credits)",
+      "Ultra — from $129/month or $90/month billed yearly (3,000 credits)",
+      "Team — $79/seat/month (1,000 credits per seat)"
+    ],
+    "pricingNote": "US prices. Promotions often lower the first month.",
+    "priceCheckedOn": "2026-12-01",
+    "urduSupport": "unknown",
+    "needsInternationalCard": "unknown"
   }
 ]

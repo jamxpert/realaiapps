@@ -185,6 +185,26 @@
       "Instrumental only, no singing.",
       "Downloads and the licence need a paid plan."
     ],
+    "models": [
+      {
+        "name": "Soundraw's own music AI",
+        "maker": "Soundraw",
+        "kind": "music",
+        "description": "Soundraw doesn't use outside models. It says its music comes from its own algorithms, trained on music produced by its in-house team, which is why the tracks are royalty-free.",
+        "howItWorks": [
+          "Pick a genre, mood, length and tempo.",
+          "The AI composes several tracks.",
+          "Change sections, instruments or energy, then download."
+        ],
+        "goodFor": [
+          "Background music for videos",
+          "Royalty-free tracks"
+        ],
+        "specs": [],
+        "plans": "Free to create; downloads need a paid plan."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "Soundraw makes background music with its own AI, trained on music made by its in-house producers. You choose the mood, genre, length and tempo, then edit the sections."
     ],
@@ -264,6 +284,26 @@
       "On Free and Standard plans, AIVA keeps the copyright; only Pro gives you full ownership.",
       "Free tracks need credit to AIVA and can't be used commercially."
     ],
+    "models": [
+      {
+        "name": "AIVA's own composition AI",
+        "maker": "AIVA",
+        "kind": "music",
+        "description": "AIVA composes music with its own AI, in more than 250 styles. You can also train your own \"style models\" from music you upload.",
+        "howItWorks": [
+          "Choose a style, or upload a track to make a style model.",
+          "AIVA composes a piece.",
+          "Edit it note by note and download MP3, MIDI or WAV."
+        ],
+        "goodFor": [
+          "Soundtracks for games and films",
+          "Editable music (MIDI)"
+        ],
+        "specs": [],
+        "plans": "Free (3 downloads a month, AIVA keeps copyright) and paid plans (you own the copyright on Pro)."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "AIVA composes instrumental music, like film scores, game music and classical pieces. You choose a style or upload a reference, and it writes the music.",
       "You can edit the notes in its editor and download MIDI files."

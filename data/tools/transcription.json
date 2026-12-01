@@ -48,6 +48,26 @@
       "Free files are limited to 30 minutes each and 3 per day.",
       "Mixed Urdu and English speech can have more mistakes."
     ],
+    "models": [
+      {
+        "name": "Whisper",
+        "maker": "OpenAI",
+        "kind": "voice",
+        "description": "TurboScribe says it is built on Whisper, OpenAI's speech-to-text model, and runs it on its own servers. It doesn't say which Whisper size it uses.",
+        "howItWorks": [
+          "Upload an audio or video file.",
+          "Whisper listens and writes down every word, in many languages.",
+          "TurboScribe adds speaker labels and timestamps."
+        ],
+        "goodFor": [
+          "Interviews, lectures and podcasts",
+          "Many languages"
+        ],
+        "specs": [],
+        "plans": "Free (3 files a day, up to 30 minutes each) and Unlimited."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "TurboScribe uses Whisper, OpenAI's speech recognition model, to turn audio and video into text.",
       "It can tell different speakers apart, and translate transcripts into many languages."

@@ -493,6 +493,26 @@
       "Only research papers, so it is not for news or general questions.",
       "Always read the paper before citing it."
     ],
+    "models": [
+      {
+        "name": "GPT-5 (research agents)",
+        "maker": "OpenAI",
+        "kind": "text",
+        "description": "In October 2025 OpenAI said Consensus built its multi-agent research system on GPT-5. Its agents plan a search, read papers and write a summary with citations. Consensus doesn't publish its current model list.",
+        "howItWorks": [
+          "You ask a research question.",
+          "The agents search scientific papers and read the most relevant ones.",
+          "The model writes an answer with citations to each paper."
+        ],
+        "goodFor": [
+          "Finding what studies say",
+          "Literature overviews"
+        ],
+        "specs": [],
+        "plans": "Free (limited) and paid plans."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Deep Search",

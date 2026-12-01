@@ -54,6 +54,26 @@
       "Many AI features and premium templates need Canva Pro.",
       "Popular templates are used by many people, so change them to stand out."
     ],
+    "models": [
+      {
+        "name": "Dream Lab (Leonardo AI models)",
+        "maker": "Canva and Leonardo AI",
+        "kind": "image",
+        "description": "Canva bought Leonardo AI in 2024 and launched Dream Lab on Leonardo's Phoenix model. Reports in 2026 say Canva has since added its own in-house image model, called Craft.",
+        "howItWorks": [
+          "You write a prompt, and can add reference images.",
+          "The model builds an image that matches your words.",
+          "You place it in your project or make variations."
+        ],
+        "goodFor": [
+          "Images for posts, slides and posters",
+          "Matching a style from a reference"
+        ],
+        "specs": [],
+        "plans": "Free (limited AI uses each month) and Canva Pro."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Canva AI",

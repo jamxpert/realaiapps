@@ -576,6 +576,41 @@
       "No free plan, only a trial.",
       "Some agents are only on the Business plan."
     ],
+    "models": [
+      {
+        "name": "Automatic model choice",
+        "maker": "OpenAI, Google, Anthropic and Meta",
+        "kind": "auto",
+        "description": "Jasper says it uses large language models from OpenAI, Google, Anthropic and Meta, and picks the model automatically in the background, so you never have to choose.",
+        "howItWorks": [
+          "You ask Jasper for content.",
+          "Jasper picks a model that suits the task.",
+          "It writes the draft using your brand voice and knowledge (Jasper IQ)."
+        ],
+        "goodFor": [
+          "Marketing teams who don't want to compare models"
+        ],
+        "specs": [],
+        "plans": "All plans."
+      },
+      {
+        "name": "Jasper IQ",
+        "maker": "Jasper",
+        "kind": "text",
+        "description": "Not a model itself, but Jasper's own layer on top of the models. It adds marketing know-how, your brand voice, product facts and a knowledge base so output stays on-brand whichever model runs.",
+        "howItWorks": [
+          "Add your brand voice, style guide and product details.",
+          "Jasper IQ sends this context with every request.",
+          "The model's writing follows your brand."
+        ],
+        "goodFor": [
+          "Consistent brand voice across a team"
+        ],
+        "specs": [],
+        "plans": "All plans."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Marketing agents",
