@@ -335,6 +335,29 @@
       "There's no free plan, only a trial.",
       "Expensive compared with simple to-do apps."
     ],
+    "models": [
+      {
+        "name": "OpenAI",
+        "maker": "OpenAI",
+        "kind": "text",
+        "description": "Motion's official subprocessor list names OpenAI as its AI platform, processing in the United States. Motion says its AI uses \"the most advanced reasoning models available\" and that AI use is included in the subscription.",
+        "howItWorks": [
+          "You give Motion a task or ask an AI Employee to do work.",
+          "Motion sends it, with your project context, to the model.",
+          "The model plans, writes or schedules, and Motion updates your calendar and projects."
+        ],
+        "goodFor": [
+          "Auto-scheduling",
+          "AI Employees doing repeatable work"
+        ],
+        "specs": [],
+        "plans": "Included in Motion plans.",
+        "limits": [
+          "The company names the provider, not the exact model version."
+        ]
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "AI Employees",
@@ -431,6 +454,28 @@
       "The free plan has tight limits on habits and scheduling range.",
       "Works only with Google and Outlook calendars."
     ],
+    "models": [
+      {
+        "name": "OpenAI (opt-in)",
+        "maker": "OpenAI",
+        "kind": "text",
+        "description": "Reclaim's subprocessor list names OpenAI for AI features and language models, but only if you opt in. Reclaim's scheduling itself doesn't need an outside AI, and Reclaim says it will always say when a feature uses a third-party model.",
+        "howItWorks": [
+          "Turn on the AI feature (opt-in).",
+          "Reclaim sends the request to OpenAI.",
+          "The answer is used to help plan or describe your schedule."
+        ],
+        "goodFor": [
+          "Optional AI help with planning"
+        ],
+        "specs": [],
+        "plans": "Opt-in only; no data is sent without your permission.",
+        "limits": [
+          "The company names the provider, not the exact model version."
+        ]
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "Reclaim's AI reads your calendar and priorities, then places tasks and habits in the best free slots. It reschedules them automatically when your day changes."
     ],

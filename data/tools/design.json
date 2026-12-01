@@ -175,6 +175,29 @@
       "The free plan has a limited number of AI uses.",
       "Fewer templates and controls than Canva."
     ],
+    "models": [
+      {
+        "name": "Microsoft's image models (DALL-E 3 and MAI-Image)",
+        "maker": "OpenAI and Microsoft",
+        "kind": "image",
+        "description": "Microsoft documented Designer using OpenAI's DALL-E 3 in 2024. Since then Microsoft has built its own image models (MAI-Image-1, then MAI-Image-2 in March 2026), now used in Copilot and Bing Image Creator. Microsoft hasn't said which one Designer uses today.",
+        "howItWorks": [
+          "You upload a photo or describe the image you want.",
+          "The model analyses the picture or builds a new one from your words.",
+          "The tool returns the result to edit or download."
+        ],
+        "goodFor": [
+          "Social posts, invitations and cards",
+          "Quick graphics"
+        ],
+        "specs": [],
+        "plans": "Free with a Microsoft account; more with Microsoft 365.",
+        "limits": [
+          "Designer's current default model isn't confirmed"
+        ]
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "Microsoft Designer uses OpenAI's image models and Microsoft's tools to make images, social posts, invitations and stickers from a description.",
       "It's built into Copilot and Microsoft 365, so you can also use it from Word and PowerPoint."
@@ -255,6 +278,27 @@
       "Free downloads are low resolution.",
       "Full-quality downloads cost credits."
     ],
+    "models": [
+      {
+        "name": "remove.bg's own background-removal AI",
+        "maker": "Kaleido (Canva)",
+        "kind": "image",
+        "description": "remove.bg was the first web tool to use deep learning to find the foreground of an image and remove the background in one click. Its maker Kaleido trained it on images from around the world. Leonardo AI says its background-removal API uses the same model.",
+        "howItWorks": [
+          "You upload a photo.",
+          "The model decides, pixel by pixel, what is the subject and what is background.",
+          "It cuts out the subject, handling hair and edges, and returns a transparent image."
+        ],
+        "goodFor": [
+          "Product photos",
+          "Profile pictures",
+          "Cut-outs for designs"
+        ],
+        "specs": [],
+        "plans": "Free (preview size) and paid credits for full resolution."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "remove.bg uses an AI model trained to find the main subject of a photo, like a person, product or animal, and cut away everything else in about five seconds."
     ],
@@ -337,6 +381,27 @@
       "Free exports have a Photoroom watermark.",
       "AI scenes can look fake for some products, so check the result."
     ],
+    "models": [
+      {
+        "name": "Photoroom's own image models",
+        "maker": "Photoroom",
+        "kind": "image",
+        "description": "Photoroom trains its own AI models for its main features: background removal, AI backgrounds (its newest is Studio HD) and a fidelity model that checks the product looks exactly like the original. For less central features it may use outside models.",
+        "howItWorks": [
+          "You upload a photo or describe the image you want.",
+          "The model analyses the picture or builds a new one from your words.",
+          "The tool returns the result to edit or download."
+        ],
+        "goodFor": [
+          "Product photos for online shops",
+          "Realistic AI backgrounds",
+          "Keeping products accurate"
+        ],
+        "specs": [],
+        "plans": "Free (exports have a watermark) and paid plans."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "Photoroom uses AI to cut out a product and place it on a new background, with realistic shadows and light. It's built for online sellers.",
       "Batch mode edits many photos at once with the same style."

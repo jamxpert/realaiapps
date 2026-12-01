@@ -53,6 +53,46 @@
       "Long tasks can fail halfway or take a wrong turn.",
       "Agents can make mistakes. Check the result before you send, post or pay for anything."
     ],
+    "models": [
+      {
+        "name": "Manus 1.6 Max",
+        "maker": "Manus",
+        "kind": "auto",
+        "description": "Manus' flagship agent, launched with Manus 1.6. Manus says it plans and solves complex, multi-step tasks more accurately. In Wide Research, all sub-agents run on the Max architecture.",
+        "howItWorks": [
+          "Start a new task and choose the Max agent.",
+          "Manus plans the steps and works through them in its own computer.",
+          "You get the finished result: a report, website, slides or files."
+        ],
+        "goodFor": [
+          "Complex research",
+          "Multi-step tasks that need accuracy"
+        ],
+        "specs": [],
+        "plans": "Available to all users (uses more credits).",
+        "limits": [
+          "Manus doesn't say which AI models run underneath; reports say it uses models from providers such as Anthropic"
+        ]
+      },
+      {
+        "name": "Manus standard agent",
+        "maker": "Manus",
+        "kind": "auto",
+        "description": "The regular Manus agent, for everyday tasks at lower credit cost.",
+        "howItWorks": [
+          "Start a task with the standard agent.",
+          "Manus plans and carries out the steps.",
+          "Check the result and ask for changes."
+        ],
+        "goodFor": [
+          "Everyday tasks",
+          "Saving credits"
+        ],
+        "specs": [],
+        "plans": "All plans."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Manus agent",
@@ -455,6 +495,42 @@
       "AI browsers can be tricked by hidden instructions on websites, so be careful on unknown sites.",
       "Agents can make mistakes. Check the result before you send, post or pay for anything."
     ],
+    "models": [
+      {
+        "name": "Perplexity's models",
+        "maker": "Perplexity and partners",
+        "kind": "auto",
+        "description": "Comet's assistant runs on the same models as Perplexity. On most plans it routes each request to a suitable model.",
+        "howItWorks": [
+          "Ask the Comet Assistant about a page or give it a task.",
+          "It reads your tabs and the web.",
+          "It answers, or clicks and fills forms for you after asking permission."
+        ],
+        "goodFor": [
+          "Summarising pages",
+          "Doing web tasks for you"
+        ],
+        "specs": [],
+        "plans": "Free and paid Perplexity plans."
+      },
+      {
+        "name": "Max Assistant",
+        "maker": "Perplexity",
+        "kind": "auto",
+        "description": "Comet's top mode. Perplexity says it is powered by cutting-edge reasoning models that route each request, for higher completion rates on complex tasks.",
+        "howItWorks": [
+          "Turn on Max Assistant.",
+          "It uses stronger reasoning models.",
+          "It handles longer, harder tasks across tabs."
+        ],
+        "goodFor": [
+          "Complex, multi-step web tasks"
+        ],
+        "specs": [],
+        "plans": "Perplexity Max ($200/month)."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Comet Assistant",

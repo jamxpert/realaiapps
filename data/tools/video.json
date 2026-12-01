@@ -912,6 +912,41 @@
       "Plans limit video length and the number of videos per month.",
       "Sources disagree on whether there is a free plan or only a trial."
     ],
+    "models": [
+      {
+        "name": "Sora 2 (AI B-roll)",
+        "maker": "OpenAI",
+        "kind": "video",
+        "description": "Submagic's changelog says it rebuilt its AI B-roll feature around OpenAI's Sora 2, which generates cinematic clips that match your script.",
+        "howItWorks": [
+          "Turn on AI B-roll for your video.",
+          "Submagic reads your script and picks moments for B-roll.",
+          "Sora 2 generates matching clips that are added to the edit."
+        ],
+        "goodFor": [
+          "Cinematic B-roll for Shorts and Reels"
+        ],
+        "specs": [],
+        "plans": "Paid plans; AI video B-roll may need a higher plan."
+      },
+      {
+        "name": "Submagic's caption AI",
+        "maker": "Submagic",
+        "kind": "voice",
+        "description": "Submagic's own captioning turns speech into animated captions with highlights and emojis.",
+        "howItWorks": [
+          "Upload a video.",
+          "Submagic transcribes the speech.",
+          "It styles the captions with highlights, emojis and zooms."
+        ],
+        "goodFor": [
+          "Animated captions"
+        ],
+        "specs": [],
+        "plans": "All plans."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "Submagic turns your speech into text with AI, then times each word and styles it with animations, emojis and highlights."
     ],

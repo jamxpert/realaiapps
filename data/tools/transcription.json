@@ -145,6 +145,46 @@
       "Works best in English. Other languages are limited.",
       "Free conversations are limited to 30 minutes."
     ],
+    "models": [
+      {
+        "name": "Anthropic (Claude)",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "Otter's official subprocessor list names Anthropic as a backend provider for its AI features, such as summaries and Otter Chat. Otter says Anthropic can't train on customer data and doesn't store data sent through its API.",
+        "howItWorks": [
+          "The tool records the meeting and its own speech-to-text turns the audio into a transcript.",
+          "The transcript is sent to the AI model with instructions (summarise, list action items).",
+          "The model writes the summary or answers your question, and the tool shows it next to the transcript."
+        ],
+        "goodFor": [
+          "Meeting summaries",
+          "Asking questions about your meetings"
+        ],
+        "specs": [],
+        "plans": "AI features on Otter's free and paid plans (limits differ by plan).",
+        "limits": [
+          "The company names the provider, not the exact model version."
+        ]
+      },
+      {
+        "name": "Otter's own speech recognition",
+        "maker": "Otter.ai",
+        "kind": "voice",
+        "description": "The live transcript itself is made by Otter's own speech-to-text system, which also labels who is speaking.",
+        "howItWorks": [
+          "Otter joins or records the meeting.",
+          "It turns speech into text in real time.",
+          "It labels speakers and adds timestamps."
+        ],
+        "goodFor": [
+          "Live transcripts",
+          "Searchable meeting notes"
+        ],
+        "specs": [],
+        "plans": "All plans."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Otter meeting agent",
@@ -243,6 +283,30 @@
       "AI features on the paid plan use credits.",
       "The free plan has limited storage and summaries."
     ],
+    "models": [
+      {
+        "name": "OpenAI and Anthropic models",
+        "maker": "OpenAI and Anthropic",
+        "kind": "text",
+        "description": "Fireflies' Slack Marketplace listing says it uses OpenAI and Anthropic models for its AI features, with zero data retention agreements, so the providers don't keep or train on your data.",
+        "howItWorks": [
+          "The tool records the meeting and its own speech-to-text turns the audio into a transcript.",
+          "The transcript is sent to the AI model with instructions (summarise, list action items).",
+          "The model writes the summary or answers your question, and the tool shows it next to the transcript."
+        ],
+        "goodFor": [
+          "Summaries and action items",
+          "AskFred questions about meetings",
+          "AI Skills"
+        ],
+        "specs": [],
+        "plans": "Free plan includes transcription, summaries and search; paid plans unlock AI Skills and more.",
+        "limits": [
+          "The company names the provider, not the exact model version."
+        ]
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "AskFred",
@@ -349,6 +413,29 @@
       "The free plan limits each recording to a few minutes.",
       "Accuracy drops with noisy audio or mixed languages."
     ],
+    "models": [
+      {
+        "name": "Claude (Anthropic)",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "Notta's LLM security page says it uses Anthropic's Claude models for its AI summary feature. Notta says your data isn't used to train the model and is deleted from the provider after up to 30 days.",
+        "howItWorks": [
+          "The tool records the meeting and its own speech-to-text turns the audio into a transcript.",
+          "The transcript is sent to the AI model with instructions (summarise, list action items).",
+          "The model writes the summary or answers your question, and the tool shows it next to the transcript."
+        ],
+        "goodFor": [
+          "AI meeting summaries",
+          "Notta Brain answers about your recordings"
+        ],
+        "specs": [],
+        "plans": "Free plan includes AI credits to try it; paid plans get more.",
+        "limits": [
+          "Notta's page mentions Claude 3 and has no date, so the version may have changed"
+        ]
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Notta Brain",
@@ -445,6 +532,45 @@
       "Action items and Ask Fathom need a paid plan.",
       "Tell people when a meeting is being recorded. In many places recording without consent is illegal."
     ],
+    "models": [
+      {
+        "name": "Anthropic, OpenAI and Google models",
+        "maker": "Anthropic, OpenAI, Google",
+        "kind": "text",
+        "description": "Fathom names Anthropic and OpenAI as its AI sub-processors (its trust page also lists Google). It says none of them may train on your data.",
+        "howItWorks": [
+          "The tool records the meeting and its own speech-to-text turns the audio into a transcript.",
+          "The transcript is sent to the AI model with instructions (summarise, list action items).",
+          "The model writes the summary or answers your question, and the tool shows it next to the transcript."
+        ],
+        "goodFor": [
+          "Meeting summaries",
+          "Ask Fathom questions across meetings"
+        ],
+        "specs": [],
+        "plans": "Free plan and paid plans.",
+        "limits": [
+          "The company names the provider, not the exact model version."
+        ]
+      },
+      {
+        "name": "Fathom's own AI models",
+        "maker": "Fathom",
+        "kind": "text",
+        "description": "Fathom also has its own models. By default it improves them with de-identified customer data; you can opt out in My Settings.",
+        "howItWorks": [
+          "Fathom removes personal details from meeting data.",
+          "It uses that data to improve its own models.",
+          "You can switch this off in settings."
+        ],
+        "goodFor": [
+          "Fathom-specific features like highlights and action items"
+        ],
+        "specs": [],
+        "plans": "All plans (opt-out available)."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Ask Fathom",

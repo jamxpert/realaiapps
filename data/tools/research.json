@@ -609,6 +609,29 @@
       "Mainly for academic research.",
       "Free use is limited."
     ],
+    "models": [
+      {
+        "name": "Claude Opus (for reports)",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "In December 2025 Elicit tested Claude Opus 4.5 against other top models and found its research reports were better supported by the sources. It switched Pro, Teams and Enterprise users to Opus.",
+        "howItWorks": [
+          "You ask a research question.",
+          "Elicit searches papers and pulls out the key data.",
+          "The model writes a report where each claim is linked to a paper."
+        ],
+        "goodFor": [
+          "Research reports",
+          "Pulling data from papers"
+        ],
+        "specs": [],
+        "plans": "Pro, Teams and Enterprise.",
+        "limits": [
+          "Elicit's model choice may have changed since its December 2025 update"
+        ]
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "Research Agent",
@@ -710,6 +733,29 @@
       "Explanations can miss details; check important points in the paper.",
       "The free plan has daily limits."
     ],
+    "models": [
+      {
+        "name": "Pro and Expert model tiers",
+        "maker": "SciSpace (providers not disclosed)",
+        "kind": "text",
+        "description": "SciSpace's agent offers two levels of AI models, Pro and Expert, working over its index of scientific papers. SciSpace doesn't say which companies make the models.",
+        "howItWorks": [
+          "Ask a research question or upload a paper.",
+          "The agent searches its paper database.",
+          "The chosen model tier writes the answer with citations."
+        ],
+        "goodFor": [
+          "Literature reviews",
+          "Explaining papers"
+        ],
+        "specs": [],
+        "plans": "Higher tiers on paid plans.",
+        "limits": [
+          "Model makers aren't disclosed"
+        ]
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "agents": [
       {
         "name": "SciSpace Agent",

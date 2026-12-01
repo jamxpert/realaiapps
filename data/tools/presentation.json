@@ -177,6 +177,42 @@
       "No free plan, only a 14-day trial that needs a card.",
       "Less freedom than PowerPoint if you want a custom layout."
     ],
+    "models": [
+      {
+        "name": "Claude (text)",
+        "maker": "Anthropic",
+        "kind": "text",
+        "description": "Beautiful.ai's help article \"What Powers Beautiful.ai's Generative AI?\" says it uses Anthropic's Claude for text. (When DesignerBot launched in 2023 it used OpenAI.)",
+        "howItWorks": [
+          "You select text or type a request.",
+          "The tool sends it, with instructions, to the AI model.",
+          "The model writes suggestions and the tool shows them for you to accept or reject."
+        ],
+        "goodFor": [
+          "Writing slides from a prompt",
+          "Rewriting slide text"
+        ],
+        "specs": [],
+        "plans": "All plans (no free plan; 14-day free trial)."
+      },
+      {
+        "name": "Imagen (images)",
+        "maker": "Google",
+        "kind": "image",
+        "description": "The same help article says Beautiful.ai uses Google's Imagen for AI images in presentations.",
+        "howItWorks": [
+          "You upload a photo or describe the image you want.",
+          "The model analyses the picture or builds a new one from your words.",
+          "The tool returns the result to edit or download."
+        ],
+        "goodFor": [
+          "Images for slides"
+        ],
+        "specs": [],
+        "plans": "All plans (no free plan; 14-day free trial)."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "Beautiful.ai uses smart templates that redesign themselves as you add content, so slides stay neat. Its AI can also create a draft deck from a description."
     ],
@@ -252,6 +288,41 @@
       "Free exports may have a watermark.",
       "It makes diagrams, not full slide decks."
     ],
+    "models": [
+      {
+        "name": "Z-Image-Turbo (for some pictures)",
+        "maker": "Alibaba (Tongyi-MAI)",
+        "kind": "image",
+        "description": "Napkin's privacy policy says that for some slide pictures and backgrounds it may run Z-Image-Turbo, an open-weight image model from Alibaba's Tongyi-MAI team, on Google Cloud servers that Napkin operates.",
+        "howItWorks": [
+          "You upload a photo or describe the image you want.",
+          "The model analyses the picture or builds a new one from your words.",
+          "The tool returns the result to edit or download."
+        ],
+        "goodFor": [
+          "Pictures and backgrounds for slides"
+        ],
+        "specs": [],
+        "plans": "All plans."
+      },
+      {
+        "name": "Napkin's visual generation",
+        "maker": "Napkin (models not disclosed)",
+        "kind": "auto",
+        "description": "Napkin's main feature, turning text into diagrams and infographics, picks key ideas from your text and lays them out as visuals. Napkin doesn't say which language model it uses for this.",
+        "howItWorks": [
+          "Paste or write your text.",
+          "Napkin finds the key points and relationships.",
+          "It offers several diagram styles to choose from and edit."
+        ],
+        "goodFor": [
+          "Diagrams and infographics from text"
+        ],
+        "specs": [],
+        "plans": "Free and paid plans."
+      }
+    ],
+    "modelsCheckedOn": "2026-12-01",
     "howItWorks": [
       "Napkin reads your text and suggests diagrams, flowcharts and infographics that explain it. You pick one and change the colours, icons and words."
     ],
