@@ -140,6 +140,17 @@ and `productivity.json`. The file a tool is in sets its category.
 To update a price, change `cheapestPaidPlan` (and `otherPlans` if needed), then **set `priceCheckedOn` to
 today's date**. The site shows that date next to every price.
 
+Every tool also gets these pages automatically, built from the tool data (nothing to write by hand):
+
+- `/tools/<slug>/alternatives`: the other tools in its category, compared ("ChatGPT alternatives").
+- `/tools/category/<category>`: every tool in a category ("Best AI image generators").
+- `/tools/free`: every tool with a free plan.
+- FAQ answers for "Is X free?", "How much does X cost?", "Which AI models does X use?" and
+  "What are the best alternatives to X?" on the tool page, unless the tool's own `faq` already asks them.
+- An entry in `/llms.txt`, the site map for AI search engines.
+
+Page titles carry the year from `priceCheckedOn`, so keep that date current.
+
 To add a tool, copy an existing entry in the right category file and change every field. Every tool needs a
 full guide, because the tool page shows it:
 
@@ -250,6 +261,16 @@ Email forwarding (Cloudflare Email Routing) is separate from the site, so deploy
 
 Everything below is in `data/site.ts`, and is off while its value is empty. After a change, push to
 GitHub (or run `npm run build` to test). If a value looks wrong, the build stops and says which one.
+
+### Google Search Console and Bing Webmaster Tools
+
+These tell you which searches show your pages, and let you ask Google and Bing to index new pages.
+
+1. Google: go to search.google.com/search-console, add `https://realaiapps.com` as a **URL prefix**
+   property, choose **HTML tag**, and copy only the `content="..."` value into `searchConsole.google`.
+2. Bing: go to bing.com/webmasters, add the site, choose **HTML Meta Tag**, and copy the
+   `msvalidate.01` value into `searchConsole.bing`. (Bing can also import the site from Google.)
+3. Push, then click **Verify** in each tool and submit `https://realaiapps.com/sitemap.xml`.
 
 ### Newsletter (Brevo or Mailchimp)
 

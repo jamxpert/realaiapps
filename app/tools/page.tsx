@@ -3,14 +3,14 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Container } from "@/components/Container";
 import { ToolsDirectory } from "@/components/ToolsDirectory";
-import { categories, categoryInfo, toToolSummary } from "@/lib/tool-utils";
+import { categories, categoryInfo, categoryPath, toToolSummary } from "@/lib/tool-utils";
+import { checkedYear } from "@/lib/tool-seo";
 import { tools } from "@/lib/tools";
 import { JsonLd, breadcrumbSchema, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "AI Tools Directory: The Best AI Tool for Every Job",
-  description:
-    "The best AI tools for chat, writing, coding, prompts, images, video editing, voice-overs, music, transcription, slides, research and automation, with guides and prices.",
+  title: `AI Tools Directory (${checkedYear(tools)}): ${tools.length} Best AI Tools for Every Job`,
+  description: `The best AI tool for every job: ${tools.length} AI tools for chat, writing, coding, images, video, voice, music and research, with prices, models and guides.`,
   path: "/tools",
 });
 
@@ -34,6 +34,12 @@ export default function ToolsPage() {
         {tools.length} AI tools, grouped by the job they do best. Every tool has a full guide: what it is,
         how to use it step by step, tips, limits, and what the cheapest plan costs.
       </p>
+      <p className="mt-3 max-w-2xl">
+        Only want free tools?{" "}
+        <Link href="/tools/free" className="font-semibold text-accent hover:underline">
+          See all {tools.filter((t) => t.freePlan).length} free AI tools
+        </Link>
+      </p>
       <p className="mt-2 max-w-2xl text-sm text-muted">
         Tools marked &quot;Sponsored&quot; paid for their placement. Sponsorship never changes our
         ratings or reviews.
@@ -47,7 +53,11 @@ export default function ToolsPage() {
           {jobs.map(({ category, info, pick, others }) => (
             <li key={category} className="rounded-2xl border border-line p-4">
               <p className="text-sm font-semibold text-muted">{info.label}</p>
-              <h3 className="mt-0.5 font-bold">{info.job}</h3>
+              <h3 className="mt-0.5 font-bold">
+                <Link href={categoryPath(category)} className="hover:text-accent hover:underline">
+                  {info.job}
+                </Link>
+              </h3>
               {pick && (
                 <p className="mt-2">
                   <span className="text-sm text-muted">Our pick: </span>

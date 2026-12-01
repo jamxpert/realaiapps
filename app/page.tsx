@@ -13,8 +13,8 @@ import { sortTools } from "@/lib/tool-utils";
 import { tools } from "@/lib/tools";
 
 export const metadata: Metadata = pageMetadata({
-  title: `${site.name}: ${site.tagline}`,
-  description: site.description,
+  title: `${site.name}: Find the Best AI Tools, Prices and How-To Guides`,
+  description: `Find the right AI tool for any job: ${tools.length} AI tools with dated prices, free plans, AI models, alternatives and how-to guides in English and Roman Urdu.`,
   path: "/",
   absoluteTitle: true,
 });

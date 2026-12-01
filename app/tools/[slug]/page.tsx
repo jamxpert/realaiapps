@@ -12,8 +12,18 @@ import { ToolLinkButton } from "@/components/ToolLinkButton";
 import { getArticlesForTool, typeConfig } from "@/lib/content";
 import { formatDate } from "@/lib/format";
 import {
+  allAlternatives,
+  alternativesPath,
+  checkedYear,
+  faqSchema,
+  metaDescription,
+  toolFaq,
+} from "@/lib/tool-seo";
+import {
+  type Category,
   categoryInfo,
   categoryLabels,
+  categoryPath,
   internationalCardLabel,
   modelKindLabels,
   toolLink,
@@ -35,13 +45,36 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const tool = getTool((await params).slug);
   if (!tool) return {};
+  const extras = [tool.models.length > 0 && "AI models", tool.agents.length > 0 && "agents"].filter(Boolean).join(", ");
   return pageMetadata({
     hasOwnImage: true,
-    title: `${tool.name}: How to Use It, Features and Pricing`,
-    description: `${tool.shortDescription} Best for: ${tool.bestFor}. Step-by-step guide, tips and prices.`.slice(0, 155),
+    title: `${tool.name} (${checkedYear([tool])}): Pricing, Features & How to Use It`,
+    description: metaDescription(
+      `${tool.shortDescription} ${tool.freePlan ? "Free plan available" : "No free plan"}; paid from ${tool.cheapestPaidPlan}. Guide, ${extras ? `${extras}, ` : ""}tips and alternatives.`,
+    ),
     path: `/tools/${tool.slug}`,
   });
 }
+
+// Google's recognised software categories for SoftwareApplication data.
+const schemaAppCategory: Record<Category, string> = {
+  chatbot: "BusinessApplication",
+  agents: "BusinessApplication",
+  writing: "BusinessApplication",
+  coding: "DeveloperApplication",
+  prompting: "DeveloperApplication",
+  image: "DesignApplication",
+  design: "DesignApplication",
+  video: "MultimediaApplication",
+  "video-generation": "MultimediaApplication",
+  voice: "MultimediaApplication",
+  music: "MultimediaApplication",
+  transcription: "BusinessApplication",
+  presentation: "BusinessApplication",
+  research: "EducationalApplication",
+  automation: "BusinessApplication",
+  productivity: "BusinessApplication",
+};
 
 function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
   return (
@@ -74,7 +107,13 @@ export default async function ToolPage({ params }: Props) {
   const alternatives = getAlternatives(tool);
   const isTopPick = categoryInfo[tool.category].topPick === tool.slug;
   const path = `/tools/${tool.slug}`;
-  const crumbs = [{ label: "Home", href: "/" }, { label: "Tools", href: "/tools" }, { label: tool.name }];
+  const crumbs = [
+    { label: "Home", href: "/" },
+    { label: "Tools", href: "/tools" },
+    { label: categoryInfo[tool.category].plural, href: categoryPath(tool.category) },
+    { label: tool.name },
+  ];
+  const faq = toolFaq(tool);
   // Facts from data/tools only. No rating until we have reviewed the tool.
   const app: JsonLdObject = {
     "@type": "SoftwareApplication",
@@ -82,22 +121,13 @@ export default async function ToolPage({ params }: Props) {
     description: tool.shortDescription,
     url: absoluteUrl(path),
     sameAs: tool.website,
-    applicationCategory: `${categoryLabels[tool.category]} application`,
-    operatingSystem: "Web",
+    applicationCategory: schemaAppCategory[tool.category],
+    applicationSubCategory: categoryInfo[tool.category].plural,
+    operatingSystem: tool.platforms ? tool.platforms.slice(0, 5).join(", ") : "Web",
     ...(tool.freePlan ? { offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } } : {}),
   };
   const schemas: JsonLdObject[] = [breadcrumbSchema(crumbs, path), app];
-  if (tool.faq.length > 0) {
-    schemas.push({
-      "@type": "FAQPage",
-      "@id": `${absoluteUrl(path)}#faq`,
-      mainEntity: tool.faq.map((f) => ({
-        "@type": "Question",
-        name: f.question,
-        acceptedAnswer: { "@type": "Answer", text: f.answer },
-      })),
-    });
-  }
+  if (faq.length > 0) schemas.push(faqSchema(faq, absoluteUrl(path)));
 
   const facts: [string, string][] = [
     ["Category", categoryLabels[tool.category]],
@@ -118,7 +148,7 @@ export default async function ToolPage({ params }: Props) {
     ["pricing", "Pricing", true],
     ["platforms", "Where it works", tool.platforms !== undefined || tool.integrations !== undefined],
     ["privacy", "Privacy", tool.privacy !== undefined],
-    ["faq", "FAQ", tool.faq.length > 0],
+    ["faq", "FAQ", faq.length > 0],
     ["alternatives", "Alternatives", alternatives.length > 0],
   ];
 
@@ -385,9 +415,9 @@ export default async function ToolPage({ params }: Props) {
         </dl>
       </Section>
 
-      {tool.faq.length > 0 && (
+      {faq.length > 0 && (
         <Section id="faq" title={`${tool.name} FAQ`}>
-          <FAQ items={tool.faq} />
+          <FAQ items={faq} />
         </Section>
       )}
 
@@ -395,8 +425,12 @@ export default async function ToolPage({ params }: Props) {
         <Section id="alternatives" title={`Alternatives to ${tool.name}`}>
           <p className="mt-2 text-muted">
             Other tools to {categoryInfo[tool.category].job.toLowerCase()}.{" "}
-            <Link href={`/tools?category=${tool.category}`} className="font-semibold text-accent hover:underline">
-              See all {categoryLabels[tool.category].toLowerCase()} tools
+            <Link href={alternativesPath(tool)} className="font-semibold text-accent hover:underline">
+              Compare all {allAlternatives(tool).length} {tool.name} alternatives
+            </Link>
+            {" · "}
+            <Link href={categoryPath(tool.category)} className="font-semibold text-accent hover:underline">
+              See all {categoryInfo[tool.category].plural.toLowerCase().replace(/^ai /, "AI ")}
             </Link>
           </p>
           <ul className="mt-4 grid gap-4 sm:grid-cols-2">

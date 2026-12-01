@@ -23,7 +23,10 @@ interface PageMetadataInput {
  * Full metadata for a page. Next merges Open Graph shallowly, so every page
  * sets all of it here instead of relying on the root layout.
  */
-export function pageMetadata({ title, description, path, hasOwnImage = false, absoluteTitle = false, article }: PageMetadataInput): Metadata {
+export function pageMetadata({ title, description, path, hasOwnImage = false, absoluteTitle: forceAbsolute = false, article }: PageMetadataInput): Metadata {
+  // Search results cut titles at about 60 characters, so long titles drop the "| RealAIApps" suffix
+  // to keep the words people searched for visible.
+  const absoluteTitle = forceAbsolute || title.length + site.name.length + 3 > 62;
   const shareTitle = absoluteTitle ? title : `${title} | ${site.name}`;
   // Setting openGraph on a page drops the image inherited from app/opengraph-image.tsx,
   // so name it here. Routes with their own opengraph-image.tsx must not: it would win over theirs.

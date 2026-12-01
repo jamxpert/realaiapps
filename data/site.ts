@@ -14,6 +14,7 @@ const nav: NavLink[] = [
 ];
 
 const footerNav: NavLink[] = [
+  { label: "Free AI Tools", href: "/tools/free" },
   { label: "About", href: "/about" },
   { label: "How We Test", href: "/how-we-test" },
   { label: "Contact", href: "/contact" },
@@ -50,6 +51,14 @@ export const site = {
     formUrl: "",
     // The name of the email field in that embed code. Brevo and Mailchimp both use "EMAIL".
     emailFieldName: "EMAIL",
+  },
+
+  searchConsole: {
+    // Paste only the content="..." value of each verification meta tag. Empty = no tag.
+    // Google Search Console: search.google.com/search-console > Add property > URL prefix > HTML tag.
+    google: "",
+    // Bing Webmaster Tools: bing.com/webmasters > Add site > HTML Meta Tag (the msvalidate.01 value).
+    bing: "",
   },
 
   analytics: {

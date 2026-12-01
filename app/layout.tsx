@@ -19,6 +19,11 @@ export const metadata: Metadata = {
   openGraph: { siteName: site.name, locale: "en_US", type: "website" },
   twitter: { card: "summary_large_image" },
   alternates: { types: { "application/rss+xml": [{ url: "/feed.xml", title: `${site.name} RSS feed` }] } },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
+  verification: {
+    ...(site.searchConsole.google ? { google: site.searchConsole.google } : {}),
+    ...(site.searchConsole.bing ? { other: { "msvalidate.01": site.searchConsole.bing } } : {}),
+  },
 };
 
 export const viewport: Viewport = { themeColor: "#0a0506" };

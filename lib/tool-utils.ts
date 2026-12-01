@@ -27,6 +27,8 @@ export type Category = (typeof categories)[number];
 interface CategoryInfo {
   /** Short label for chips and cards. */
   label: string;
+  /** Plural name people search for, used as the category page heading. */
+  plural: string;
   /** The job, the way a reader would say it. */
   job: string;
   /** Our first pick for this job. Must be a tool in this category (checked at build time). */
@@ -35,23 +37,28 @@ interface CategoryInfo {
 
 /** One entry per category, in the order they are shown. */
 export const categoryInfo: Record<Category, CategoryInfo> = {
-  chatbot: { label: "Chatbot", job: "Ask questions and get help with anything", topPick: "chatgpt" },
-  agents: { label: "AI agents", job: "Hand off whole tasks to an agent", topPick: "manus" },
-  writing: { label: "Writing", job: "Write, rewrite and fix grammar", topPick: "claude" },
-  coding: { label: "Coding", job: "Write code or build an app", topPick: "cursor" },
-  prompting: { label: "Prompting", job: "Write, test and improve prompts", topPick: "google-ai-studio" },
-  image: { label: "Image", job: "Make images from text", topPick: "midjourney" },
-  design: { label: "Design", job: "Design posts, thumbnails and graphics", topPick: "canva" },
-  video: { label: "Video editing", job: "Edit videos, add captions and cut clips", topPick: "capcut" },
-  "video-generation": { label: "Video generation", job: "Make videos from text or a photo", topPick: "kling-ai" },
-  voice: { label: "Voice", job: "Make voice-overs and text to speech", topPick: "elevenlabs" },
-  music: { label: "Music", job: "Make songs and background music", topPick: "suno" },
-  transcription: { label: "Transcription", job: "Turn audio into text and take meeting notes", topPick: "turboscribe" },
-  presentation: { label: "Presentation", job: "Make slides and presentations", topPick: "gamma" },
-  research: { label: "Research", job: "Research with real sources", topPick: "perplexity" },
-  automation: { label: "Automation", job: "Connect apps and automate work", topPick: "zapier" },
-  productivity: { label: "Productivity", job: "Organise notes, tasks and documents", topPick: "notion" },
+  chatbot: { label: "Chatbot", plural: "AI Chatbots", job: "Ask questions and get help with anything", topPick: "chatgpt" },
+  agents: { label: "AI agents", plural: "AI Agents", job: "Hand off whole tasks to an agent", topPick: "manus" },
+  writing: { label: "Writing", plural: "AI Writing Tools", job: "Write, rewrite and fix grammar", topPick: "claude" },
+  coding: { label: "Coding", plural: "AI Coding Tools", job: "Write code or build an app", topPick: "cursor" },
+  prompting: { label: "Prompting", plural: "AI Prompt Tools", job: "Write, test and improve prompts", topPick: "google-ai-studio" },
+  image: { label: "Image", plural: "AI Image Generators", job: "Make images from text", topPick: "midjourney" },
+  design: { label: "Design", plural: "AI Design Tools", job: "Design posts, thumbnails and graphics", topPick: "canva" },
+  video: { label: "Video editing", plural: "AI Video Editors", job: "Edit videos, add captions and cut clips", topPick: "capcut" },
+  "video-generation": { label: "Video generation", plural: "AI Video Generators", job: "Make videos from text or a photo", topPick: "kling-ai" },
+  voice: { label: "Voice", plural: "AI Voice Generators", job: "Make voice-overs and text to speech", topPick: "elevenlabs" },
+  music: { label: "Music", plural: "AI Music Generators", job: "Make songs and background music", topPick: "suno" },
+  transcription: { label: "Transcription", plural: "AI Transcription Tools", job: "Turn audio into text and take meeting notes", topPick: "turboscribe" },
+  presentation: { label: "Presentation", plural: "AI Presentation Makers", job: "Make slides and presentations", topPick: "gamma" },
+  research: { label: "Research", plural: "AI Research Tools", job: "Research with real sources", topPick: "perplexity" },
+  automation: { label: "Automation", plural: "AI Automation Tools", job: "Connect apps and automate work", topPick: "zapier" },
+  productivity: { label: "Productivity", plural: "AI Productivity Tools", job: "Organise notes, tasks and documents", topPick: "notion" },
 };
+
+/** The page that lists every tool in a category. */
+export function categoryPath(category: Category): string {
+  return `/tools/category/${category}`;
+}
 
 export const categoryLabels = Object.fromEntries(
   categories.map((c) => [c, categoryInfo[c].label]),
