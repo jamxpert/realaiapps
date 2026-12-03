@@ -277,7 +277,8 @@
     "pricingNote": "US prices. App store prices in Pakistan may be different.",
     "priceCheckedOn": "2026-11-24",
     "urduSupport": "unknown",
-    "needsInternationalCard": "unknown"
+    "needsInternationalCard": "unknown",
+    "reviewSlug": "perplexity-review"
   },
   {
     "slug": "notebooklm",
@@ -442,7 +443,8 @@
     "pricingNote": "US prices.",
     "priceCheckedOn": "2026-11-28",
     "urduSupport": "unknown",
-    "needsInternationalCard": "unknown"
+    "needsInternationalCard": "unknown",
+    "reviewSlug": "notebooklm-review"
   },
   {
     "slug": "consensus",

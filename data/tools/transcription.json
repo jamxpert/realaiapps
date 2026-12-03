@@ -232,7 +232,8 @@
     "pricingNote": "US prices, per user.",
     "priceCheckedOn": "2026-11-28",
     "urduSupport": "unknown",
-    "needsInternationalCard": "unknown"
+    "needsInternationalCard": "unknown",
+    "reviewSlug": "otter-ai-review"
   },
   {
     "slug": "fireflies-ai",

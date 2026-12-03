@@ -216,7 +216,8 @@
     "pricingNote": "US prices. Plus includes only Cursor's own models. On Premium and above, outside models (Claude, GPT, Gemini) are billed separately at API prices from prepaid credit. People on the older Pro plans keep them until they switch.",
     "priceCheckedOn": "2026-11-30",
     "urduSupport": "unknown",
-    "needsInternationalCard": "unknown"
+    "needsInternationalCard": "unknown",
+    "reviewSlug": "cursor-review"
   },
   {
     "slug": "github-copilot",
@@ -1025,7 +1026,8 @@
     "pricingNote": "US prices. Yearly billing gives two months free.",
     "priceCheckedOn": "2026-11-28",
     "urduSupport": "unknown",
-    "needsInternationalCard": "unknown"
+    "needsInternationalCard": "unknown",
+    "reviewSlug": "lovable-review"
   },
   {
     "slug": "v0",

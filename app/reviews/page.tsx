@@ -19,7 +19,7 @@ export default function ReviewsPage() {
       crumb="Reviews"
       path="/reviews"
       title="AI Tool Reviews"
-      intro="We use each tool ourselves before we review it. Every review lists real cons and the date we checked the price."
+      intro="Every review lists real cons and the date we checked the price. We add hands-on results and a rating once we've tested a tool."
     >
       {reviews.length > 0 ? (
         <FilteredArticles

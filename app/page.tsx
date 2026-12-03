@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const testingPoints = [
-  { title: "We use every tool", text: "We try each tool on real tasks before we write about it." },
+  { title: "Ratings come from testing", text: "We only give a rating after we've used a tool on real tasks." },
   { title: "Prices have dates", text: "Every price shows the day we checked it, so you know how fresh it is." },
   { title: "Real cons, always", text: "Every review lists what didn't work, not only what did." },
   { title: "Sponsors don't buy ratings", text: "Sponsored tools are labelled, and payment never changes a verdict." },
@@ -76,8 +76,8 @@ export default function HomePage() {
         <Container className="py-16 sm:py-24">
           <h1 className="max-w-3xl text-4xl font-extrabold tracking-tight sm:text-6xl">{site.tagline}</h1>
           <p className="mt-5 max-w-2xl text-lg text-muted sm:text-xl">
-            Honest reviews, clear comparisons and step-by-step tutorials, in English and Roman Urdu. We
-            test the tools so you know what is worth your time and money.
+            Honest reviews, clear comparisons and step-by-step tutorials, in English and Roman Urdu, with
+            dated prices so you know what is worth your time and money.
           </p>
           <form action="/search" role="search" className="mt-8 flex max-w-xl gap-2">
             <label htmlFor="home-search" className="sr-only">

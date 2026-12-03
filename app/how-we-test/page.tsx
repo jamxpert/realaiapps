@@ -7,18 +7,23 @@ const page = staticPages.howWeTest;
 
 export const metadata = pageMetadata({
   title: page.title,
-  description: "How we test AI tools: we use every tool ourselves, date every price, list real cons and never sell ratings.",
+  description: "How we review AI tools: ratings only after hands-on testing, a date on every price, real cons and no paid ratings.",
   path: page.path,
 });
 
 export default function HowWeTestPage() {
   return (
     <TextPage page={page} intro="The rules we follow for every review, comparison and list on this site.">
-      <h2>1. We use every tool ourselves</h2>
+      <h2>1. Ratings only come from hands-on testing</h2>
       <p>
-        We only write about a tool after we have used it on real tasks: the kind of work our readers do,
-        like writing a CV, making a presentation or editing a video. Each review says what we made, how
-        long we used the tool, and which plan we were on.
+        Every review starts from the tool&apos;s features, plans and official prices, which we check on its
+        own website. Until we have used a tool ourselves on real tasks (the kind of work our readers do,
+        like writing a CV, making a presentation or editing a video), the review says so and shows
+        &quot;Rating coming soon&quot; instead of a score.
+      </p>
+      <p>
+        Once we have tested a tool, we add what we made, how long we used it, which plan we were on, our
+        screenshots and a rating.
       </p>
 
       <h2>2. Every price has a date</h2>
@@ -33,8 +38,9 @@ export default function HowWeTestPage() {
 
       <h2>3. We always list real cons</h2>
       <p>
-        No tool is perfect. Every review has a cons list with problems we actually ran into, not
-        made-up ones to look balanced.
+        No tool is perfect. Every review has a cons list with real limits, such as free plan caps,
+        missing features or known problems, not made-up ones to look balanced. After hands-on testing we
+        add the problems we ran into ourselves.
       </p>
 
       <h2>4. We check what matters in Pakistan</h2>
