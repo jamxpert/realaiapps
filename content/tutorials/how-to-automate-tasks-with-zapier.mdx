@@ -1,0 +1,74 @@
+---
+title: "How to Automate Your First Task with Zapier (No Code)"
+description: "Build your first Zapier automation: pick a trigger, add an action, add an AI step, test it and turn it on. Includes beginner automation ideas."
+slug: how-to-automate-tasks-with-zapier
+type: tutorial
+language: en
+publishedAt: 2026-12-03
+updatedAt: 2026-12-03
+author: RealAIApps
+coverImage: /images/how-to-automate-tasks-with-zapier/cover.png
+coverAlt: "Cover image with the title How to Automate Tasks with Zapier"
+tags: [automation, zapier, no-code]
+tools: [zapier, make, n8n]
+draft: false
+difficulty: beginner
+timeNeeded: "30 minutes"
+faq:
+  - question: "Is Zapier free?"
+    answer: "Zapier's free plan includes 100 tasks per month. A task is one action that runs. Paid plans start from $19.99/month billed yearly."
+  - question: "Zapier, Make or n8n?"
+    answer: "Zapier is the easiest and connects the most apps. Make is cheaper for complex multi-step automations. n8n is free if you host it yourself and suits technical users."
+  - question: "What is a trigger and an action?"
+    answer: "A trigger is the event that starts the automation, like a new form reply. An action is what Zapier does next, like adding a row to a sheet or sending an email."
+---
+
+Zapier connects your apps so repeated work happens by itself. An automation is called a Zap: **when this happens (trigger), do that (action)**.
+
+## What you need
+
+- A [Zapier](https://zapier.com) account (free: 100 tasks a month)
+- Accounts for the apps you want to connect (for example Google Forms, Google Sheets and Gmail)
+
+## Step by step
+
+<Step number={1} title="Pick one repeated task">
+Start small. Good first Zaps:
+- New Google Form reply → add it to Google Sheets and email yourself
+- New email with an attachment → save the attachment to Google Drive
+- New lead from a website form → send a welcome email
+</Step>
+
+<Step number={2} title="Create a Zap and choose a trigger">
+Click Create, then Zap. Choose the trigger app (for example Google Forms) and the event (New Form Response). Sign in to connect your account and pick the form.
+</Step>
+
+<Step number={3} title="Test the trigger">
+Click Test. Zapier pulls in a recent example, such as a form reply, so you can use its fields in the next steps. If there's no data, submit your form once yourself.
+</Step>
+
+<Step number={4} title="Add an action">
+Add a step: choose Google Sheets, then Create Spreadsheet Row. Match each column to a field from the trigger (Name → Name, Email → Email).
+</Step>
+
+<Step number={5} title="Add an AI step (optional)">
+Add an AI step to summarise, sort or write a reply.
+
+<PromptBox>
+Read this customer message and reply with one word: Sales, Support or Other. Message: [INSERT MESSAGE FIELD]
+</PromptBox>
+
+Then add a Filter or Paths step so each category goes to the right place.
+</Step>
+
+<Step number={6} title="Test, name and turn it on">
+Test each step, give the Zap a clear name, and publish it. Check the Zap history over the first few days to make sure it runs correctly.
+
+<Callout type="tip">
+Each action that runs counts as a task. Filters at the start stop the Zap early and save tasks on the free plan.
+</Callout>
+</Step>
+
+## Frequently asked questions
+
+<FAQ />
