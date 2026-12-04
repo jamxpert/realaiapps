@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
-import { ArticleGrid } from "@/components/ArticleCard";
+import { FilteredArticles } from "@/components/FilteredArticles";
 import { EmptyListing, ListingPage } from "@/components/ListingPage";
 import { getArticles, toSummary } from "@/lib/content";
+import { categories, categoryLabels } from "@/lib/tool-utils";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "AI Tool Comparisons",
   description:
-    "Two AI tools compared round by round: free plans, prices, features and which one to pick.",
+    "Two AI tools side by side: free plans, prices, features, AI models and which one to pick. Every AI tool compared with the tools like it.",
   path: "/compare",
 });
 
@@ -18,10 +19,16 @@ export default function ComparePage() {
       crumb="Compare"
       path="/compare"
       title="AI Tool Comparisons"
-      intro="Two tools, the same tasks, round by round. Each comparison ends with a clear answer on which one to pick."
+      intro="Every AI tool compared side by side with the tools like it: free plans, prices, features, AI models and which one to pick."
     >
       {comparisons.length > 0 ? (
-        <ArticleGrid articles={comparisons} headingLevel="h2" priorityFirst />
+        <FilteredArticles
+          articles={comparisons}
+          noun={["comparison", "comparisons"]}
+          filters={[
+            { key: "category", label: "Category", options: categories.map((c) => ({ value: c, label: categoryLabels[c] })) },
+          ]}
+        />
       ) : (
         <EmptyListing>No comparisons yet. Check back soon.</EmptyListing>
       )}

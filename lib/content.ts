@@ -300,7 +300,12 @@ export function toSummary(article: Article): ArticleSummary {
     cover: { ...article.cover, alt: article.coverAlt },
     tags: article.tags,
     toolSlugs: article.toolSlugs,
-    category: article.type === "review" ? getTool(article.toolSlug)?.category : undefined,
+    category:
+      article.type === "review"
+        ? getTool(article.toolSlug)?.category
+        : article.type === "comparison"
+          ? getTool(article.toolA)?.category
+          : undefined,
     difficulty: article.type === "tutorial" ? article.difficulty : undefined,
     blogCategory: article.type === "blog" ? article.category : undefined,
     draft: article.draft,
