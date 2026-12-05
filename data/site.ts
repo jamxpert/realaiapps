@@ -37,7 +37,8 @@ export const site = {
   tagline: "AI apps that do real work.",
   description:
     "Honest AI tool reviews, comparisons and step-by-step tutorials in English and Roman Urdu.",
-  email: "hello@realaiapps.com",
+  // Temporary until a realaiapps.com mailbox is set up.
+  email: "jam.xpert@gmail.com",
   // Change this to the real author name before publishing articles.
   author: { name: "RealAIApps", bio: "" },
   nav,
@@ -68,7 +69,7 @@ export const site = {
 
   adsense: {
     // AdSense publisher ID, like "ca-pub-1234567890123456". Empty = no AdSense script and no ads.txt.
-    clientId: "",
+    clientId: "ca-pub-7485014012994037",
   },
 
   comments: {
