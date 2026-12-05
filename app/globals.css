@@ -204,24 +204,24 @@
   }
   /* Large, top right */
   .page-glows span:nth-child(1) {
-    width: 725px;
-    height: 725px;
+    width: 508px;
+    height: 508px;
     right: -300px;
     top: 10px;
     animation: glow-drift-1 22s ease-in-out infinite alternate;
   }
   /* Medium, bottom left */
   .page-glows span:nth-child(2) {
-    width: 520px;
-    height: 520px;
+    width: 364px;
+    height: 364px;
     left: -260px;
     bottom: -120px;
     animation: glow-drift-2 18s ease-in-out infinite alternate;
   }
   /* Small, middle left */
   .page-glows span:nth-child(3) {
-    width: 360px;
-    height: 360px;
+    width: 252px;
+    height: 252px;
     left: 18%;
     top: 38%;
     opacity: 0.06;
