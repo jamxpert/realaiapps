@@ -53,6 +53,12 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             loads, which made React match the wrong element there (a hydration error). It still runs
             before anything is drawn. */}
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        {/* Soft drifting glows behind every page (desktop only, see globals.css). */}
+        <div aria-hidden="true" className="page-glows">
+          <span />
+          <span />
+          <span />
+        </div>
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-button focus:px-4 focus:py-2 focus:text-white"

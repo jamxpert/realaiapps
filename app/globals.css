@@ -176,3 +176,72 @@
     left: -130px;
   }
 }
+
+/* Soft red glows behind every page, fixed to the screen and drifting slowly. Desktop only:
+   on phones the screen is too small for them and the blur costs battery. */
+.page-glows {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .page-glows {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .page-glows span {
+    position: absolute;
+    border-radius: 9999px;
+    background: var(--button);
+    opacity: 0.1;
+    filter: blur(122px);
+    will-change: transform;
+  }
+  :root:not([data-theme="light"]) .page-glows span {
+    opacity: 0.16;
+  }
+  /* Large, top right */
+  .page-glows span:nth-child(1) {
+    width: 725px;
+    height: 725px;
+    right: -300px;
+    top: 10px;
+    animation: glow-drift-1 22s ease-in-out infinite alternate;
+  }
+  /* Medium, bottom left */
+  .page-glows span:nth-child(2) {
+    width: 520px;
+    height: 520px;
+    left: -260px;
+    bottom: -120px;
+    animation: glow-drift-2 18s ease-in-out infinite alternate;
+  }
+  /* Small, middle left */
+  .page-glows span:nth-child(3) {
+    width: 360px;
+    height: 360px;
+    left: 18%;
+    top: 38%;
+    opacity: 0.06;
+    animation: glow-drift-3 26s ease-in-out infinite alternate;
+  }
+}
+@keyframes glow-drift-1 {
+  from { transform: translate(0, 0); }
+  to { transform: translate(-160px, 120px); }
+}
+@keyframes glow-drift-2 {
+  from { transform: translate(0, 0); }
+  to { transform: translate(140px, -110px); }
+}
+@keyframes glow-drift-3 {
+  from { transform: translate(0, 0); }
+  to { transform: translate(220px, -80px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-glows span {
+    animation: none !important;
+  }
+}
