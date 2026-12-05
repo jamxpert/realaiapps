@@ -29,7 +29,8 @@ export interface ArticleSummary {
   publishedAt: string;
   updatedAt: string;
   readingMinutes: number;
-  cover: { src: string; width: number; height: number; alt: string };
+  /** webp and card are smaller copies of src, when they exist (see lib/images.ts). */
+  cover: { src: string; width: number; height: number; alt: string; webp?: string; card?: string };
   tags: string[];
   toolSlugs: string[];
   /** Reviews only: the category of the reviewed tool. */

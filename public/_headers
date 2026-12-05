@@ -5,6 +5,12 @@
 /_next/static/*
   Cache-Control: public, max-age=31536000, immutable
 
+# Covers, screenshots and logos. Kept for a week; give a changed image a new file name.
+/images/*
+  Cache-Control: public, max-age=604800
+/brand/*
+  Cache-Control: public, max-age=604800
+
 # Social share images are saved without a file extension, so name their type.
 /opengraph-image
   Content-Type: image/png

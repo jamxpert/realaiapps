@@ -98,12 +98,13 @@ export function ArticleLayout({ article, content, headings, translation, related
               <YouTube id={article.videoId} title={article.title} />
             ) : (
               <Image
-                src={article.cover.src}
+                src={article.cover.webp ?? article.cover.src}
                 alt={article.coverAlt}
                 width={article.cover.width}
                 height={article.cover.height}
                 sizes="(min-width: 1024px) 768px, 100vw"
-                priority
+                loading="eager"
+                fetchPriority="high"
                 className="h-auto w-full rounded-2xl border border-line"
               />
             )}

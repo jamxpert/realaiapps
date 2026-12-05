@@ -17,12 +17,13 @@ export function ArticleCard({ article, headingLevel = "h3", priority = false }: 
   return (
     <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface">
       <Image
-        src={article.cover.src}
+        src={article.cover.card ?? article.cover.src}
         alt=""
         width={article.cover.width}
         height={article.cover.height}
         sizes="(min-width: 1024px) 384px, (min-width: 640px) 50vw, 100vw"
-        priority={priority}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : undefined}
         className="aspect-[1200/630] h-auto w-full border-b border-line object-cover"
       />
       <div className="flex flex-1 flex-col p-5">
