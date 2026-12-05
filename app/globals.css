@@ -113,3 +113,66 @@
 :root[data-theme="light"] .site-footer::before {
   opacity: 0.02;
 }
+
+/* Home hero: two soft red glows that drift slowly, in the same colours as the article covers.
+   A large one at the top right and a smaller one at the bottom left. */
+.hero-glow {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  --glow: rgba(140, 26, 34, 0.55);
+}
+:root[data-theme="light"] .hero-glow {
+  --glow: rgba(207, 44, 54, 0.16);
+}
+.hero-glow-tr,
+.hero-glow-bl {
+  position: absolute;
+  z-index: -1;
+  border-radius: 9999px;
+  pointer-events: none;
+  background: radial-gradient(circle, var(--glow) 0%, transparent 68%);
+  will-change: transform;
+}
+.hero-glow-tr {
+  width: 760px;
+  height: 760px;
+  top: -340px;
+  right: -260px;
+  animation: hero-drift-a 18s ease-in-out infinite alternate;
+}
+.hero-glow-bl {
+  width: 440px;
+  height: 440px;
+  bottom: -220px;
+  left: -180px;
+  animation: hero-drift-b 14s ease-in-out infinite alternate;
+}
+@keyframes hero-drift-a {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(-90px, 70px) scale(1.12); }
+}
+@keyframes hero-drift-b {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(80px, -50px) scale(1.15); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-glow-tr,
+  .hero-glow-bl {
+    animation: none;
+  }
+}
+@media (max-width: 640px) {
+  .hero-glow-tr {
+    width: 420px;
+    height: 420px;
+    top: -200px;
+    right: -200px;
+  }
+  .hero-glow-bl {
+    width: 260px;
+    height: 260px;
+    bottom: -140px;
+    left: -130px;
+  }
+}

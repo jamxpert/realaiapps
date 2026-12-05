@@ -72,7 +72,9 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={[websiteSchema(), organization]} />
-      <div className="border-b border-line">
+      <div className="hero-glow border-b border-line">
+        <span aria-hidden="true" className="hero-glow-tr" />
+        <span aria-hidden="true" className="hero-glow-bl" />
         <Container className="py-16 sm:py-24">
           <h1 className="max-w-3xl text-4xl font-extrabold tracking-tight sm:text-6xl">{site.tagline}</h1>
           <p className="mt-5 max-w-2xl text-lg text-muted sm:text-xl">
