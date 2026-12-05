@@ -87,3 +87,29 @@
   --tw-prose-th-borders: var(--line);
   --tw-prose-td-borders: var(--line);
 }
+
+/* Animated glow behind the footer, centred at the bottom of the page. The SVG animates itself.
+   It sits behind the footer content (isolation keeps z-index -1 inside the footer). */
+.site-footer {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.site-footer::before {
+  content: "";
+  width: 1071.754px;
+  height: 1010.468px;
+  background: url(/brand/footer-glow.svg) no-repeat top center;
+  background-size: contain;
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%) translateY(-120px);
+  z-index: -1;
+  pointer-events: none;
+}
+/* The glow is dark red; on the light theme keep it faint. */
+:root[data-theme="light"] .site-footer::before {
+  opacity: 0.1;
+}

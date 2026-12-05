@@ -6,7 +6,7 @@ import { Logo } from "./Logo";
 export function Footer() {
   const social = site.social.filter((link) => link.href !== "");
   return (
-    <footer className="border-t border-line bg-surface">
+    <footer className="site-footer border-t border-line bg-surface">
       <Container className="grid gap-8 py-10 md:grid-cols-2">
         <div>
           <Logo />
