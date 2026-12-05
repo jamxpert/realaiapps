@@ -103,7 +103,7 @@
   background-size: contain;
   display: block;
   position: absolute;
-  top: 0;
+  top: 65%;
   left: 50%;
   transform: translateX(-50%) translateY(-120px);
   z-index: -1;
@@ -111,5 +111,5 @@
 }
 /* The glow is dark red; on the light theme keep it faint. */
 :root[data-theme="light"] .site-footer::before {
-  opacity: 0.1;
+  opacity: 0.02;
 }
