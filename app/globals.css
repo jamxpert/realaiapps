@@ -60,6 +60,14 @@
   }
 }
 
+/* Soft red glow when the pointer is over a card or box. */
+@utility card-hover {
+  transition: box-shadow 200ms ease;
+  &:hover {
+    box-shadow: 4px 0px 20px 0px rgba(232, 65, 66, 0.15);
+  }
+}
+
 /* Article text colors follow the theme tokens. Unlayered, so it wins over the plugin defaults. */
 .prose {
   --tw-prose-body: var(--fg);

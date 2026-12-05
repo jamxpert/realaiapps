@@ -30,7 +30,7 @@ export function NewsletterForm({ language = "en" }: { language?: "en" | "roman-u
   const t = text[language];
 
   return (
-    <section aria-labelledby="newsletter-heading" className="rounded-2xl border border-line bg-surface p-6 sm:p-8">
+    <section aria-labelledby="newsletter-heading" className="rounded-2xl border border-line bg-surface p-6 sm:p-8 card-hover">
       <h2 id="newsletter-heading" className="text-2xl font-bold tracking-tight">
         {t.title}
       </h2>

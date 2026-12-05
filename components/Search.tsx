@@ -3,7 +3,7 @@
 import Fuse from "fuse.js";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useEffect, useId, useMemo, useState } from "react";
+import { type ReactNode, useEffect, useId, useMemo, useState } from "react";
 import type { SearchEntry } from "@/lib/search-types";
 import { Badge } from "./Badge";
 
@@ -96,7 +96,8 @@ export function Search({ autoFocus = true }: { autoFocus?: boolean }) {
         </p>
       )}
 
-      <p aria-live="polite" className="mt-4 text-sm text-muted">
+      {/* Still announced to screen readers when there are no results; the box below shows it visually. */}
+      <p aria-live="polite" className={results.length > 0 ? "mt-4 text-sm text-muted" : "sr-only"}>
         {status}
       </p>
 
@@ -119,15 +120,62 @@ export function Search({ autoFocus = true }: { autoFocus?: boolean }) {
         </ul>
       )}
 
-      {trimmed && index.status === "ready" && results.length === 0 && (
-        <p className="mt-2 text-muted">
-          Check the spelling, try a shorter word, or browse the{" "}
-          <Link href="/tools" className="font-semibold text-accent underline">
-            tools directory
-          </Link>
-          .
-        </p>
+      {!trimmed && index.status !== "error" && (
+        <EmptyState
+          title="No records found"
+          text="Enter a keyword in the field above to see matching reviews, comparisons, tutorials and tools."
+          onPick={update}
+        />
       )}
+
+      {trimmed && index.status === "ready" && results.length === 0 && (
+        <EmptyState
+          title="No records found"
+          text={
+            <>
+              Nothing matched “{trimmed}”. Check the spelling, try a shorter word, or browse the{" "}
+              <Link href="/tools" className="font-semibold text-accent underline">
+                tools directory
+              </Link>
+              .
+            </>
+          }
+          onPick={update}
+        />
+      )}
+    </div>
+  );
+}
+
+const suggestions = ["ChatGPT", "CV", "Presentation", "Video", "Urdu"];
+
+function EmptyState({ title, text, onPick }: { title: string; text: ReactNode; onPick: (value: string) => void }) {
+  return (
+    <div className="mt-6 flex flex-col items-center rounded-2xl border border-dashed border-line px-6 py-12 text-center">
+      {/* A magnifying glass over a blank page: nothing to show yet. */}
+      <svg aria-hidden="true" width="72" height="72" viewBox="0 0 72 72" fill="none" className="text-accent">
+        <rect x="12" y="8" width="36" height="46" rx="6" className="fill-surface" stroke="currentColor" strokeOpacity="0.35" strokeWidth="2.5" />
+        <path d="M20 20h20M20 28h14M20 36h10" stroke="currentColor" strokeOpacity="0.35" strokeWidth="2.5" strokeLinecap="round" />
+        <circle cx="44" cy="42" r="12" className="fill-bg" stroke="currentColor" strokeWidth="3" />
+        <path d="M53 51l9 9" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
+        <path d="M40 38l8 8M48 38l-8 8" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
+      </svg>
+      <h2 className="mt-4 text-xl font-bold">{title}</h2>
+      <p className="mt-2 max-w-md text-muted">{text}</p>
+      <p className="mt-5 text-sm text-muted">Popular searches:</p>
+      <ul className="mt-2 flex flex-wrap justify-center gap-2">
+        {suggestions.map((s) => (
+          <li key={s}>
+            <button
+              type="button"
+              onClick={() => onPick(s)}
+              className="rounded-full border border-line px-3 py-1 text-sm font-semibold hover:border-accent hover:text-accent"
+            >
+              {s}
+            </button>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }

@@ -39,7 +39,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={`${inter.variable} ${sora.variable}`} suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         {/* AdSense asks for this exact tag in the <head> of every page. Off unless adsense.clientId is set. */}
         {features.adsenseClientId && (
           <script
@@ -50,6 +49,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         )}
       </head>
       <body className="flex min-h-dvh flex-col">
+        {/* First in <body>, not in <head>: AdSense inserts its own scripts into <head> before React
+            loads, which made React match the wrong element there (a hydration error). It still runs
+            before anything is drawn. */}
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-button focus:px-4 focus:py-2 focus:text-white"

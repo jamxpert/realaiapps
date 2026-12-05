@@ -5,7 +5,7 @@ import { ToolLinkButton } from "./ToolLinkButton";
 
 export function ToolCard({ tool }: { tool: ToolSummary }) {
   return (
-    <article className="flex h-full flex-col rounded-2xl border border-line bg-surface p-5">
+    <article className="flex h-full flex-col rounded-2xl border border-line bg-surface p-5 card-hover">
       <div className="flex items-start justify-between gap-3">
         <div>
           <h3 className="text-lg font-bold">

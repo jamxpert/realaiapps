@@ -155,7 +155,7 @@ export default function HomePage() {
         <Section id="how-we-test" title="How we test">
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {testingPoints.map((point) => (
-              <li key={point.title} className="rounded-2xl border border-line bg-surface p-5">
+              <li key={point.title} className="rounded-2xl border border-line bg-surface p-5 card-hover">
                 <h3 className="font-bold">{point.title}</h3>
                 <p className="mt-2 text-sm text-muted">{point.text}</p>
               </li>

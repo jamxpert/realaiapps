@@ -51,7 +51,7 @@ export default function ToolsPage() {
         </h2>
         <ul className="mt-4 grid gap-3 md:grid-cols-2">
           {jobs.map(({ category, info, pick, others }) => (
-            <li key={category} className="rounded-2xl border border-line p-4">
+            <li key={category} className="rounded-2xl border border-line p-4 card-hover">
               <p className="text-sm font-semibold text-muted">{info.label}</p>
               <h3 className="mt-0.5 font-bold">
                 <Link href={categoryPath(category)} className="hover:text-accent hover:underline">

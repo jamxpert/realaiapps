@@ -1,6 +1,6 @@
 function List({ title, items, sign }: { title: string; items: string[]; sign: "+" | "−" }) {
   return (
-    <div className="rounded-2xl border border-line p-5">
+    <div className="rounded-2xl border border-line p-5 card-hover">
       <h3 className="text-lg font-bold">{title}</h3>
       <ul className="mt-3 space-y-2">
         {items.map((item) => (

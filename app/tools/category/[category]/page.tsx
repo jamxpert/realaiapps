@@ -100,7 +100,7 @@ export default async function CategoryPage({ params }: Props) {
         {free.length > 0 && `${free.length} of them have a free plan. `}Prices were checked in {year}.
       </p>
 
-      <div className="mt-6 max-w-3xl rounded-2xl border border-line bg-surface p-5">
+      <div className="mt-6 max-w-3xl rounded-2xl border border-line bg-surface p-5 card-hover">
         <p className="text-sm font-semibold text-muted">Our pick</p>
         <p className="mt-1 text-xl font-bold">
           <Link href={`/tools/${pick.slug}`} className="hover:text-accent hover:underline">

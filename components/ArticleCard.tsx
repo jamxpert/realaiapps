@@ -15,7 +15,7 @@ interface Props {
 export function ArticleCard({ article, headingLevel = "h3", priority = false }: Props) {
   const Heading = headingLevel;
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface card-hover">
       <Image
         src={article.cover.card ?? article.cover.src}
         alt=""

@@ -23,7 +23,7 @@ export function PromptBox({ children }: { children: ReactNode }) {
   }
 
   return (
-    <div className="not-prose my-6 overflow-hidden rounded-2xl border border-line bg-surface">
+    <div className="not-prose my-6 overflow-hidden rounded-2xl border border-line bg-surface card-hover">
       <div className="flex items-center justify-between border-b border-line px-4 py-2">
         <span className="text-sm font-semibold text-muted">Prompt</span>
         <button

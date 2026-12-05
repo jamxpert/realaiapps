@@ -7,7 +7,7 @@ interface Verdict {
 
 export function VerdictBox({ verdict, toolName }: { verdict: Verdict; toolName: string }) {
   return (
-    <aside aria-label="Our verdict" className="not-prose my-8 rounded-2xl border border-line bg-surface p-5 sm:p-6">
+    <aside aria-label="Our verdict" className="not-prose my-8 rounded-2xl border border-line bg-surface p-5 sm:p-6 card-hover">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <h2 className="text-xl font-bold">Our verdict on {toolName}</h2>
         <p className="text-lg font-bold">

@@ -167,7 +167,7 @@ export default async function ToolPage({ params }: Props) {
         </p>
       )}
 
-      <div className="mt-6 rounded-2xl border border-line bg-surface p-4">
+      <div className="mt-6 rounded-2xl border border-line bg-surface p-4 card-hover">
         <p>
           <span className="font-semibold">Best for: </span>
           {tool.bestFor}
@@ -239,7 +239,7 @@ export default async function ToolPage({ params }: Props) {
           </p>
           <div className="mt-6 space-y-5">
             {tool.models.map((model) => (
-              <article key={model.name} className="rounded-2xl border border-line p-5">
+              <article key={model.name} className="rounded-2xl border border-line p-5 card-hover">
                 <h3 className="text-xl font-bold">{model.name}</h3>
                 <p className="mt-1 text-sm text-muted">
                   By {model.maker} · {modelKindLabels[model.kind]}
@@ -301,7 +301,7 @@ export default async function ToolPage({ params }: Props) {
           </p>
           <div className="mt-6 space-y-5">
             {tool.agents.map((agent) => (
-              <article key={agent.name} className="rounded-2xl border border-line p-5">
+              <article key={agent.name} className="rounded-2xl border border-line p-5 card-hover">
                 <h3 className="text-xl font-bold">{agent.name}</h3>
                 <p className="mt-2">{agent.description}</p>
                 <p className="mt-4 font-semibold">How it works</p>

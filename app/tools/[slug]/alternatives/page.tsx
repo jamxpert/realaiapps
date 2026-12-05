@@ -94,7 +94,7 @@ export default async function AlternativesPage({ params }: Props) {
         for, so you can pick the right one quickly.
       </p>
 
-      <section aria-labelledby="why" className="mt-8 max-w-3xl rounded-2xl border border-line bg-surface p-5">
+      <section aria-labelledby="why" className="mt-8 max-w-3xl rounded-2xl border border-line bg-surface p-5 card-hover">
         <h2 id="why" className="text-lg font-bold">
           About {tool.name}
         </h2>
@@ -113,7 +113,7 @@ export default async function AlternativesPage({ params }: Props) {
         </h2>
         <ol className="mt-4 space-y-5">
           {alts.map((alt, i) => (
-            <li key={alt.slug} className="rounded-2xl border border-line p-5">
+            <li key={alt.slug} className="rounded-2xl border border-line p-5 card-hover">
               <h3 className="text-xl font-bold">
                 {i + 1}.{" "}
                 <Link href={`/tools/${alt.slug}`} className="hover:text-accent hover:underline">
