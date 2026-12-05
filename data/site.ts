@@ -37,8 +37,7 @@ export const site = {
   tagline: "AI apps that do real work.",
   description:
     "Honest AI tool reviews, comparisons and step-by-step tutorials in English and Roman Urdu.",
-  // Temporary until a realaiapps.com mailbox is set up.
-  email: "jam.xpert@gmail.com",
+  email: "realaiappscheck@gmail.com",
   // Change this to the real author name before publishing articles.
   author: { name: "RealAIApps", bio: "" },
   nav,
