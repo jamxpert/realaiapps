@@ -13,8 +13,8 @@ import { sortTools } from "@/lib/tool-utils";
 import { tools } from "@/lib/tools";
 
 export const metadata: Metadata = pageMetadata({
-  title: `${site.name}: Find the Best AI Tools, Prices and How-To Guides`,
-  description: `Find the right AI tool for any job: ${tools.length} AI tools with dated prices, free plans, AI models, alternatives and how-to guides in English and Roman Urdu.`,
+  title: `${site.name} (Real AI Apps): Best AI Apps, Tools, Prices and Guides`,
+  description: `Real AI Apps helps you find the best AI apps for any job: ${tools.length} AI tools with dated prices, free plans and how-to guides in English and Roman Urdu.`,
   path: "/",
   absoluteTitle: true,
 });
@@ -78,8 +78,9 @@ export default function HomePage() {
         <Container className="py-16 sm:py-24">
           <h1 className="max-w-3xl text-4xl font-extrabold tracking-tight sm:text-6xl">{site.tagline}</h1>
           <p className="mt-5 max-w-2xl text-lg text-muted sm:text-xl">
-            Honest reviews, clear comparisons and step-by-step tutorials, in English and Roman Urdu, with
-            dated prices so you know what is worth your time and money.
+            Real AI Apps finds the best AI apps for real work: honest reviews, clear comparisons and
+            step-by-step tutorials, in English and Roman Urdu, with dated prices so you know what is worth
+            your time and money.
           </p>
           <form action="/search" role="search" className="mt-8 flex max-w-xl gap-2">
             <label htmlFor="home-search" className="sr-only">
@@ -102,6 +103,9 @@ export default function HomePage() {
           <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
             <Link href="/reviews" className="font-semibold text-accent hover:underline">
               Read reviews
+            </Link>
+            <Link href="/best/best-ai-apps" className="font-semibold text-accent hover:underline">
+              Best AI apps
             </Link>
             <Link href="/tools" className="font-semibold text-accent hover:underline">
               Browse AI tools

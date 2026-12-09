@@ -33,6 +33,8 @@ const social: NavLink[] = [
 /** Site-wide settings. */
 export const site = {
   name: "RealAIApps",
+  // Other ways people type the name. Used as alternateName in the site schema so Google links them to this site.
+  alternateNames: ["Real AI Apps", "RealAIApps.com", "Real AI App"],
   url: "https://realaiapps.com",
   tagline: "AI apps that do real work.",
   description:
