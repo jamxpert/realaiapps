@@ -16,6 +16,15 @@
       "Turn notes or a document into slides",
       "Simple one-page websites"
     ],
+    "keywords": [
+      "presentation",
+      "slides",
+      "ppt",
+      "powerpoint",
+      "deck",
+      "document",
+      "website"
+    ],
     "features": [
       "Full deck from a prompt or pasted text",
       "Outline step before it builds",
@@ -255,6 +264,13 @@
       "Infographics for social media",
       "Process flowcharts",
       "Visual summaries for reports"
+    ],
+    "keywords": [
+      "diagram",
+      "infographic",
+      "chart",
+      "visual",
+      "slides"
     ],
     "features": [
       "Visual suggestions from text",

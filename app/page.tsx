@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ArticleGrid } from "@/components/ArticleCard";
+import { HomeFinderBox } from "@/components/HomeFinderBox";
 import { Container } from "@/components/Container";
 import { NewsletterForm } from "@/components/NewsletterForm";
 import { ToolCard } from "@/components/ToolCard";
 import { site } from "@/data/site";
 import { getArticles, getArticlesByLanguage, toSummary } from "@/lib/content";
+import { prompts } from "@/lib/finder-data";
 import { features } from "@/lib/site-config";
 import { JsonLd, organization, pageMetadata, websiteSchema } from "@/lib/seo";
 import { sortTools } from "@/lib/tool-utils";
@@ -118,6 +120,49 @@ export default function HomePage() {
       </div>
 
       <Container>
+        <Section id="free-ai-tools" title="Free AI tools by RealAIApps">
+          <ul className="grid gap-4 md:grid-cols-2">
+            <li className="flex flex-col rounded-2xl border border-line bg-surface p-5 card-hover">
+              <h3 className="text-xl font-bold">
+                <Link href="/tool-finder" className="hover:text-accent hover:underline">
+                  AI Tool Finder
+                </Link>
+              </h3>
+              <p className="mt-1 text-muted">
+                Write your task in English or Roman Urdu and see the best AI tools for it, with free plans and prices.
+              </p>
+              <HomeFinderBox />
+            </li>
+            <li className="flex flex-col rounded-2xl border border-line bg-surface p-5 card-hover">
+              <h3 className="text-xl font-bold">
+                <Link href="/prompt-generator" className="hover:text-accent hover:underline">
+                  Prompt Generator
+                </Link>
+              </h3>
+              <p className="mt-1 text-muted">
+                Fill in a few fields and copy a ready prompt for ChatGPT, Claude or Gemini, in English, Roman Urdu or Urdu.
+              </p>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {prompts.slice(0, 5).map((p) => (
+                  <li key={p.slug}>
+                    <Link
+                      href={`/prompt-generator/${p.slug}`}
+                      className="inline-flex min-h-11 items-center rounded-full border border-line bg-bg px-4 text-sm font-semibold hover:border-accent"
+                    >
+                      {p.title}
+                    </Link>
+                  </li>
+                ))}
+                <li>
+                  <Link href="/prompt-generator" className="inline-flex min-h-11 items-center px-2 text-sm font-semibold text-accent hover:underline">
+                    All {prompts.length} templates
+                  </Link>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </Section>
+
         {reviews.length > 0 && (
           <Section id="latest-reviews" title="Latest reviews" link={{ href: "/reviews", label: "All reviews" }}>
             <ArticleGrid articles={reviews} priorityFirst />

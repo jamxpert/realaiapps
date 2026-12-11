@@ -17,6 +17,17 @@
       "Remove a video background without a green screen",
       "Add text-to-speech voice-overs"
     ],
+    "keywords": [
+      "video edit",
+      "video editing",
+      "reels",
+      "shorts",
+      "tiktok",
+      "captions",
+      "subtitles",
+      "mobile video",
+      "effects"
+    ],
     "features": [
       "Auto captions in many languages",
       "Templates and trending effects",
@@ -337,6 +348,15 @@
       "Add animated captions to clips",
       "Schedule clips to social media"
     ],
+    "keywords": [
+      "shorts",
+      "reels",
+      "clips",
+      "long video",
+      "podcast",
+      "tiktok",
+      "viral clips"
+    ],
     "features": [
       "Finds highlight moments automatically",
       "Reframes to vertical and follows the speaker",
@@ -591,6 +611,7 @@
       "Social media clips",
       "Screen recordings with voice-over"
     ],
+    "bestForBeginners": true,
     "features": [
       "Free 1080p exports with no watermark",
       "Auto-captions",
@@ -697,6 +718,14 @@
       "Instagram and TikTok videos",
       "Explainer and product videos",
       "Turning a blog post into a video"
+    ],
+    "keywords": [
+      "faceless video",
+      "youtube video",
+      "text to video",
+      "video banana",
+      "explainer",
+      "stock video"
     ],
     "features": [
       "Prompt to full video",
@@ -879,6 +908,13 @@
       "Cutting long videos into clips",
       "Adding B-roll and zooms",
       "Translating captions"
+    ],
+    "keywords": [
+      "captions",
+      "subtitles",
+      "reels",
+      "shorts",
+      "tiktok"
     ],
     "features": [
       "Animated caption styles",

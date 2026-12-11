@@ -89,6 +89,11 @@ const toolSchema = z
     priceCheckedOn: isoDate,
     urduSupport: z.enum(["yes", "partial", "no", "unknown"]),
     needsInternationalCard: z.union([z.boolean(), z.literal("unknown")]),
+    // Used by the AI Tool Finder. Both optional.
+    /** Extra search words, in English and Roman Urdu, e.g. ["thumbnail", "logo", "design banana"]. */
+    keywords: z.array(text.max(40)).max(30, "Use at most 30 keywords").optional(),
+    /** Set only when the tool is clearly easy for someone new to AI. Missing = no badge. */
+    bestForBeginners: z.boolean().optional(),
     rating: z.number().min(0).max(10).optional(),
     reviewSlug: slug.optional(),
     featured: z.boolean().default(false),

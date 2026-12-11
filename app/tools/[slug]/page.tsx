@@ -10,6 +10,7 @@ import { ToolCard } from "@/components/ToolCard";
 import { FAQ } from "@/components/mdx/FAQ";
 import { ToolLinkButton } from "@/components/ToolLinkButton";
 import { getArticlesForTool, typeConfig } from "@/lib/content";
+import { getTasksForTool } from "@/lib/finder-data";
 import { formatDate } from "@/lib/format";
 import {
   allAlternatives,
@@ -105,6 +106,10 @@ export default async function ToolPage({ params }: Props) {
   if (!tool) notFound();
   const articles = getArticlesForTool(tool.slug);
   const alternatives = getAlternatives(tool);
+  const bestForTasks = getTasksForTool(tool.slug).map((task) => ({
+    task,
+    rank: task.picks.find((p) => p.tool === tool.slug)?.rank ?? 0,
+  }));
   const isTopPick = categoryInfo[tool.category].topPick === tool.slug;
   const path = `/tools/${tool.slug}`;
   const crumbs = [
@@ -284,6 +289,27 @@ export default async function ToolPage({ params }: Props) {
       <Section id="uses" title="What you can use it for">
         <BulletList items={tool.useCases} />
       </Section>
+
+      {bestForTasks.length > 0 && (
+        <Section id="best-for-tasks" title="Best for these tasks">
+          <p className="text-muted">
+            In our AI Tool Finder, {tool.name} is one of the top picks for these jobs. Each page compares it with the other picks.
+          </p>
+          <ul className="not-prose mt-3 grid gap-2 sm:grid-cols-2">
+            {bestForTasks.map(({ task, rank }) => (
+              <li key={task.slug}>
+                <Link
+                  href={`/tool-finder/${task.slug}`}
+                  className="flex min-h-11 items-center justify-between gap-3 rounded-xl border border-line bg-surface px-4 py-2 hover:border-accent"
+                >
+                  <span className="font-semibold">{task.title}</span>
+                  <span className="shrink-0 text-xs font-semibold text-muted">Pick #{rank}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
 
       <Section id="features" title="Main features">
         <BulletList items={tool.features} />

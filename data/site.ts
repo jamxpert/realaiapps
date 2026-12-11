@@ -3,7 +3,12 @@ export interface NavLink {
   href: string;
 }
 
-const nav: NavLink[] = [
+/** A header menu item: a link, or a small menu of links (shown as a dropdown on desktop). */
+export interface NavItem extends NavLink {
+  children?: NavLink[];
+}
+
+const nav: NavItem[] = [
   { label: "Tools", href: "/tools" },
   { label: "Best Tools", href: "/best" },
   { label: "Reviews", href: "/reviews" },
@@ -11,6 +16,14 @@ const nav: NavLink[] = [
   { label: "Tutorials", href: "/tutorials" },
   { label: "Urdu Guides", href: "/urdu" },
   { label: "Blog", href: "/blog" },
+  {
+    label: "Free Tools",
+    href: "/tool-finder",
+    children: [
+      { label: "AI Tool Finder", href: "/tool-finder" },
+      { label: "Prompt Generator", href: "/prompt-generator" },
+    ],
+  },
 ];
 
 const footerNav: NavLink[] = [

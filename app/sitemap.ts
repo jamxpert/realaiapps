@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { type Article, getArticles, getArticlesByLanguage, typeConfig } from "@/lib/content";
+import { prompts, tasks } from "@/lib/finder-data";
 import { absoluteUrl } from "@/lib/seo";
 import { staticPages } from "@/lib/static-pages";
 import { allAlternatives, alternativesPath, toolsInCategory } from "@/lib/tool-seo";
@@ -43,6 +44,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       .filter((t) => allAlternatives(t).length > 0)
       .map((t) => ({ url: absoluteUrl(alternativesPath(t)), lastModified: newestCheck([t, ...allAlternatives(t)]) })),
     { url: absoluteUrl("/tools/free"), lastModified: newestCheck(tools.filter((t) => t.freePlan)) },
+    // AI Tool Finder: the main page and one page per task. A task page changes when its picks' prices do.
+    { url: absoluteUrl("/tool-finder"), lastModified: newestTool },
+    ...tasks.map((task) => ({
+      url: absoluteUrl(`/tool-finder/${task.slug}`),
+      lastModified: newestCheck(tools.filter((t) => task.picks.some((p) => p.tool === t.slug))),
+    })),
+    // Prompt Generator: the template list and one page per template.
+    { url: absoluteUrl("/prompt-generator") },
+    ...prompts.map((p) => ({ url: absoluteUrl(`/prompt-generator/${p.slug}`) })),
     ...Object.values(staticPages).map((p) => ({ url: absoluteUrl(p.path), lastModified: p.updated })),
   ];
 }

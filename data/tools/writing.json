@@ -17,6 +17,20 @@
       "Analyse a spreadsheet or CSV file",
       "Write and explain code"
     ],
+    "keywords": [
+      "writing",
+      "likhna",
+      "long document",
+      "lamba document",
+      "cv",
+      "cover letter",
+      "proposal",
+      "email",
+      "script",
+      "essay",
+      "summary",
+      "khulasa"
+    ],
     "features": [
       "Reads long PDFs and documents",
       "Projects: keep files and instructions for one subject together",
@@ -288,6 +302,16 @@
       "Make writing clearer and shorter",
       "Change the tone of a message to more formal or friendly"
     ],
+    "keywords": [
+      "grammar",
+      "spelling",
+      "english theek",
+      "galti",
+      "mistakes",
+      "proofread",
+      "email",
+      "tone"
+    ],
     "features": [
       "Spelling, grammar and punctuation checks as you type",
       "Browser extension, desktop app and phone keyboard",
@@ -431,6 +455,15 @@
       "Check grammar",
       "Make citations for an assignment"
     ],
+    "keywords": [
+      "paraphrase",
+      "rewrite",
+      "dobara likhna",
+      "alfaz badalna",
+      "summarize",
+      "khulasa",
+      "grammar"
+    ],
     "features": [
       "Paraphraser with modes such as Standard, Fluency and Formal",
       "Summariser",
@@ -508,6 +541,14 @@
       "Shortening long sentences",
       "Improving LinkedIn posts",
       "Summarising articles"
+    ],
+    "keywords": [
+      "rewrite",
+      "dobara likhna",
+      "formal",
+      "casual",
+      "sentence",
+      "jumla"
     ],
     "features": [
       "Several rewrite options for each sentence",

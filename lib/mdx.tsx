@@ -12,6 +12,8 @@ import { Callout, type CalloutType } from "@/components/mdx/Callout";
 import { ComparisonTable } from "@/components/mdx/ComparisonTable";
 import { FAQ } from "@/components/mdx/FAQ";
 import { PromptBox } from "@/components/mdx/PromptBox";
+import { PromptTemplateBox } from "@/components/mdx/PromptTemplateBox";
+import { ToolFinderBox } from "@/components/mdx/ToolFinderBox";
 import { ProsCons } from "@/components/mdx/ProsCons";
 import { Screenshot } from "@/components/mdx/Screenshot";
 import { Step } from "@/components/mdx/Step";
@@ -19,6 +21,7 @@ import { VerdictBox } from "@/components/mdx/VerdictBox";
 import { YouTube } from "@/components/mdx/YouTube";
 import { PLACEHOLDER } from "./article-schema";
 import type { Article } from "./content";
+import { finderTools, getPromptTemplate, getTask, prompts, tasks } from "./finder-data";
 import { getImageInfo } from "./images";
 import { requireTool } from "./tools";
 
@@ -189,6 +192,29 @@ function makeComponents(article: Article): MdxComponents {
       );
     },
     PromptBox,
+    ToolFinderBox: ({ task }: { task: unknown }) => {
+      const found = typeof task === "string" ? getTask(task) : undefined;
+      if (!found) {
+        throw new Error(
+          `${where("ToolFinderBox")}: task="${String(task)}" is not in data/tasks.json. Tasks: ${tasks.map((t) => t.slug).join(", ")}`,
+        );
+      }
+      const picks = found.picks.flatMap((p) => {
+        const tool = finderTools.find((t) => t.slug === p.tool);
+        return tool ? [{ rank: p.rank, reason: p.reason, tool }] : [];
+      });
+      const promptTitle = found.promptTemplate ? getPromptTemplate(found.promptTemplate)?.title : undefined;
+      return <ToolFinderBox task={found} picks={picks} promptTitle={promptTitle} />;
+    },
+    PromptTemplateBox: ({ slug }: { slug: unknown }) => {
+      const found = typeof slug === "string" ? getPromptTemplate(slug) : undefined;
+      if (!found) {
+        throw new Error(
+          `${where("PromptTemplateBox")}: slug="${String(slug)}" is not in data/prompts.json. Templates: ${prompts.map((p) => p.slug).join(", ")}`,
+        );
+      }
+      return <PromptTemplateBox template={found} />;
+    },
     Screenshot: ({ src, alt, caption }: { src: string; alt?: string; caption?: string }) => {
       if (!alt) throw new Error(`${where("Screenshot")} needs alt text describing the image`);
       return <Screenshot image={getImageInfo(src, where("Screenshot"))} alt={alt} caption={caption} />;

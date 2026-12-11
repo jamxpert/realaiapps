@@ -882,6 +882,15 @@
       "Create an internal tool, such as a booking form",
       "Turn a design screenshot into a working page"
     ],
+    "keywords": [
+      "website",
+      "web app",
+      "app banana",
+      "website banana",
+      "landing page",
+      "no code"
+    ],
+    "bestForBeginners": true,
     "features": [
       "Builds apps from chat messages",
       "Live preview while it builds",

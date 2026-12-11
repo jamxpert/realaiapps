@@ -16,6 +16,14 @@
       "Turn voice notes into text",
       "Translate transcripts"
     ],
+    "keywords": [
+      "transcribe",
+      "audio to text",
+      "recording",
+      "awaaz se text",
+      "subtitles",
+      "lecture"
+    ],
     "features": [
       "Many languages",
       "Speaker labels",
@@ -112,6 +120,14 @@
       "Record lectures",
       "Interview notes",
       "Find what was said in an old meeting"
+    ],
+    "keywords": [
+      "meeting",
+      "meeting notes",
+      "zoom",
+      "google meet",
+      "teams",
+      "transcript"
     ],
     "features": [
       "Joins Zoom, Google Meet and Microsoft Teams",
@@ -502,6 +518,14 @@
       "Team meeting summaries",
       "Sharing highlights from a call",
       "Sending notes to your CRM"
+    ],
+    "keywords": [
+      "meeting",
+      "meeting notes",
+      "zoom",
+      "google meet",
+      "teams",
+      "recording"
     ],
     "features": [
       "Unlimited free recordings and transcripts",

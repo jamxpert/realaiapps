@@ -1,0 +1,454 @@
+[
+  {
+    "slug": "cv-resume",
+    "title": "Make a CV or resume",
+    "titleRomanUrdu": "CV ya resume banana",
+    "category": "work",
+    "synonyms": ["cv", "resume", "cv banana", "resume banana", "cv likhna", "job cv", "biodata", "cv template"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Turns your details into clear CV points and a summary. Works on the free plan." },
+      { "tool": "canva", "rank": 2, "reason": "Ready-made CV templates you can fill in and download as a PDF, on phone or computer." },
+      { "tool": "claude", "rank": 3, "reason": "Good at natural, careful wording when you want your summary to sound less robotic." }
+    ],
+    "promptTemplate": "cv-resume",
+    "relatedArticles": ["ai-se-cv-kaise-banayein", "how-to-write-a-cv-with-chatgpt"]
+  },
+  {
+    "slug": "cover-letter",
+    "title": "Write a cover letter",
+    "titleRomanUrdu": "Cover letter likhna",
+    "category": "work",
+    "synonyms": ["cover letter", "job application", "application letter", "job ke liye letter", "motivation letter"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Writes a first draft from the job ad and your CV in seconds." },
+      { "tool": "claude", "rank": 2, "reason": "Strong at a natural tone, so the letter sounds like a person wrote it." },
+      { "tool": "grammarly", "rank": 3, "reason": "Checks grammar and spelling in your final letter before you send it." }
+    ],
+    "promptTemplate": "cover-letter",
+    "relatedArticles": []
+  },
+  {
+    "slug": "fiverr-gig",
+    "title": "Write a Fiverr gig description",
+    "titleRomanUrdu": "Fiverr gig ki description likhna",
+    "category": "work",
+    "synonyms": ["fiverr", "fiverr gig", "gig description", "gig likhna", "fiverr profile", "freelancing gig"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Writes a gig title, description and FAQ from a few lines about your service." },
+      { "tool": "claude", "rank": 2, "reason": "Good for rewriting a gig so it sounds natural and confident." },
+      { "tool": "grammarly", "rank": 3, "reason": "Catches English mistakes that make a gig look less professional." }
+    ],
+    "promptTemplate": "fiverr-gig-description",
+    "relatedArticles": ["freelancing-ke-liye-ai-tools", "best-ai-tools-for-freelancers"]
+  },
+  {
+    "slug": "upwork-proposal",
+    "title": "Write an Upwork proposal",
+    "titleRomanUrdu": "Upwork proposal likhna",
+    "category": "work",
+    "synonyms": ["upwork", "proposal", "upwork proposal", "bid", "job proposal", "freelance proposal"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Writes a short proposal that answers the client's job post point by point." },
+      { "tool": "claude", "rank": 2, "reason": "Careful with long job posts and good at a natural, personal tone." },
+      { "tool": "grammarly", "rank": 3, "reason": "A final grammar and tone check before you send the proposal." }
+    ],
+    "promptTemplate": "upwork-proposal",
+    "relatedArticles": ["best-ai-tools-for-freelancers"]
+  },
+  {
+    "slug": "client-email",
+    "title": "Write a professional email to a client",
+    "titleRomanUrdu": "Client ko professional email likhna",
+    "category": "work",
+    "synonyms": ["email", "client email", "professional email", "email likhna", "office email", "reply to client"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Writes or fixes a polite, clear email from a few rough lines." },
+      { "tool": "grammarly", "rank": 2, "reason": "Fixes grammar and tone as you type, in your browser, Word and Outlook." },
+      { "tool": "claude", "rank": 3, "reason": "Helpful for difficult emails where the wording needs extra care." }
+    ],
+    "promptTemplate": "client-email",
+    "relatedArticles": []
+  },
+  {
+    "slug": "youtube-script",
+    "title": "Write a YouTube video script",
+    "titleRomanUrdu": "YouTube video ka script likhna",
+    "category": "video",
+    "synonyms": ["youtube script", "video script", "script likhna", "script", "vlog script", "video ke liye script"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Writes a full script with a hook, main points and an ending from your topic." },
+      { "tool": "claude", "rank": 2, "reason": "Good at longer scripts that sound natural when read out loud." },
+      { "tool": "gemini", "rank": 3, "reason": "A free alternative that works well if you already use Google apps." }
+    ],
+    "promptTemplate": "youtube-script",
+    "relatedArticles": ["how-to-write-a-youtube-script-with-ai"]
+  },
+  {
+    "slug": "youtube-title-description",
+    "title": "Write a YouTube title and description",
+    "titleRomanUrdu": "YouTube title aur description likhna",
+    "category": "video",
+    "synonyms": ["youtube title", "video title", "youtube description", "tags", "youtube seo", "title likhna"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Gives many title ideas and a full description with timestamps from your script." },
+      { "tool": "gemini", "rank": 2, "reason": "A free option from Google for quick title and description ideas." }
+    ],
+    "promptTemplate": "youtube-title-description",
+    "relatedArticles": []
+  },
+  {
+    "slug": "youtube-thumbnail",
+    "title": "Make a YouTube thumbnail",
+    "titleRomanUrdu": "YouTube thumbnail banana",
+    "category": "design",
+    "synonyms": ["thumbnail", "yt thumbnail", "thumbnail banana", "thumbnail design", "video cover", "youtube thumbnail"],
+    "picks": [
+      { "tool": "canva", "rank": 1, "reason": "Ready-made thumbnail templates, and it works free on your phone." },
+      { "tool": "ideogram", "rank": 2, "reason": "Makes AI images with readable text, useful for bold thumbnail titles." },
+      { "tool": "midjourney", "rank": 3, "reason": "Best for a striking, unique background image, but it has no free plan." }
+    ],
+    "promptTemplate": "youtube-thumbnail-idea",
+    "relatedArticles": ["best-ai-tools-for-content-creators"]
+  },
+  {
+    "slug": "voiceover",
+    "title": "Make an AI voiceover",
+    "titleRomanUrdu": "Video ke liye AI awaaz banana",
+    "category": "voice",
+    "synonyms": ["voiceover", "voice over", "awaaz", "awaz", "aawaz", "ai voice", "text to speech", "narration", "voice"],
+    "picks": [
+      { "tool": "elevenlabs", "rank": 1, "reason": "Very natural voices. The free plan doesn't allow commercial use." },
+      { "tool": "murf-ai", "rank": 2, "reason": "Clean, professional voices for business videos and presentations." }
+    ],
+    "relatedArticles": ["how-to-make-an-ai-voiceover-with-elevenlabs", "best-ai-voice-over-tools"]
+  },
+  {
+    "slug": "faceless-youtube-video",
+    "title": "Make a faceless YouTube video",
+    "titleRomanUrdu": "Bina chehra dikhaye YouTube video banana",
+    "category": "video",
+    "synonyms": ["faceless", "faceless video", "faceless youtube", "bina chehre", "text to video", "automation channel"],
+    "picks": [
+      { "tool": "invideo", "rank": 1, "reason": "Makes a full video from a text idea. The free plan adds a watermark." },
+      { "tool": "capcut", "rank": 2, "reason": "Edit clips, add captions and music, free on phone or computer." },
+      { "tool": "elevenlabs", "rank": 3, "reason": "A natural voice for narration. Commercial use needs a paid plan." }
+    ],
+    "promptTemplate": "youtube-script",
+    "relatedArticles": ["mobile-se-ai-video-kaise-banayein", "best-ai-tools-for-content-creators"]
+  },
+  {
+    "slug": "reels-shorts-editing",
+    "title": "Edit Reels, Shorts and TikToks",
+    "titleRomanUrdu": "Reels aur Shorts edit karna",
+    "category": "video",
+    "synonyms": ["reels", "shorts", "tiktok", "video edit", "video editing", "edit karna", "short video", "captions"],
+    "picks": [
+      { "tool": "capcut", "rank": 1, "reason": "Auto-captions, templates and effects, made for editing on your phone." },
+      { "tool": "opus-clip", "rank": 2, "reason": "Cuts a long video or podcast into many short clips for you." },
+      { "tool": "submagic", "rank": 3, "reason": "Eye-catching captions in minutes, but it has no free plan." }
+    ],
+    "relatedArticles": ["how-to-turn-long-videos-into-shorts-with-ai", "mobile-se-ai-video-kaise-banayein", "best-ai-video-editing-tools"]
+  },
+  {
+    "slug": "instagram-caption",
+    "title": "Write an Instagram caption",
+    "titleRomanUrdu": "Instagram caption likhna",
+    "category": "social",
+    "synonyms": ["caption", "instagram caption", "insta caption", "post caption", "hashtags", "caption likhna"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Gives several caption options with hashtags from one line about your post." },
+      { "tool": "meta-ai", "rank": 2, "reason": "Free and built into Instagram and WhatsApp, so no extra app is needed." },
+      { "tool": "claude", "rank": 3, "reason": "Good when you want a longer caption that tells a story." }
+    ],
+    "promptTemplate": "instagram-caption",
+    "relatedArticles": ["best-ai-tools-for-social-media-marketing"]
+  },
+  {
+    "slug": "logo",
+    "title": "Make a logo",
+    "titleRomanUrdu": "Logo banana",
+    "category": "design",
+    "synonyms": ["logo", "logo banana", "logo design", "brand logo", "business logo", "icon"],
+    "picks": [
+      { "tool": "recraft", "rank": 1, "reason": "Made for logos, icons and vector graphics you can edit later." },
+      { "tool": "ideogram", "rank": 2, "reason": "Good at readable text inside an image, which matters for a logo." },
+      { "tool": "canva", "rank": 3, "reason": "Simple logo templates you can change, easy even for beginners." }
+    ],
+    "relatedArticles": ["best-ai-tools-for-designers"]
+  },
+  {
+    "slug": "social-media-post-design",
+    "title": "Design a social media post",
+    "titleRomanUrdu": "Social media post design karna",
+    "category": "social",
+    "synonyms": ["post design", "social media post", "facebook post", "instagram post", "poster", "banner", "flyer", "marketing", "ad design", "advertisement"],
+    "picks": [
+      { "tool": "canva", "rank": 1, "reason": "Thousands of post templates. The free plan includes 20 AI uses a month." },
+      { "tool": "microsoft-designer", "rank": 2, "reason": "Quick free designs and AI images with just a Microsoft account." },
+      { "tool": "ideogram", "rank": 3, "reason": "AI images with readable text, good for posters and offers." }
+    ],
+    "relatedArticles": ["best-ai-tools-for-social-media-marketing", "best-ai-tools-for-designers"]
+  },
+  {
+    "slug": "presentation",
+    "title": "Make a presentation",
+    "titleRomanUrdu": "Presentation banana",
+    "category": "presentation",
+    "synonyms": ["presentation", "slides", "ppt", "powerpoint", "slide banana", "deck"],
+    "picks": [
+      { "tool": "gamma", "rank": 1, "reason": "Makes designed slides from a topic or your notes in a few minutes." },
+      { "tool": "canva", "rank": 2, "reason": "Presentation templates you can edit on phone or computer." },
+      { "tool": "napkin-ai", "rank": 3, "reason": "Turns a paragraph into a clear diagram to add to your slides." }
+    ],
+    "promptTemplate": "presentation-outline",
+    "relatedArticles": ["how-to-make-a-presentation-with-gamma", "best-ai-presentation-makers"]
+  },
+  {
+    "slug": "assignment-help",
+    "title": "Get help with an assignment or essay",
+    "titleRomanUrdu": "Assignment ya essay mein madad",
+    "category": "study",
+    "synonyms": ["assignment", "essay", "homework", "home work", "project", "university assignment", "college"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Explains the topic step by step and helps you plan. Write the final answer yourself." },
+      { "tool": "notebooklm", "rank": 2, "reason": "Answers from your own notes and PDFs, so it stays on your course." },
+      { "tool": "perplexity", "rank": 3, "reason": "Finds information with source links you can check and cite." }
+    ],
+    "relatedArticles": ["best-ai-tools-for-students", "students-ke-liye-free-ai-tools"]
+  },
+  {
+    "slug": "paraphrasing",
+    "title": "Paraphrase or rewrite text",
+    "titleRomanUrdu": "Text ko apne alfaz mein dobara likhna",
+    "category": "writing",
+    "synonyms": ["paraphrase", "paraphrasing", "rewrite", "dobara likhna", "reword", "alfaz badalna"],
+    "picks": [
+      { "tool": "quillbot", "rank": 1, "reason": "Made for paraphrasing. The free plan does up to 125 words at a time." },
+      { "tool": "wordtune", "rank": 2, "reason": "Rewrites your sentences to sound clearer, more formal or more casual." },
+      { "tool": "claude", "rank": 3, "reason": "Rewrites longer pieces while keeping the meaning." }
+    ],
+    "relatedArticles": ["best-ai-writing-tools"]
+  },
+  {
+    "slug": "grammar-check",
+    "title": "Check grammar and spelling",
+    "titleRomanUrdu": "Grammar aur spelling theek karna",
+    "category": "writing",
+    "synonyms": ["grammar", "grammar check", "spelling", "english theek", "proofread", "galtiyan"],
+    "picks": [
+      { "tool": "grammarly", "rank": 1, "reason": "Checks grammar and spelling everywhere you type in English." },
+      { "tool": "quillbot", "rank": 2, "reason": "Has a grammar checker next to its paraphraser." },
+      { "tool": "wordtune", "rank": 3, "reason": "Helps when a sentence is correct but still sounds awkward." }
+    ],
+    "relatedArticles": ["best-ai-writing-tools"]
+  },
+  {
+    "slug": "summarize-article",
+    "title": "Summarise a long article or PDF",
+    "titleRomanUrdu": "Lambe article ya PDF ka khulasa",
+    "category": "study",
+    "synonyms": ["summary", "summarize", "summarise", "khulasa", "pdf summary", "article summary", "short karna"],
+    "picks": [
+      { "tool": "notebooklm", "rank": 1, "reason": "Upload PDFs and notes and get summaries based on your own files." },
+      { "tool": "claude", "rank": 2, "reason": "Good with long documents when you need a careful summary." },
+      { "tool": "quillbot", "rank": 3, "reason": "A quick summariser for shorter pieces of text." }
+    ],
+    "relatedArticles": ["how-to-summarize-a-pdf-with-ai"]
+  },
+  {
+    "slug": "research-with-sources",
+    "title": "Research a topic with sources",
+    "titleRomanUrdu": "Sources ke saath research karna",
+    "category": "research",
+    "synonyms": ["research", "sources", "references", "tehqeeq", "facts", "citations", "research karna"],
+    "picks": [
+      { "tool": "perplexity", "rank": 1, "reason": "Answers from the web with links, so you can check every claim." },
+      { "tool": "consensus", "rank": 2, "reason": "Shows what scientific studies say about a question." },
+      { "tool": "elicit", "rank": 3, "reason": "Finds research papers and puts their findings in a table." }
+    ],
+    "relatedArticles": ["how-to-research-with-perplexity", "best-ai-research-tools"]
+  },
+  {
+    "slug": "study-notes",
+    "title": "Make study notes",
+    "titleRomanUrdu": "Parhai ke notes banana",
+    "category": "study",
+    "synonyms": ["notes", "study notes", "notes banana", "exam preparation", "exam tayari", "exam ki tayari", "parhai", "revision", "flashcards", "quiz"],
+    "picks": [
+      { "tool": "notebooklm", "rank": 1, "reason": "Turns your books and PDFs into notes, quizzes and audio summaries." },
+      { "tool": "chatgpt", "rank": 2, "reason": "Makes short notes and practice questions on any topic." },
+      { "tool": "notion", "rank": 3, "reason": "Keeps all your notes and tasks in one place, with AI to search them." }
+    ],
+    "relatedArticles": ["best-ai-tools-for-students", "students-ke-liye-free-ai-tools"]
+  },
+  {
+    "slug": "translate-english-urdu",
+    "title": "Translate English to Urdu",
+    "titleRomanUrdu": "English se Urdu tarjuma",
+    "category": "writing",
+    "synonyms": ["translate", "translation", "tarjuma", "urdu translation", "english to urdu", "urdu mein"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Ask for Urdu or Roman Urdu and the tone you want. Check names and terms yourself." },
+      { "tool": "gemini", "rank": 2, "reason": "A free option from Google. Compare its answer with ChatGPT for important text." },
+      { "tool": "claude", "rank": 3, "reason": "Useful for translating longer documents in one go." }
+    ],
+    "relatedArticles": []
+  },
+  {
+    "slug": "blog-outline",
+    "title": "Plan a blog article",
+    "titleRomanUrdu": "Blog article ka outline banana",
+    "category": "writing",
+    "synonyms": ["blog", "blog post", "article", "outline", "blog likhna", "article likhna", "content writing"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Makes a clear outline with headings and questions readers ask." },
+      { "tool": "claude", "rank": 2, "reason": "Strong at long, natural-sounding writing once the outline is ready." },
+      { "tool": "perplexity", "rank": 3, "reason": "Finds facts and sources to back up your article." }
+    ],
+    "promptTemplate": "blog-article-outline",
+    "relatedArticles": ["best-ai-writing-tools"]
+  },
+  {
+    "slug": "product-description",
+    "title": "Write a product description for an online store",
+    "titleRomanUrdu": "Online store ke liye product description",
+    "category": "business",
+    "synonyms": ["product description", "daraz", "shopify", "online store", "product listing", "ecommerce"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Writes a product title, features and description from a few details." },
+      { "tool": "claude", "rank": 2, "reason": "Good at descriptions that sound natural instead of salesy." },
+      { "tool": "photoroom", "rank": 3, "reason": "For the product photo: clean backgrounds, right from your phone." }
+    ],
+    "promptTemplate": "product-description",
+    "relatedArticles": ["best-ai-tools-for-small-business"]
+  },
+  {
+    "slug": "business-plan",
+    "title": "Write a business plan",
+    "titleRomanUrdu": "Business plan banana",
+    "category": "business",
+    "synonyms": ["business plan", "business idea", "startup plan", "karobar", "business shuru karna"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Builds a plan section by section and asks the questions you missed." },
+      { "tool": "claude", "rank": 2, "reason": "Good for a long, careful plan document." },
+      { "tool": "perplexity", "rank": 3, "reason": "Researches your market and competitors with sources you can check." }
+    ],
+    "relatedArticles": ["best-ai-tools-for-small-business"]
+  },
+  {
+    "slug": "meeting-notes",
+    "title": "Take meeting notes automatically",
+    "titleRomanUrdu": "Meeting ke notes khud ban jayein",
+    "category": "work",
+    "synonyms": ["meeting", "meeting notes", "zoom", "google meet", "teams", "minutes", "transcript"],
+    "picks": [
+      { "tool": "otter-ai", "rank": 1, "reason": "Live notes and summaries of Zoom, Meet and Teams. Free: 300 minutes a month." },
+      { "tool": "fathom", "rank": 2, "reason": "Free unlimited meeting recordings and transcripts." },
+      { "tool": "turboscribe", "rank": 3, "reason": "Upload a recording later and get the text. Free: 3 files a day." }
+    ],
+    "relatedArticles": ["best-ai-meeting-and-transcription-tools"]
+  },
+  {
+    "slug": "ai-image",
+    "title": "Make an AI image",
+    "titleRomanUrdu": "AI se tasveer banana",
+    "category": "design",
+    "synonyms": ["image", "ai image", "tasveer", "picture", "photo banana", "art", "image generator"],
+    "picks": [
+      { "tool": "leonardo-ai", "rank": 1, "reason": "Free daily credits and many styles. Free: 150 tokens a day." },
+      { "tool": "chatgpt", "rank": 2, "reason": "Makes images from a simple description, right inside the chat." },
+      { "tool": "adobe-firefly", "rank": 3, "reason": "A safer choice for client work where image rights matter." },
+      { "tool": "midjourney", "rank": 4, "reason": "The most artistic images, but it has no free plan." }
+    ],
+    "relatedArticles": ["how-to-create-ai-images-for-free", "best-ai-image-generators"]
+  },
+  {
+    "slug": "learn-skill",
+    "title": "Learn a new skill",
+    "titleRomanUrdu": "Koi naya hunar seekhna",
+    "category": "study",
+    "synonyms": ["learn", "seekhna", "skill", "course", "hunar", "tutor", "teach me", "sikhao"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Explains anything step by step and makes a learning plan for you." },
+      { "tool": "notebooklm", "rank": 2, "reason": "Learn from books and PDFs you upload, with audio summaries." },
+      { "tool": "perplexity", "rank": 3, "reason": "Finds good articles and sources to learn from." }
+    ],
+    "relatedArticles": ["chatgpt-kaise-use-karein"]
+  },
+  {
+    "slug": "whatsapp-business-message",
+    "title": "Write a WhatsApp business message",
+    "titleRomanUrdu": "WhatsApp business message likhna",
+    "category": "business",
+    "synonyms": ["whatsapp", "whatsapp message", "customer message", "reply to customer", "broadcast", "offer message"],
+    "picks": [
+      { "tool": "chatgpt", "rank": 1, "reason": "Writes short, polite messages for offers, replies and reminders." },
+      { "tool": "meta-ai", "rank": 2, "reason": "Free and built into WhatsApp, so you can ask without leaving the chat." },
+      { "tool": "gemini", "rank": 3, "reason": "A free alternative for quick message ideas." }
+    ],
+    "relatedArticles": ["best-ai-tools-for-small-business"]
+  },
+  {
+    "slug": "plan-week",
+    "title": "Plan my week",
+    "titleRomanUrdu": "Hafte ka plan banana",
+    "category": "work",
+    "synonyms": ["plan", "planner", "schedule", "week plan", "time table", "routine", "to do list"],
+    "picks": [
+      { "tool": "reclaim-ai", "rank": 1, "reason": "Fits tasks, habits and focus time into your Google or Outlook calendar." },
+      { "tool": "notion", "rank": 2, "reason": "Keeps tasks and notes in one place, with a free plan." },
+      { "tool": "motion", "rank": 3, "reason": "Plans your whole day around tasks and meetings, but has no free plan." }
+    ],
+    "relatedArticles": []
+  },
+  {
+    "slug": "remove-background",
+    "title": "Remove a photo background",
+    "titleRomanUrdu": "Photo ka background hatana",
+    "category": "design",
+    "synonyms": ["background remove", "remove background", "background hatana", "transparent", "bg remove", "cut out"],
+    "picks": [
+      { "tool": "remove-bg", "rank": 1, "reason": "Removes the background in one click, for products and profile photos." },
+      { "tool": "photoroom", "rank": 2, "reason": "Clean product photos from your phone, good for online sellers." },
+      { "tool": "canva", "rank": 3, "reason": "Handy if you are already designing the post in Canva." }
+    ],
+    "relatedArticles": ["how-to-remove-image-background-with-ai"]
+  },
+  {
+    "slug": "transcribe-audio",
+    "title": "Turn audio into text",
+    "titleRomanUrdu": "Awaaz ko text mein badalna",
+    "category": "work",
+    "synonyms": ["transcribe", "transcription", "audio to text", "recording to text", "lecture", "subtitles", "awaaz se text"],
+    "picks": [
+      { "tool": "turboscribe", "rank": 1, "reason": "Quick and cheap. Free: 3 files a day, up to 30 minutes each." },
+      { "tool": "otter-ai", "rank": 2, "reason": "Best when you want live notes while a meeting is happening." }
+    ],
+    "relatedArticles": ["how-to-transcribe-audio-to-text-with-ai", "best-ai-meeting-and-transcription-tools"]
+  },
+  {
+    "slug": "make-song",
+    "title": "Make a song or background music",
+    "titleRomanUrdu": "Gaana ya background music banana",
+    "category": "voice",
+    "synonyms": ["song", "gaana", "music", "background music", "jingle", "lyrics", "beat"],
+    "picks": [
+      { "tool": "suno", "rank": 1, "reason": "Makes complete songs with vocals, or instrumental music, from a description." },
+      { "tool": "soundraw", "rank": 2, "reason": "Royalty-free background music for videos, but it has no free plan." }
+    ],
+    "relatedArticles": ["how-to-make-a-song-with-suno", "best-ai-music-generators"]
+  },
+  {
+    "slug": "build-website",
+    "title": "Build a website without coding",
+    "titleRomanUrdu": "Bina coding ke website banana",
+    "category": "business",
+    "synonyms": ["website", "website banana", "web app", "mobile app", "landing page", "no code", "portfolio", "online shop"],
+    "picks": [
+      { "tool": "lovable", "rank": 1, "reason": "Builds a working website or web app from a description, made for non-coders." },
+      { "tool": "bolt", "rank": 2, "reason": "Builds and launches a web app in the browser from a description." },
+      { "tool": "gamma", "rank": 3, "reason": "For a simple one-page site, Gamma can make one from your notes." }
+    ],
+    "relatedArticles": ["how-to-build-a-website-with-ai"]
+  }
+]

@@ -18,6 +18,25 @@
       "Make images from a description",
       "Practise English or prepare for an interview"
     ],
+    "keywords": [
+      "chat",
+      "sawal",
+      "jawab",
+      "likhna",
+      "writing",
+      "cv",
+      "email",
+      "script",
+      "caption",
+      "ideas",
+      "translate",
+      "tarjuma",
+      "homework",
+      "assignment",
+      "seekhna",
+      "learn",
+      "image"
+    ],
     "features": [
       "Chat by text or voice, on the web and on phone apps",
       "Upload PDFs, images and spreadsheets and ask questions about them",
@@ -278,6 +297,18 @@
       "Draft a document in Google Docs",
       "Research a topic with Google Search results",
       "Make images and short videos"
+    ],
+    "keywords": [
+      "google",
+      "gmail",
+      "docs",
+      "android",
+      "chat",
+      "sawal",
+      "translate",
+      "tarjuma",
+      "youtube title",
+      "ideas"
     ],
     "features": [
       "Connects to Gmail, Drive, Docs, YouTube and Maps when you allow it",
@@ -1289,6 +1320,15 @@
       "Writing captions and messages",
       "Making images and stickers",
       "Short AI videos in the Vibes feed"
+    ],
+    "keywords": [
+      "whatsapp",
+      "instagram",
+      "facebook",
+      "caption",
+      "message",
+      "chat",
+      "image"
     ],
     "features": [
       "Built into WhatsApp, Instagram, Facebook and Messenger",

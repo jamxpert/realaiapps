@@ -16,6 +16,16 @@
       "Find recent news and facts",
       "Start an assignment with sources"
     ],
+    "keywords": [
+      "research",
+      "sources",
+      "search",
+      "news",
+      "facts",
+      "tehqeeq",
+      "references",
+      "links"
+    ],
     "features": [
       "Answers with source links",
       "Follow-up questions in the same thread",
@@ -297,6 +307,17 @@
       "Listen to a podcast summary of a long report",
       "Research from a set of documents"
     ],
+    "keywords": [
+      "study",
+      "parhai",
+      "notes",
+      "pdf",
+      "book",
+      "kitab",
+      "exam",
+      "podcast",
+      "summary"
+    ],
     "features": [
       "Answers only from your sources, with citations",
       "Audio and Video Overviews",
@@ -463,6 +484,13 @@
       "Literature reviews",
       "Back up an article with evidence"
     ],
+    "keywords": [
+      "research",
+      "studies",
+      "science",
+      "papers",
+      "evidence"
+    ],
     "features": [
       "Searches scientific papers only",
       "Summaries with citations",
@@ -574,6 +602,12 @@
       "Compare findings across many studies",
       "Summarise papers",
       "Find papers you might have missed"
+    ],
+    "keywords": [
+      "research",
+      "papers",
+      "literature review",
+      "thesis"
     ],
     "features": [
       "Paper search with summaries",

@@ -16,6 +16,15 @@
       "Team wiki and documents",
       "Content calendars"
     ],
+    "keywords": [
+      "notes",
+      "tasks",
+      "planner",
+      "plan",
+      "to do",
+      "documents",
+      "organize"
+    ],
     "features": [
       "Pages, databases and templates",
       "Notion AI for writing and summaries",
@@ -303,6 +312,14 @@
       "Small team project planning",
       "Protecting time for focused work"
     ],
+    "keywords": [
+      "calendar",
+      "schedule",
+      "plan",
+      "planner",
+      "daily plan",
+      "tasks"
+    ],
     "features": [
       "Automatic daily schedule",
       "Re-plans when meetings move",
@@ -424,6 +441,14 @@
       "Scheduling tasks before deadlines",
       "Keeping habits like lunch or exercise",
       "Smart meeting links"
+    ],
+    "keywords": [
+      "calendar",
+      "schedule",
+      "plan",
+      "week plan",
+      "habits",
+      "focus time"
     ],
     "features": [
       "Automatic task scheduling",

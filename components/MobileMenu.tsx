@@ -3,10 +3,10 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import type { NavLink } from "@/data/site";
+import type { NavItem } from "@/data/site";
 import { isActivePath } from "./MainNav";
 
-export function MobileMenu({ links }: { links: NavLink[] }) {
+export function MobileMenu({ links }: { links: NavItem[] }) {
   const [open, setOpen] = useState(false);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const pathname = usePathname();
@@ -53,22 +53,35 @@ export function MobileMenu({ links }: { links: NavLink[] }) {
         className="absolute inset-x-0 top-full max-h-[calc(100dvh-4rem)] overflow-y-auto border-b border-line bg-bg px-4 py-2"
       >
         <ul>
-          {links.map((link) => {
-            const active = isActivePath(pathname, link.href);
-            return (
-              <li key={link.href}>
-                <Link
-                  href={link.href}
-                  onClick={() => setOpen(false)}
-                  aria-current={active ? "page" : undefined}
-                  className={`block rounded-lg border-l-4 px-3 py-3 text-lg font-medium transition-colors hover:bg-surface hover:text-accent ${
-                    active ? "border-accent bg-surface text-accent" : "border-transparent"
-                  }`}
-                >
-                  {link.label}
-                </Link>
-              </li>
-            );
+          {links.flatMap((item) => {
+            // A menu with sub-links becomes a small group: its name, then the links under it.
+            const rows = item.children
+              ? [{ label: item.label, href: "", heading: true }, ...item.children.map((c) => ({ ...c, heading: false }))]
+              : [{ ...item, heading: false }];
+            return rows.map((row) => {
+              if (row.heading) {
+                return (
+                  <li key={`group-${row.label}`} className="mt-2 border-t border-line px-3 pt-4 pb-1 text-sm font-semibold text-muted">
+                    {row.label}
+                  </li>
+                );
+              }
+              const active = isActivePath(pathname, row.href);
+              return (
+                <li key={row.href}>
+                  <Link
+                    href={row.href}
+                    onClick={() => setOpen(false)}
+                    aria-current={active ? "page" : undefined}
+                    className={`block rounded-lg border-l-4 px-3 py-3 text-lg font-medium transition-colors hover:bg-surface hover:text-accent ${
+                      active ? "border-accent bg-surface text-accent" : "border-transparent"
+                    }`}
+                  >
+                    {row.label}
+                  </Link>
+                </li>
+              );
+            });
           })}
         </ul>
       </nav>

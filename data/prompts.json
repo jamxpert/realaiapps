@@ -1,0 +1,328 @@
+[
+  {
+    "slug": "cv-resume",
+    "title": "CV and Resume",
+    "titleRomanUrdu": "CV aur resume",
+    "category": "career",
+    "description": "Get a clear, one-page CV that recruiters and applicant tracking systems can read, written only from your real details.",
+    "fields": [
+      { "id": "jobTitle", "label": "Which job are you applying for?", "type": "text", "placeholder": "e.g. Customer support officer", "required": true },
+      { "id": "experience", "label": "Your work experience", "type": "textarea", "placeholder": "e.g. 2 years at ABC Telecom call centre, handled 60+ calls a day, trained 3 new staff", "required": true },
+      { "id": "skills", "label": "Your skills", "type": "textarea", "placeholder": "e.g. MS Excel, English and Urdu, customer handling, CRM software", "required": true },
+      { "id": "education", "label": "Your education", "type": "text", "placeholder": "e.g. BBA, University of the Punjab, 2023", "required": false },
+      { "id": "achievements", "label": "Achievements you are proud of", "type": "textarea", "placeholder": "e.g. Employee of the month twice", "required": false }
+    ],
+    "template": "Act as an expert CV writer and recruiter who knows what hiring managers look for.\n\nI am applying for this job: {{jobTitle}}.\n\nMy work experience:\n{{experience}}\n\nMy skills:\n{{skills}}\n\n{{#education}}My education: {{education}}{{/education}}\n\n{{#achievements}}Achievements I am proud of:\n{{achievements}}{{/achievements}}\n\nTask: write a complete CV for me, aimed at the job above.\n\nFormat:\n1. A professional summary of 3 lines.\n2. Key skills as a short bullet list (8 to 12 skills).\n3. Work experience: for each role, 3 to 5 bullet points that start with an action verb and show results.\n4. Education.\n\nRules:\n- Use only the facts I gave you. Do not invent jobs, dates, degrees or numbers. Where a number would make a point stronger, write [add number] so I can fill it in.\n- Keep it to one page.\n- Use plain formatting with no tables or columns, so applicant tracking systems can read it.\n- After the CV, list 3 questions I should answer to make it stronger.",
+    "example": {
+      "jobTitle": "Customer support officer",
+      "experience": "2 years at a telecom call centre in Lahore. Handled 60+ calls a day and trained 3 new staff.",
+      "skills": "MS Excel, English and Urdu, customer handling, CRM software",
+      "education": "BBA, University of the Punjab, 2023"
+    },
+    "recommendedTools": ["chatgpt", "claude", "gemini"],
+    "tips": [
+      "Check every date and job title in the answer. AI can still make small mistakes.",
+      "Paste the result into a Canva CV template for a clean design.",
+      "Make a slightly different version for each job you apply to."
+    ],
+    "relatedArticles": ["ai-se-cv-kaise-banayein", "how-to-write-a-cv-with-chatgpt"]
+  },
+  {
+    "slug": "cover-letter",
+    "title": "Cover Letter",
+    "titleRomanUrdu": "Cover letter",
+    "category": "career",
+    "description": "A short, personal cover letter that matches the job ad and shows why you fit, without sounding copied.",
+    "fields": [
+      { "id": "jobTitle", "label": "Job title", "type": "text", "placeholder": "e.g. Junior graphic designer", "required": true },
+      { "id": "company", "label": "Company name", "type": "text", "placeholder": "e.g. Bright Media", "required": true },
+      { "id": "background", "label": "Your experience and skills", "type": "textarea", "placeholder": "e.g. 1 year freelancing on Fiverr, 40+ logo projects, Photoshop and Canva", "required": true },
+      { "id": "jobAd", "label": "Main points from the job ad", "type": "textarea", "placeholder": "Paste the requirements from the job ad", "required": false },
+      { "id": "tone", "label": "Tone", "type": "select", "options": ["Professional", "Warm", "Confident"], "default": "Professional", "required": true }
+    ],
+    "template": "Act as a career coach who writes cover letters that get interviews.\n\nWrite a cover letter for the {{jobTitle}} job at {{company}}.\n\nAbout me:\n{{background}}\n\n{{#jobAd}}What the job ad asks for:\n{{jobAd}}{{/jobAd}}\n\nFormat:\n- 3 short paragraphs, under 250 words in total.\n- Paragraph 1: the job I am applying for and one strong reason I fit.\n- Paragraph 2: two examples from my experience that match what the company needs.\n- Paragraph 3: a short, confident closing that asks for an interview.\n\nRules:\n- Tone: {{tone}}.\n- Use only the facts I gave you. Do not invent experience, numbers or qualifications.\n- Avoid clichés such as \"I am writing to express my interest\" and \"hard-working team player\".\n- Leave [Hiring Manager's name] as a placeholder if no name is given.",
+    "example": {
+      "jobTitle": "Junior graphic designer",
+      "company": "Bright Media",
+      "background": "1 year of freelancing on Fiverr with 40+ logo projects. I use Photoshop and Canva.",
+      "tone": "Professional"
+    },
+    "recommendedTools": ["chatgpt", "claude", "grammarly"],
+    "tips": [
+      "Add the hiring manager's name if you can find it on LinkedIn.",
+      "Read the letter out loud once. Change anything that doesn't sound like you."
+    ],
+    "relatedArticles": []
+  },
+  {
+    "slug": "fiverr-gig-description",
+    "title": "Fiverr Gig Description",
+    "titleRomanUrdu": "Fiverr gig ki description",
+    "category": "freelancing",
+    "description": "Get a clear, professional gig title, description and FAQ that explain your service and help buyers find you in Fiverr search.",
+    "fields": [
+      { "id": "service", "label": "What service do you offer?", "type": "text", "placeholder": "e.g. logo design", "required": true },
+      { "id": "experience", "label": "Years of experience", "type": "number", "placeholder": "e.g. 3", "required": false },
+      { "id": "buyers", "label": "Who are your buyers?", "type": "text", "placeholder": "e.g. small businesses and YouTubers", "required": false },
+      { "id": "tone", "label": "Tone", "type": "select", "options": ["Professional", "Friendly", "Confident"], "default": "Professional", "required": true },
+      { "id": "extra", "label": "Anything special about you?", "type": "textarea", "placeholder": "e.g. 24-hour delivery, unlimited revisions", "required": false }
+    ],
+    "template": "Act as a top-rated Fiverr seller and copywriter who knows how Fiverr search works.\n\nI offer {{service}}.{{#experience}} I have {{experience}} years of experience.{{/experience}}{{#buyers}} My buyers are {{buyers}}.{{/buyers}}\n\n{{#extra}}What makes me different: {{extra}}{{/extra}}\n\nWrite my Fiverr gig:\n1. Gig title: 3 options, each under 80 characters, starting with \"I will\".\n2. Gig description: under 1,200 characters, with a short opening, what the buyer gets as a bullet list, why choose me, and a clear call to action.\n3. 5 search tags buyers would type.\n4. 3 FAQs with short answers.\n\nRules:\n- Tone: {{tone}}.\n- Use simple words that buyers from any country can understand.\n- Do not promise anything I didn't mention, such as delivery times or revisions.\n- Do not ask buyers to contact me outside Fiverr, because that breaks Fiverr's rules.",
+    "example": {
+      "service": "logo design",
+      "experience": "3",
+      "buyers": "small businesses and YouTubers",
+      "tone": "Professional",
+      "extra": "Delivery in 2 days and 3 free revisions"
+    },
+    "recommendedTools": ["chatgpt", "claude", "gemini"],
+    "tips": [
+      "Paste the result into Fiverr and edit the first line so it sounds like you.",
+      "Check Fiverr's current character limits before you publish."
+    ],
+    "relatedArticles": ["freelancing-ke-liye-ai-tools", "best-ai-tools-for-freelancers"]
+  },
+  {
+    "slug": "upwork-proposal",
+    "title": "Upwork Proposal",
+    "titleRomanUrdu": "Upwork proposal",
+    "category": "freelancing",
+    "description": "A short proposal that answers the client's job post directly, so it stands out from copied, generic proposals.",
+    "fields": [
+      { "id": "jobPost", "label": "The client's job post", "type": "textarea", "placeholder": "Paste the job post here", "required": true },
+      { "id": "skills", "label": "Your relevant experience", "type": "textarea", "placeholder": "e.g. 2 years of WordPress, built 15 business websites", "required": true },
+      { "id": "portfolio", "label": "A similar project or portfolio link", "type": "text", "placeholder": "e.g. a restaurant website I built last month", "required": false },
+      { "id": "offer", "label": "Your price or timeline", "type": "text", "placeholder": "e.g. $150, ready in 5 days", "required": false },
+      { "id": "tone", "label": "Tone", "type": "select", "options": ["Professional", "Friendly", "Confident"], "default": "Friendly", "required": true }
+    ],
+    "template": "Act as a successful Upwork freelancer who wins jobs with short, specific proposals.\n\nThe client's job post:\n\"\"\"\n{{jobPost}}\n\"\"\"\n\nMy relevant experience:\n{{skills}}\n\n{{#portfolio}}A similar project I can show: {{portfolio}}{{/portfolio}}\n\n{{#offer}}My price and timeline: {{offer}}{{/offer}}\n\nWrite my proposal:\n- Start with one sentence that shows I understood the client's main problem. Do not start with \"Hi, I am\".\n- Then 2 to 3 short points on how I would do the job.\n- Mention my relevant experience in one or two lines.\n- Ask one smart question about the project.\n- End with a short call to action.\n\nRules:\n- Under 150 words.\n- Tone: {{tone}}.\n- Use only the facts I gave you. Do not invent past clients, numbers or skills.",
+    "example": {
+      "jobPost": "Need a WordPress website for my bakery with a menu page and WhatsApp order button.",
+      "skills": "2 years of WordPress. Built 15 small business websites.",
+      "portfolio": "A restaurant website I built last month",
+      "tone": "Friendly"
+    },
+    "recommendedTools": ["chatgpt", "claude", "grammarly"],
+    "tips": [
+      "Change the first line for every job. Clients can tell when a proposal is copied.",
+      "Read the job post twice and answer any question the client asked."
+    ],
+    "relatedArticles": ["best-ai-tools-for-freelancers"]
+  },
+  {
+    "slug": "client-email",
+    "title": "Client Email",
+    "titleRomanUrdu": "Client ko email",
+    "category": "business",
+    "description": "A clear, polite email to a client for updates, payments, delays or quotes, in the tone you choose.",
+    "fields": [
+      { "id": "purpose", "label": "What is the email about?", "type": "select", "options": ["A project update", "A payment reminder", "Asking for feedback", "Saying sorry for a delay", "Sending a price quote", "Something else"], "default": "A project update", "required": true },
+      { "id": "details", "label": "The main details", "type": "textarea", "placeholder": "e.g. Website is 80% done, homepage ready, need their logo file by Friday", "required": true },
+      { "id": "clientName", "label": "Client's name", "type": "text", "placeholder": "e.g. Sarah", "required": false },
+      { "id": "tone", "label": "Tone", "type": "select", "options": ["Polite", "Friendly", "Firm but polite"], "default": "Polite", "required": true }
+    ],
+    "template": "Act as a professional freelancer who writes clear, polite client emails.\n\nWrite an email to {{#clientName}}my client {{clientName}}{{/clientName}}{{^clientName}}a client{{/clientName}}.\nTopic: {{purpose}}.\n\nDetails:\n{{details}}\n\nFormat:\n- A short subject line.\n- A greeting, 2 to 3 short paragraphs, and a sign-off with [Your name].\n- If something is needed from the client, put it in a clear, separate sentence with a date if I gave one.\n\nRules:\n- Tone: {{tone}}.\n- Under 150 words.\n- Use only the facts I gave you. Do not add promises, prices or dates I didn't mention.",
+    "example": {
+      "purpose": "A project update",
+      "details": "Website is 80% done. Homepage is ready. I need their logo file by Friday.",
+      "clientName": "Sarah",
+      "tone": "Polite"
+    },
+    "recommendedTools": ["chatgpt", "claude", "grammarly"],
+    "tips": [
+      "Check names, amounts and dates before you send.",
+      "For payment reminders, attach the invoice again."
+    ],
+    "relatedArticles": []
+  },
+  {
+    "slug": "youtube-script",
+    "title": "YouTube Script",
+    "titleRomanUrdu": "YouTube video ka script",
+    "category": "youtube",
+    "description": "A full YouTube or Shorts script with a strong hook, clear main points and an ending that asks viewers to subscribe.",
+    "fields": [
+      { "id": "topic", "label": "Video topic", "type": "text", "placeholder": "e.g. How to earn your first $100 on Fiverr", "required": true },
+      { "id": "audience", "label": "Who is the video for?", "type": "text", "placeholder": "e.g. beginners with no experience", "required": false },
+      { "id": "length", "label": "Video length", "type": "select", "options": ["Under 1 minute (Short)", "About 5 minutes", "About 10 minutes"], "default": "About 5 minutes", "required": true },
+      { "id": "style", "label": "Style", "type": "select", "options": ["Educational", "Storytelling", "Funny", "Review"], "default": "Educational", "required": true },
+      { "id": "points", "label": "Points you must cover", "type": "textarea", "placeholder": "e.g. picking a skill, making a gig, first order", "required": false }
+    ],
+    "template": "Act as a YouTube scriptwriter who writes videos people watch to the end.\n\nWrite a script for a video about: {{topic}}.{{#audience}}\nThe viewers are: {{audience}}.{{/audience}}\nLength: {{length}}.\nStyle: {{style}}.\n\n{{#points}}Make sure the script covers:\n{{points}}{{/points}}\n\nFormat:\n1. Hook (first 5 to 10 seconds): one line that makes viewers want to keep watching.\n2. Short intro: what they will learn or get.\n3. Main part, split into clear sections with a heading for each.\n4. Ending: a short summary and a natural ask to like and subscribe.\n\nRules:\n- Write the words to be spoken, in short sentences that are easy to say out loud.\n- Add [B-roll: ...] notes where a picture or clip would help.\n- Do not invent statistics or facts. Write [check fact] next to any claim I should verify.",
+    "example": {
+      "topic": "How to earn your first $100 on Fiverr",
+      "audience": "beginners with no experience",
+      "length": "About 5 minutes",
+      "style": "Educational"
+    },
+    "recommendedTools": ["chatgpt", "claude", "gemini"],
+    "tips": [
+      "Read the script out loud and cut any line that feels slow.",
+      "Ask the AI for 5 different hooks and pick the best one."
+    ],
+    "relatedArticles": ["how-to-write-a-youtube-script-with-ai"]
+  },
+  {
+    "slug": "youtube-title-description",
+    "title": "YouTube Title and Description",
+    "titleRomanUrdu": "YouTube title aur description",
+    "category": "youtube",
+    "description": "Click-worthy title ideas and a search-friendly description with chapters and tags, from a short summary of your video.",
+    "fields": [
+      { "id": "topic", "label": "Video topic", "type": "text", "placeholder": "e.g. Best free AI tools for students", "required": true },
+      { "id": "summary", "label": "What does the video cover?", "type": "textarea", "placeholder": "e.g. 5 tools, how to use each one, which is free", "required": true },
+      { "id": "keyword", "label": "Main search keyword", "type": "text", "placeholder": "e.g. free ai tools for students", "required": false },
+      { "id": "links", "label": "Links to add", "type": "textarea", "placeholder": "e.g. Instagram, website", "required": false },
+      { "id": "channelName", "label": "Channel name", "type": "text", "placeholder": "e.g. Tech with Ali", "required": false }
+    ],
+    "template": "Act as a YouTube SEO expert.\n\nMy video is about: {{topic}}.\n\nWhat the video covers:\n{{summary}}\n\n{{#keyword}}Main search keyword: {{keyword}}{{/keyword}}\n\nGive me:\n1. 10 title ideas, each under 60 characters. Mix curiosity, numbers and clear benefits.\n2. A description:\n   - The first 2 lines summarise the video and{{#keyword}} include the keyword naturally{{/keyword}}{{^keyword}} include the main topic{{/keyword}}.\n   - A short paragraph on what viewers will learn.\n   - Chapters with [00:00] placeholder times for me to fill in.\n{{#links}}   - These links: {{links}}{{/links}}\n{{#channelName}}   - A line asking viewers to subscribe to {{channelName}}.{{/channelName}}\n3. 15 tags.\n4. 3 hashtags.\n\nRules:\n- No clickbait that the video doesn't deliver.\n- Do not invent facts about the video.",
+    "example": {
+      "topic": "Best free AI tools for students",
+      "summary": "5 free tools for notes, research and presentations, and how to use each one.",
+      "keyword": "free ai tools for students",
+      "channelName": "Tech with Ali"
+    },
+    "recommendedTools": ["chatgpt", "gemini", "claude"],
+    "tips": [
+      "Replace the [00:00] times with the real times from your video.",
+      "Pick the title that matches your thumbnail text."
+    ],
+    "relatedArticles": []
+  },
+  {
+    "slug": "youtube-thumbnail-idea",
+    "title": "YouTube Thumbnail Idea",
+    "titleRomanUrdu": "YouTube thumbnail ka idea",
+    "category": "design",
+    "description": "Three thumbnail ideas with an image prompt for each, ready to use in ChatGPT, Ideogram or Midjourney and finish in Canva.",
+    "fields": [
+      { "id": "videoTopic", "label": "Video topic", "type": "text", "placeholder": "e.g. I tried 5 AI tools for a week", "required": true },
+      { "id": "mainText", "label": "Text on the thumbnail (2 to 5 words)", "type": "text", "placeholder": "e.g. AI DID MY WORK?", "required": false },
+      { "id": "subject", "label": "Who or what should be in it?", "type": "text", "placeholder": "e.g. a surprised young man with a laptop", "required": false },
+      { "id": "style", "label": "Style", "type": "select", "options": ["Bold and colourful", "Clean and minimal", "Dark and dramatic", "Cartoon"], "default": "Bold and colourful", "required": true }
+    ],
+    "template": "Act as a YouTube thumbnail designer who knows what makes people click.\n\nMy video is about: {{videoTopic}}.\nStyle: {{style}}.\n{{#mainText}}Text on the thumbnail: \"{{mainText}}\"{{/mainText}}\n{{#subject}}Main subject: {{subject}}{{/subject}}\n\nGive me 3 different thumbnail ideas. For each one:\n1. The idea in one sentence.\n2. The layout: where the subject, the text and the background go.\n3. Colours: 2 or 3 main colours with good contrast.\n4. An image prompt in English for an AI image tool, describing the background and subject. Size 16:9 (1280x720). Leave empty space for the text, and do not put any text in the image.\n\nRules:\n- The thumbnail must be easy to read on a small phone screen.\n- Text on the thumbnail: 5 words or fewer.\n- Avoid misleading images that the video doesn't show.",
+    "example": {
+      "videoTopic": "I tried 5 AI tools for a week",
+      "mainText": "AI DID MY WORK?",
+      "subject": "a surprised young man with a laptop",
+      "style": "Bold and colourful"
+    },
+    "recommendedTools": ["chatgpt", "canva", "ideogram", "midjourney"],
+    "tips": [
+      "Make the background image with AI, then add the text in Canva so it stays sharp.",
+      "Look at your thumbnail at phone size before you upload it."
+    ],
+    "relatedArticles": ["how-to-create-ai-images-for-free"]
+  },
+  {
+    "slug": "instagram-caption",
+    "title": "Instagram Caption",
+    "titleRomanUrdu": "Instagram caption",
+    "category": "social",
+    "description": "Five caption options with a hook, a call to action and hashtags, matched to your post and goal.",
+    "fields": [
+      { "id": "post", "label": "What is the post about?", "type": "textarea", "placeholder": "e.g. New Eid collection of embroidered kurtas", "required": true },
+      { "id": "account", "label": "What kind of account is it?", "type": "text", "placeholder": "e.g. small clothing brand in Karachi", "required": false },
+      { "id": "goal", "label": "Goal of the post", "type": "select", "options": ["More likes and comments", "Sell a product", "Share information", "Get more followers"], "default": "More likes and comments", "required": true },
+      { "id": "tone", "label": "Tone", "type": "select", "options": ["Fun", "Professional", "Inspiring", "Casual"], "default": "Fun", "required": true },
+      { "id": "hashtags", "label": "Hashtags", "type": "select", "options": ["10 to 15 hashtags", "3 to 5 hashtags", "No hashtags"], "default": "3 to 5 hashtags", "required": true }
+    ],
+    "template": "Act as a social media manager who writes Instagram captions that get engagement.\n\nThe post is about: {{post}}\n{{#account}}The account: {{account}}{{/account}}\nGoal: {{goal}}.\nTone: {{tone}}.\n\nWrite 5 different captions. Each one should have:\n- A first line that grabs attention, because only the first line shows before \"more\".\n- 1 to 3 short lines after it.\n- A clear call to action that fits the goal.\n- {{hashtags}} that fit the post, at the end.\n\nRules:\n- Use emojis only where they add something.\n- Do not invent prices, discounts or offers I didn't mention.",
+    "example": {
+      "post": "New Eid collection of embroidered kurtas",
+      "account": "small clothing brand in Karachi",
+      "goal": "Sell a product",
+      "tone": "Fun",
+      "hashtags": "3 to 5 hashtags"
+    },
+    "recommendedTools": ["chatgpt", "meta-ai", "claude"],
+    "tips": [
+      "Pick one caption and change a few words so it sounds like your brand.",
+      "Ask the AI to make a version in Roman Urdu if your followers prefer it."
+    ],
+    "relatedArticles": ["best-ai-tools-for-social-media-marketing"]
+  },
+  {
+    "slug": "presentation-outline",
+    "title": "Presentation Outline",
+    "titleRomanUrdu": "Presentation ka outline",
+    "category": "study",
+    "description": "A slide-by-slide outline you can paste into Gamma, Canva or PowerPoint to build a presentation in minutes.",
+    "fields": [
+      { "id": "topic", "label": "Presentation topic", "type": "text", "placeholder": "e.g. How social media affects students", "required": true },
+      { "id": "purpose", "label": "What is it for?", "type": "select", "options": ["A class presentation", "A business pitch", "A training session", "A work report"], "default": "A class presentation", "required": true },
+      { "id": "slides", "label": "Number of slides", "type": "number", "placeholder": "e.g. 10", "required": false },
+      { "id": "audience", "label": "Who will watch it?", "type": "text", "placeholder": "e.g. my teacher and classmates", "required": false },
+      { "id": "mustInclude", "label": "Points that must be included", "type": "textarea", "placeholder": "e.g. screen time, effect on studies, healthy habits", "required": false }
+    ],
+    "template": "Act as a presentation expert who makes clear, simple slides.\n\nMake an outline for a presentation about: {{topic}}.\nIt is for: {{purpose}}.\n{{#audience}}The audience: {{audience}}.{{/audience}}\n{{#slides}}Number of slides: {{slides}}.{{/slides}}\n\n{{#mustInclude}}These points must be included:\n{{mustInclude}}{{/mustInclude}}\n\nFormat:\n- Separate slides with a line that has only ---\n- For each slide: a short title, then 3 to 5 bullet points of under 12 words each.\n- Start with a title slide and end with a summary or \"Questions?\" slide.\n- After the outline, suggest one image or chart idea for each slide.\n\nRules:\n- One idea per slide.\n- Do not invent statistics. Write [add source] next to any number I should check.",
+    "example": {
+      "topic": "How social media affects students",
+      "purpose": "A class presentation",
+      "slides": "10",
+      "audience": "my teacher and classmates"
+    },
+    "recommendedTools": ["chatgpt", "claude", "gamma"],
+    "tips": [
+      "Paste the outline into Gamma and choose \"Paste in text\" to turn it into slides.",
+      "Check every number with a trusted source before you present."
+    ],
+    "relatedArticles": ["how-to-make-a-presentation-with-gamma"]
+  },
+  {
+    "slug": "blog-article-outline",
+    "title": "Blog Article Outline",
+    "titleRomanUrdu": "Blog article ka outline",
+    "category": "writing",
+    "description": "A full blog outline with a title, headings, key points and FAQs, so you can write a useful article faster.",
+    "fields": [
+      { "id": "topic", "label": "Article topic", "type": "text", "placeholder": "e.g. How to start freelancing as a student", "required": true },
+      { "id": "keyword", "label": "Main search keyword", "type": "text", "placeholder": "e.g. freelancing for students", "required": false },
+      { "id": "audience", "label": "Who will read it?", "type": "text", "placeholder": "e.g. university students with no experience", "required": false },
+      { "id": "length", "label": "Article length", "type": "select", "options": ["About 800 words", "About 1,500 words", "About 2,500 words"], "default": "About 1,500 words", "required": true },
+      { "id": "notes", "label": "Your own points or experience", "type": "textarea", "placeholder": "e.g. I got my first order after 3 weeks", "required": false }
+    ],
+    "template": "Act as an experienced blog editor who writes helpful, search-friendly articles.\n\nMake an outline for an article about: {{topic}}.\n{{#keyword}}Main search keyword: {{keyword}}.{{/keyword}}\n{{#audience}}Readers: {{audience}}.{{/audience}}\nTarget length: {{length}}.\n\n{{#notes}}Include my own experience:\n{{notes}}{{/notes}}\n\nGive me:\n1. 5 title options under 60 characters{{#keyword}} that include the keyword{{/keyword}}.\n2. A meta description under 155 characters.\n3. The outline: H2 and H3 headings, with 2 to 4 bullet points under each saying what to cover.\n4. Where to add examples, screenshots or a table.\n5. 4 FAQs that readers often search for, with one-line answers.\n\nRules:\n- Put the most useful answer near the top. Don't make readers scroll for it.\n- Do not invent statistics. Write [add source] where a fact needs checking.",
+    "example": {
+      "topic": "How to start freelancing as a student",
+      "keyword": "freelancing for students",
+      "audience": "university students with no experience",
+      "length": "About 1,500 words"
+    },
+    "recommendedTools": ["chatgpt", "claude", "perplexity"],
+    "tips": [
+      "Use Perplexity to find sources for any fact the outline mentions.",
+      "Write the article in your own words, using the outline as a map."
+    ],
+    "relatedArticles": ["best-ai-writing-tools"]
+  },
+  {
+    "slug": "product-description",
+    "title": "Product Description",
+    "titleRomanUrdu": "Product ki description",
+    "category": "business",
+    "description": "A product title, bullet points and description for Daraz, Shopify or Instagram that sell without exaggerating.",
+    "fields": [
+      { "id": "productName", "label": "Product name", "type": "text", "placeholder": "e.g. Handmade leather wallet", "required": true },
+      { "id": "features", "label": "Features and details", "type": "textarea", "placeholder": "e.g. real cow leather, 6 card slots, brown and black, gift box", "required": true },
+      { "id": "customer", "label": "Who will buy it?", "type": "text", "placeholder": "e.g. men aged 20 to 40, gift buyers", "required": false },
+      { "id": "platform", "label": "Where will you sell it?", "type": "select", "options": ["Daraz", "Shopify or my own website", "Instagram or Facebook", "Amazon", "Somewhere else"], "default": "Daraz", "required": true },
+      { "id": "tone", "label": "Tone", "type": "select", "options": ["Simple and clear", "Premium", "Fun"], "default": "Simple and clear", "required": true }
+    ],
+    "template": "Act as an e-commerce copywriter who writes product listings that sell.\n\nProduct: {{productName}}\n\nFeatures and details:\n{{features}}\n\n{{#customer}}Who buys it: {{customer}}{{/customer}}\n\nSelling on: {{platform}}.\nTone: {{tone}}.\n\nWrite:\n1. A product title with the most important search words first, suitable for {{platform}}.\n2. 5 bullet points: each starts with a benefit, then the feature that gives it.\n3. A description of 80 to 150 words.\n4. 10 search keywords buyers might type.\n\nRules:\n- Use only the features I gave you. Do not invent materials, sizes, warranties or claims.\n- No exaggerated words like \"best in the world\" or \"100% guaranteed\".\n- Short sentences that are easy to read on a phone.",
+    "example": {
+      "productName": "Handmade leather wallet",
+      "features": "Real cow leather, 6 card slots, brown and black colours, comes in a gift box",
+      "customer": "men aged 20 to 40 and gift buyers",
+      "platform": "Daraz",
+      "tone": "Simple and clear"
+    },
+    "recommendedTools": ["chatgpt", "claude", "gemini"],
+    "tips": [
+      "Check the platform's title length limit before you paste.",
+      "Pair the listing with a clean product photo. Photoroom can remove the background on your phone."
+    ],
+    "relatedArticles": ["best-ai-tools-for-small-business"]
+  }
+]
