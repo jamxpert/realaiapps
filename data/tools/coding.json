@@ -923,7 +923,7 @@
       "Plan your pages and features before you start, so you use fewer credits.",
       "Connect GitHub early so you have a backup of the code."
     ],
-    "examplePrompt": "Build a one-page website for a home bakery in Lahore: hero with photo, menu with prices, order form that sends to email, and WhatsApp button.",
+    "examplePrompt": "Build a one-page website for a small home bakery: hero with photo, menu with prices, order form that sends to email, and WhatsApp button.",
     "limitations": [
       "Every message uses credits. The free plan gives only a few per day.",
       "Complex apps still need a developer to review and maintain."

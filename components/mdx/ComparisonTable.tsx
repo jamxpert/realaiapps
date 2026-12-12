@@ -59,7 +59,7 @@ export function ComparisonTable({ tools }: { tools: Tool[] }) {
         </table>
       </div>
       <figcaption className="mt-2 text-sm text-muted">
-        Prices checked on {checked.map(formatDate).join(", ")}. US prices; app store prices in Pakistan may be
+        Prices checked on {checked.map(formatDate).join(", ")}. US prices; app store prices in your country may be
         different.
       </figcaption>
     </figure>

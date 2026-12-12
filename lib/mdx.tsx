@@ -220,8 +220,8 @@ function makeComponents(article: Article): MdxComponents {
       return <Screenshot image={getImageInfo(src, where("Screenshot"))} alt={alt} caption={caption} />;
     },
     Callout: ({ type, children }: { type: string; children: ReactNode }) => {
-      if (type !== "tip" && type !== "warning" && type !== "pakistan") {
-        throw new Error(`${where("Callout")} type must be "tip", "warning" or "pakistan"`);
+      if (type !== "tip" && type !== "warning" && type !== "local") {
+        throw new Error(`${where("Callout")} type must be "tip", "warning" or "local"`);
       }
       return <Callout type={type satisfies CalloutType}>{children}</Callout>;
     },

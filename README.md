@@ -117,7 +117,7 @@ Steps:
 | `<Step number={1} title="...">...</Step>` | A numbered tutorial step. Steps also go to Google as a how-to. |
 | `<PromptBox>...</PromptBox>` | A prompt with a Copy button |
 | `<Screenshot src="/images/<slug>/shot.png" alt="..." caption="..." />` | A screenshot (see section 4) |
-| `<Callout type="tip">...</Callout>` | A highlighted note. Types: `tip`, `warning`, `pakistan` |
+| `<Callout type="tip">...</Callout>` | A highlighted note. Types: `tip`, `warning`, `local` |
 | `<FAQ />` | The questions from the frontmatter |
 | `<YouTube id="VIDEO_ID" title="..." />` | A video that only loads when the reader clicks play |
 | `<AffiliateDisclosure />` | The affiliate notice (added automatically when an article has affiliate links) |

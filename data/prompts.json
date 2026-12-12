@@ -15,7 +15,7 @@
     "template": "Act as an expert CV writer and recruiter who knows what hiring managers look for.\n\nI am applying for this job: {{jobTitle}}.\n\nMy work experience:\n{{experience}}\n\nMy skills:\n{{skills}}\n\n{{#education}}My education: {{education}}{{/education}}\n\n{{#achievements}}Achievements I am proud of:\n{{achievements}}{{/achievements}}\n\nTask: write a complete CV for me, aimed at the job above.\n\nFormat:\n1. A professional summary of 3 lines.\n2. Key skills as a short bullet list (8 to 12 skills).\n3. Work experience: for each role, 3 to 5 bullet points that start with an action verb and show results.\n4. Education.\n\nRules:\n- Use only the facts I gave you. Do not invent jobs, dates, degrees or numbers. Where a number would make a point stronger, write [add number] so I can fill it in.\n- Keep it to one page.\n- Use plain formatting with no tables or columns, so applicant tracking systems can read it.\n- After the CV, list 3 questions I should answer to make it stronger.",
     "example": {
       "jobTitle": "Customer support officer",
-      "experience": "2 years at a telecom call centre in Lahore. Handled 60+ calls a day and trained 3 new staff.",
+      "experience": "2 years at a telecom call centre. Handled 60+ calls a day and trained 3 new staff.",
       "skills": "MS Excel, English and Urdu, customer handling, CRM software",
       "education": "BBA, University of the Punjab, 2023"
     },
@@ -223,7 +223,7 @@
     "description": "Five caption options with a hook, a call to action and hashtags, matched to your post and goal.",
     "fields": [
       { "id": "post", "label": "What is the post about?", "type": "textarea", "placeholder": "e.g. New Eid collection of embroidered kurtas", "required": true },
-      { "id": "account", "label": "What kind of account is it?", "type": "text", "placeholder": "e.g. small clothing brand in Karachi", "required": false },
+      { "id": "account", "label": "What kind of account is it?", "type": "text", "placeholder": "e.g. small clothing brand", "required": false },
       { "id": "goal", "label": "Goal of the post", "type": "select", "options": ["More likes and comments", "Sell a product", "Share information", "Get more followers"], "default": "More likes and comments", "required": true },
       { "id": "tone", "label": "Tone", "type": "select", "options": ["Fun", "Professional", "Inspiring", "Casual"], "default": "Fun", "required": true },
       { "id": "hashtags", "label": "Hashtags", "type": "select", "options": ["10 to 15 hashtags", "3 to 5 hashtags", "No hashtags"], "default": "3 to 5 hashtags", "required": true }
@@ -231,7 +231,7 @@
     "template": "Act as a social media manager who writes Instagram captions that get engagement.\n\nThe post is about: {{post}}\n{{#account}}The account: {{account}}{{/account}}\nGoal: {{goal}}.\nTone: {{tone}}.\n\nWrite 5 different captions. Each one should have:\n- A first line that grabs attention, because only the first line shows before \"more\".\n- 1 to 3 short lines after it.\n- A clear call to action that fits the goal.\n- {{hashtags}} that fit the post, at the end.\n\nRules:\n- Use emojis only where they add something.\n- Do not invent prices, discounts or offers I didn't mention.",
     "example": {
       "post": "New Eid collection of embroidered kurtas",
-      "account": "small clothing brand in Karachi",
+      "account": "small clothing brand",
       "goal": "Sell a product",
       "tone": "Fun",
       "hashtags": "3 to 5 hashtags"
@@ -302,12 +302,12 @@
     "title": "Product Description",
     "titleRomanUrdu": "Product ki description",
     "category": "business",
-    "description": "A product title, bullet points and description for Daraz, Shopify or Instagram that sell without exaggerating.",
+    "description": "A product title, bullet points and description for Amazon, Shopify or Instagram that sell without exaggerating.",
     "fields": [
       { "id": "productName", "label": "Product name", "type": "text", "placeholder": "e.g. Handmade leather wallet", "required": true },
       { "id": "features", "label": "Features and details", "type": "textarea", "placeholder": "e.g. real cow leather, 6 card slots, brown and black, gift box", "required": true },
       { "id": "customer", "label": "Who will buy it?", "type": "text", "placeholder": "e.g. men aged 20 to 40, gift buyers", "required": false },
-      { "id": "platform", "label": "Where will you sell it?", "type": "select", "options": ["Daraz", "Shopify or my own website", "Instagram or Facebook", "Amazon", "Somewhere else"], "default": "Daraz", "required": true },
+      { "id": "platform", "label": "Where will you sell it?", "type": "select", "options": ["Amazon", "Etsy", "Shopify or my own website", "Instagram or Facebook", "Somewhere else"], "default": "Amazon", "required": true },
       { "id": "tone", "label": "Tone", "type": "select", "options": ["Simple and clear", "Premium", "Fun"], "default": "Simple and clear", "required": true }
     ],
     "template": "Act as an e-commerce copywriter who writes product listings that sell.\n\nProduct: {{productName}}\n\nFeatures and details:\n{{features}}\n\n{{#customer}}Who buys it: {{customer}}{{/customer}}\n\nSelling on: {{platform}}.\nTone: {{tone}}.\n\nWrite:\n1. A product title with the most important search words first, suitable for {{platform}}.\n2. 5 bullet points: each starts with a benefit, then the feature that gives it.\n3. A description of 80 to 150 words.\n4. 10 search keywords buyers might type.\n\nRules:\n- Use only the features I gave you. Do not invent materials, sizes, warranties or claims.\n- No exaggerated words like \"best in the world\" or \"100% guaranteed\".\n- Short sentences that are easy to read on a phone.",
@@ -315,7 +315,7 @@
       "productName": "Handmade leather wallet",
       "features": "Real cow leather, 6 card slots, brown and black colours, comes in a gift box",
       "customer": "men aged 20 to 40 and gift buyers",
-      "platform": "Daraz",
+      "platform": "Amazon",
       "tone": "Simple and clear"
     },
     "recommendedTools": ["chatgpt", "claude", "gemini"],

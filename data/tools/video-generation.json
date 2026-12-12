@@ -963,7 +963,7 @@
       "Use a clear, well-lit reference image for better consistency.",
       "Credits expire each month, so use them before renewal."
     ],
-    "examplePrompt": "A street food vendor in Lahore flipping parathas at night, warm lights, steam rising, slow camera push in, cinematic.",
+    "examplePrompt": "A street food vendor flipping parathas at night, warm lights, steam rising, slow camera push in, cinematic.",
     "limitations": [
       "Clips are short; longer videos need editing together.",
       "Monthly credits don't roll over.",
@@ -1113,7 +1113,7 @@
       "Write each shot like a film direction: subject, action, camera, light.",
       "Check your credits; higher plans give many more."
     ],
-    "examplePrompt": "Wide shot of a girl flying a kite on a rooftop in Karachi at sunset, the camera slowly rises above the city.",
+    "examplePrompt": "Wide shot of a girl flying a kite on a city rooftop at sunset, the camera slowly rises above the city.",
     "limitations": [
       "Free access is limited.",
       "Each clip is short.",
@@ -1244,7 +1244,7 @@
       "Start video from a strong image you made first.",
       "Annual plans cost much less per month."
     ],
-    "examplePrompt": "Slow dolly shot of a cup of chai on a Lahore rooftop at golden hour, steam rising, kites in the sky, cinematic.",
+    "examplePrompt": "Slow dolly shot of a cup of chai on a city rooftop at golden hour, steam rising, kites in the sky, cinematic.",
     "limitations": [
       "Credits run out fast on video.",
       "The free plan has no monthly credits.",

@@ -37,7 +37,7 @@ export default function AboutPage() {
         wanted one place that answers those questions plainly.
       </p>
       <p>
-        Many of our readers are in Pakistan, so we also check things like Urdu support and whether you need
+        Many of our readers live outside the US, so we also check things like Urdu support and whether you need
         an international card to pay.
       </p>
 

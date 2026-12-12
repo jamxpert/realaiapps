@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 const variants = {
   tip: { label: "Tip", className: "border-line bg-surface" },
   warning: { label: "Warning", className: "border-accent bg-surface" },
-  pakistan: { label: "Pakistan tip", className: "border-l-4 border-l-accent border-line bg-surface" },
+  local: { label: "Local tip", className: "border-l-4 border-l-accent border-line bg-surface" },
 } as const;
 
 export type CalloutType = keyof typeof variants;

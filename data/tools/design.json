@@ -139,7 +139,7 @@
     "freePlan": true,
     "freePlanDetails": "20 AI uses per month.",
     "cheapestPaidPlan": "Pro — $18/month or $144/year",
-    "pricingNote": "US prices. App store prices in Pakistan may be different.",
+    "pricingNote": "US prices. App store prices in your country may be different.",
     "priceCheckedOn": "2026-11-24",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown",
@@ -379,7 +379,7 @@
     ],
     "useCases": [
       "Product photos for an online store",
-      "Daraz, Etsy and Amazon listings",
+      "Etsy, Amazon and eBay listings",
       "Instagram product posts",
       "Profile pictures"
     ],
@@ -465,7 +465,7 @@
     ],
     "faq": [
       {
-        "question": "Is Photoroom good for Daraz or Instagram shops?",
+        "question": "Is Photoroom good for online marketplace or Instagram shops?",
         "answer": "Yes. It's made for product photos: clean white backgrounds for marketplaces, and styled scenes for social media."
       }
     ],
@@ -475,7 +475,7 @@
     "otherPlans": [
       "Max — about $34.99/month"
     ],
-    "pricingNote": "US prices. App store prices in Pakistan may be different.",
+    "pricingNote": "US prices. App store prices in your country may be different.",
     "priceCheckedOn": "2026-11-29",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown"

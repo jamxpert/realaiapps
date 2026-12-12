@@ -104,7 +104,7 @@
           "It delivers the finished files and a summary."
         ],
         "plans": "Free with daily credits (one task at a time). Paid plans give more credits and parallel tasks.",
-        "example": "Plan a 5-day trip to Turkey on a $1,500 budget with flights from Lahore, hotels and a daily schedule."
+        "example": "Plan a 5-day trip to Turkey on a $1,500 budget with flights from my city, hotels and a daily schedule."
       }
     ],
     "howItWorks": [
@@ -196,7 +196,7 @@
       "Use AI Slides with your own notes or a document for better slides.",
       "Phone calls and video use many credits, so check your balance."
     ],
-    "examplePrompt": "Make a 12-slide presentation about the benefits of solar energy for homes in Pakistan, with costs, savings and a simple chart.",
+    "examplePrompt": "Make a 12-slide presentation about the benefits of solar energy for homes, with costs, savings and a simple chart.",
     "limitations": [
       "Agent work uses credits quickly, and costs are hard to predict.",
       "AI phone calls may not work in every country.",

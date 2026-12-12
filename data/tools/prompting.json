@@ -537,7 +537,7 @@
       "Use the generated prompt as a starting point, then edit it to fit your case.",
       "Put changing parts in variables like {{customer_message}} so you can test many inputs."
     ],
-    "examplePrompt": "Task for the prompt generator: \"Write product descriptions for a Pakistani clothing brand from a list of fabric, colour and size details, in a warm tone, under 60 words.\"",
+    "examplePrompt": "Task for the prompt generator: \"Write product descriptions for a small clothing brand from a list of fabric, colour and size details, in a warm tone, under 60 words.\"",
     "limitations": [
       "No free plan. You need API credit, paid with a card that works for international payments.",
       "A Claude Pro subscription does not include API credit."

@@ -51,7 +51,7 @@
       },
       {
         "title": "Say who you are and what you need",
-        "text": "Start with context: \"I am a university student in Lahore. Help me...\". The more it knows, the better the answer."
+        "text": "Start with context: \"I am a first-year university student. Help me...\". The more it knows, the better the answer."
       },
       {
         "title": "Give the task and the format",
@@ -210,7 +210,7 @@
           "It writes a structured report with citations you can click to check."
         ],
         "plans": "Free (a few reports a month) and paid plans (more reports).",
-        "example": "What are the pros and cons of studying a master's in Germany vs the UK for a Pakistani student? Include costs and visa rules."
+        "example": "What are the pros and cons of studying a master's in Germany vs the UK for an international student? Include costs and visa rules."
       },
       {
         "name": "Codex",
@@ -274,7 +274,7 @@
     "otherPlans": [
       "Plus — $20/month"
     ],
-    "pricingNote": "US prices. App store prices in Pakistan may be different.",
+    "pricingNote": "US prices. App store prices in your country may be different.",
     "priceCheckedOn": "2026-11-24",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown",
@@ -565,7 +565,7 @@
     "otherPlans": [
       "Google AI Pro — $19.99/month"
     ],
-    "pricingNote": "US prices. App store prices in Pakistan may be different.",
+    "pricingNote": "US prices. App store prices in your country may be different.",
     "priceCheckedOn": "2026-11-24",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown",
@@ -617,7 +617,7 @@
       "In Excel, ask \"explain this formula\" or \"add a column that calculates profit\".",
       "In Edge, open Copilot in the sidebar and ask it to summarise the page you are reading."
     ],
-    "examplePrompt": "Make a weekly budget table for a student in Karachi with rent, food, transport and savings, and explain how to track it in Excel.",
+    "examplePrompt": "Make a weekly budget table for a university student with rent, food, transport and savings, and explain how to track it in Excel.",
     "limitations": [
       "Copilot inside Word and Excel needs a paid Microsoft 365 plan.",
       "Answers can be wrong. Open the source links for anything important."

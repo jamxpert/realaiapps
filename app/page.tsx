@@ -194,7 +194,7 @@ export default function HomePage() {
         <Section id="urdu-guides" title="Roman Urdu guides" link={{ href: "/urdu", label: "Sab Urdu guides" }}>
           <p className="-mt-2 max-w-2xl text-muted">
             AI tools ke asaan guides Roman Urdu mein: step by step tareeqay, copy karne wale prompts aur
-            Pakistan ke liye tips.
+            aap ke mulk ke liye tips.
           </p>
           {urdu.length > 0 && (
             <div className="mt-6">

@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Urdu Guides: AI Roman Urdu Mein",
   description:
-    "AI tools ke asaan guides Roman Urdu mein: step by step tareeqay, copy karne wale prompts aur Pakistan ke liye tips.",
+    "AI tools ke asaan guides Roman Urdu mein: step by step tareeqay, copy karne wale prompts aur aap ke mulk ke liye tips.",
   path: "/urdu",
 });
 
@@ -21,7 +21,7 @@ export default function UrduPage() {
       intro={
         <p>
           Yahan AI tools ke guides asaan Roman Urdu mein hain. Har guide mein step by step tareeqa, copy
-          karne wale prompts aur Pakistan ke liye kaam ki tips hain. Naye guides sab se upar nazar aate hain.
+          karne wale prompts aur aap ke mulk ke liye kaam ki tips hain. Naye guides sab se upar nazar aate hain.
         </p>
       }
     >

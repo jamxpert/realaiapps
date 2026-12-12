@@ -38,7 +38,7 @@
       },
       {
         "title": "Write a prompt",
-        "text": "Describe the subject, style, lighting and mood, for example \"a cosy tea stall in old Lahore at dusk, warm light, watercolour\"."
+        "text": "Describe the subject, style, lighting and mood, for example \"a cosy tea stall in an old city street at dusk, warm light, watercolour\"."
       },
       {
         "title": "Pick and refine",
@@ -58,7 +58,7 @@
       "Use the aspect ratio setting for the shape you need, such as 16:9 for YouTube thumbnails.",
       "Text inside images is better in Ideogram."
     ],
-    "examplePrompt": "a cosy roadside chai stall in old Lahore at dusk, warm string lights, steam rising from cups, watercolour illustration, soft colours",
+    "examplePrompt": "a cosy roadside chai stall in an old city street at dusk, warm string lights, steam rising from cups, watercolour illustration, soft colours",
     "limitations": [
       "No free plan and no free trial.",
       "On the cheaper plans, your images are public in the gallery."
@@ -146,7 +146,7 @@
     "freePlan": false,
     "freePlanDetails": "No free plan and no free trial.",
     "cheapestPaidPlan": "Basic — $10/month",
-    "pricingNote": "US prices. App store prices in Pakistan may be different.",
+    "pricingNote": "US prices. App store prices in your country may be different.",
     "priceCheckedOn": "2026-11-24",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown",
@@ -205,7 +205,7 @@
       "Use the prompt enhance option if you are not sure how to describe a style.",
       "Lower the number of images per generation to save tokens."
     ],
-    "examplePrompt": "flat illustration of a young woman working on a laptop in a small Karachi apartment, plants, morning light, clean pastel colours",
+    "examplePrompt": "flat illustration of a young woman working on a laptop in a small city apartment, plants, morning light, clean pastel colours",
     "limitations": [
       "Free images are public, and the best models cost more tokens.",
       "Plan names and token prices change often."

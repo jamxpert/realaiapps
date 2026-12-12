@@ -39,7 +39,7 @@
       },
       {
         "title": "Ask a full question",
-        "text": "Write it like you would ask a person: \"What are the cheapest ways to send money from Dubai to Pakistan?\""
+        "text": "Write it like you would ask a person: \"What are the cheapest ways to send money to family in another country?\""
       },
       {
         "title": "Check the sources",
@@ -54,7 +54,7 @@
       "Add a time, like \"in 2026\", for recent information.",
       "Open at least two sources for anything important."
     ],
-    "examplePrompt": "Compare the best laptops under 150,000 rupees in Pakistan for a university student in 2026. Show a table of price, battery life and weight, with sources.",
+    "examplePrompt": "Compare the best laptops under $600 for a university student in 2026. Show a table of price, battery life and weight, with sources.",
     "limitations": [
       "It can still misread a source. Check the links.",
       "The free plan gives only a few Pro searches per day."
@@ -284,7 +284,7 @@
     "otherPlans": [
       "Education Pro — $10/month"
     ],
-    "pricingNote": "US prices. App store prices in Pakistan may be different.",
+    "pricingNote": "US prices. App store prices in your country may be different.",
     "priceCheckedOn": "2026-11-24",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown",

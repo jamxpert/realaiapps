@@ -30,7 +30,7 @@ export default function HowWeTestPage() {
       <p>
         AI tools change their prices often. Every price on this site shows the day we checked it on the
         tool&apos;s own website. Prices are in US dollars unless we say otherwise. App store prices in
-        Pakistan and other countries can be different.
+        your country can be different.
       </p>
       <p>
         If you see a price that has changed, please <Link href="/contact">tell us</Link> and we will update it.
@@ -43,7 +43,7 @@ export default function HowWeTestPage() {
         add the problems we ran into ourselves.
       </p>
 
-      <h2>4. We check what matters in Pakistan</h2>
+      <h2>4. We check what matters where you live</h2>
       <p>
         For each tool we note whether it works with Urdu and Roman Urdu, and whether you need an
         international card to pay. Until we have tested this ourselves, we show &quot;Not tested yet&quot;
