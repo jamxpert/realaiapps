@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Container } from "@/components/Container";
 import { FAQ } from "@/components/mdx/FAQ";
+import { toolLandingIndexable } from "@/lib/indexing";
 import { JsonLd, absoluteUrl, breadcrumbSchema, pageMetadata } from "@/lib/seo";
 import { checkedYear, faqSchema, itemListSchema, toolsInCategory } from "@/lib/tool-seo";
 import { categories, categoryInfo, categoryPath } from "@/lib/tool-utils";
@@ -19,6 +20,7 @@ export const metadata: Metadata = pageMetadata({
   title: `Free AI Tools (${year}): ${freeTools.length} AI Tools With a Free Plan`,
   description: `${freeTools.length} AI tools you can use for free: chatbots, image and video generators, voice, music, coding and more. What each free plan includes and its limits.`,
   path,
+  noindex: !toolLandingIndexable,
 });
 
 const crumbs = [{ label: "Home", href: "/" }, { label: "Tools", href: "/tools" }, { label: "Free AI tools" }];

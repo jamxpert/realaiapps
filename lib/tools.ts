@@ -99,6 +99,14 @@ const toolSchema = z
     featured: z.boolean().default(false),
     sponsored: z.boolean().default(false),
     sponsoredUntil: isoDate.optional(),
+    /** Hand-written notes. The page is indexed only when intro has enough words (lib/indexing.ts). */
+    editorial: z
+      .strictObject({
+        intro: z.string().trim().default(""),
+        tips: z.array(text).max(8, "Use at most 8 tips").default([]),
+        updatedAt: isoDate.optional(),
+      })
+      .optional(),
   })
   .refine((tool) => !tool.sponsored || tool.sponsoredUntil !== undefined, {
     message: "A sponsored tool needs a sponsoredUntil date (YYYY-MM-DD)",

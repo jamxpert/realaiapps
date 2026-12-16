@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { FilteredArticles } from "@/components/FilteredArticles";
 import { EmptyListing, ListingPage } from "@/components/ListingPage";
 import { getArticles, toSummary } from "@/lib/content";
+import { listingIndexable } from "@/lib/indexing";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
@@ -9,6 +10,7 @@ export const metadata: Metadata = pageMetadata({
   description:
     "Step-by-step AI tutorials in English and Roman Urdu, with prompts you can copy.",
   path: "/tutorials",
+  noindex: !listingIndexable(getArticles("tutorial").length),
 });
 
 export default function TutorialsPage() {

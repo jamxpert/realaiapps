@@ -17,13 +17,15 @@ interface PageMetadataInput {
   /** Use the title as-is, without "| RealAIApps" (home page). */
   absoluteTitle?: boolean;
   article?: { publishedTime: string; modifiedTime: string; tags: string[]; section: string };
+  /** Keep the page out of search results but let crawlers follow its links (see lib/indexing.ts). */
+  noindex?: boolean;
 }
 
 /**
  * Full metadata for a page. Next merges Open Graph shallowly, so every page
  * sets all of it here instead of relying on the root layout.
  */
-export function pageMetadata({ title, description, path, hasOwnImage = false, absoluteTitle: forceAbsolute = false, article }: PageMetadataInput): Metadata {
+export function pageMetadata({ title, description, path, hasOwnImage = false, absoluteTitle: forceAbsolute = false, article, noindex = false }: PageMetadataInput): Metadata {
   // Search results cut titles at about 60 characters, so long titles drop the "| RealAIApps" suffix
   // to keep the words people searched for visible.
   const absoluteTitle = forceAbsolute || title.length + site.name.length + 3 > 62;
@@ -37,6 +39,7 @@ export function pageMetadata({ title, description, path, hasOwnImage = false, ab
     title: absoluteTitle ? { absolute: title } : title,
     description,
     alternates: { canonical: path },
+    ...(noindex ? { robots: { index: false, follow: true, googleBot: { index: false, follow: true } } } : {}),
     openGraph: {
       title: shareTitle,
       description,

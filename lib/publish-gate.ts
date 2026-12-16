@@ -20,6 +20,11 @@ export interface GateInput {
 }
 
 /** Words in an MDX body, without comments, code blocks, component tags or Markdown syntax. */
+/** True when a data page's editorial intro is long enough to be indexed (contentRules.minEditorialWords). */
+export function editorialIndexable(intro: string | undefined): boolean {
+  return countWords(intro ?? "") >= contentRules.minEditorialWords;
+}
+
 export function countWords(body: string): number {
   const text = body
     .replace(/<!--[\s\S]*?-->/g, " ")

@@ -7,11 +7,13 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Container } from "@/components/Container";
 import { PricingTable } from "@/components/PricingTable";
 import { ToolCard } from "@/components/ToolCard";
+import { Editorial } from "@/components/Editorial";
 import { FAQ } from "@/components/mdx/FAQ";
 import { ToolLinkButton } from "@/components/ToolLinkButton";
 import { getArticlesForTool, liveReviewUrl, reviewsEnabled, typeConfig } from "@/lib/content";
 import { getTasksForTool } from "@/lib/finder-data";
 import { formatDate } from "@/lib/format";
+import { toolIndexable } from "@/lib/indexing";
 import {
   allAlternatives,
   alternativesPath,
@@ -54,6 +56,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `${tool.shortDescription} ${tool.freePlan ? "Free plan available" : "No free plan"}; paid from ${tool.cheapestPaidPlan}. Guide, ${extras ? `${extras}, ` : ""}tips and alternatives.`,
     ),
     path: `/tools/${tool.slug}`,
+    noindex: !toolIndexable(tool),
   });
 }
 
@@ -189,6 +192,8 @@ export default async function ToolPage({ params }: Props) {
           Free plan: {tool.freePlan ? "yes" : "no"} · Paid from: {tool.cheapestPaidPlan}
         </p>
       </div>
+
+      <Editorial editorial={tool.editorial} />
 
       <div className="mt-6 flex flex-wrap items-center gap-4">
         <ToolLinkButton tool={tool} />

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ArticleGrid } from "@/components/ArticleCard";
 import { EmptyListing, ListingPage } from "@/components/ListingPage";
 import { getArticlesByLanguage, toSummary } from "@/lib/content";
+import { listingIndexable } from "@/lib/indexing";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
@@ -9,6 +10,7 @@ export const metadata: Metadata = pageMetadata({
   description:
     "AI tools ke asaan guides Roman Urdu mein: step by step tareeqay, copy karne wale prompts aur aap ke mulk ke liye tips.",
   path: "/urdu",
+  noindex: !listingIndexable(getArticlesByLanguage("roman-urdu").length),
 });
 
 export default function UrduPage() {

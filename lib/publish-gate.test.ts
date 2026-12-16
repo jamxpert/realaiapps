@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { contentRules, countImages, countWords, findPlaceholders, publishIssues, realAuthorIds } from "./publish-gate.ts";
+import { contentRules, countImages, countWords, editorialIndexable, findPlaceholders, publishIssues, realAuthorIds } from "./publish-gate.ts";
 
 const words = (n: number) => Array.from({ length: n }, (_, i) => `word${i}`).join(" ");
 const screenshots = (n: number) => Array.from({ length: n }, () => '<Screenshot src="/images/x.png" alt="x" />').join("\n");
@@ -64,4 +64,12 @@ test("reviews also need tested: true and a rating", () => {
   const base = { type: "review", language: "en", draft: false, body, author: "ali" };
   assert.deepEqual(publishIssues({ ...base, tested: false, rating: null }, authors), ["tested is not true", "no rating"]);
   assert.deepEqual(publishIssues({ ...base, tested: true, rating: 8 }, authors), []);
+});
+
+test("editorialIndexable needs the minimum number of editorial words", () => {
+  const min = contentRules.minEditorialWords;
+  assert.equal(editorialIndexable(words(min)), true);
+  assert.equal(editorialIndexable(words(min - 1)), false);
+  assert.equal(editorialIndexable(undefined), false);
+  assert.equal(editorialIndexable(""), false);
 });

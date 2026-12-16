@@ -10,6 +10,7 @@ export const metadata: Metadata = pageMetadata({
   description:
     "Search all RealAIApps reviews, comparisons, tutorials and AI tools.",
   path: "/search",
+  noindex: true,
 });
 
 export default function SearchPage() {

@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
-import { type Article, getArticles, getArticlesByLanguage, sectionEnabled, typeConfig } from "@/lib/content";
+import { type Article, getArticles, getArticlesByLanguage, typeConfig } from "@/lib/content";
 import { prompts, tasks } from "@/lib/finder-data";
+import { listingIndexable, promptIndexable, taskIndexable, toolIndexable, toolLandingIndexable } from "@/lib/indexing";
 import { absoluteUrl } from "@/lib/seo";
 import { staticPages } from "@/lib/static-pages";
 import { allAlternatives, alternativesPath, toolsInCategory } from "@/lib/tool-seo";
@@ -16,45 +17,53 @@ function newest(list: Article[]): string | undefined {
   return list.reduce<string | undefined>((max, a) => (max === undefined || a.updatedAt > max ? a.updatedAt : max), undefined);
 }
 
+/** Landing pages built from the tool data: categories, alternatives and free tools. */
+function toolLandingPages(): MetadataRoute.Sitemap {
+  return [
+    ...categories.map((c) => ({ url: absoluteUrl(categoryPath(c)), lastModified: newestCheck(toolsInCategory(c)) })),
+    ...tools
+      .filter((t) => allAlternatives(t).length > 0)
+      .map((t) => ({ url: absoluteUrl(alternativesPath(t)), lastModified: newestCheck([t, ...allAlternatives(t)]) })),
+    { url: absoluteUrl("/tools/free"), lastModified: newestCheck(tools.filter((t) => t.freePlan)) },
+  ];
+}
+
 // Built once into a file at build time (the site is a static export).
 export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const articles = getArticles().filter((a) => !a.draft);
   const newestTool = tools.reduce((max, t) => (t.priceCheckedOn > max ? t.priceCheckedOn : max), "");
 
+  // A listing page is in the sitemap only when it lists enough articles to be indexed.
+  const listing = (path: string, list: Article[]) =>
+    listingIndexable(list.length) ? [{ path, lastModified: newest(list) }] : [];
+
   const listings: { path: string; lastModified?: string }[] = [
     { path: "/", lastModified: newest(articles) },
     // The blog hub lists every article, so it changes whenever any article does.
-    { path: "/blog", lastModified: newest(articles) },
-    ...(["review", "list", "comparison", "tutorial"] as const)
-      .filter((type) => sectionEnabled(type))
-      .map((type) => ({
-        path: typeConfig[type].base,
-        lastModified: newest(articles.filter((a) => a.type === type)),
-      })),
-    { path: "/urdu", lastModified: newest(getArticlesByLanguage("roman-urdu").filter((a) => !a.draft)) },
+    ...listing("/blog", articles),
+    ...(["review", "list", "comparison", "tutorial"] as const).flatMap((type) =>
+      listing(typeConfig[type].base, articles.filter((a) => a.type === type)),
+    ),
+    ...listing("/urdu", getArticlesByLanguage("roman-urdu").filter((a) => !a.draft)),
     { path: "/tools", lastModified: newestTool },
   ];
 
   return [
     ...listings.map(({ path, lastModified }) => ({ url: absoluteUrl(path), ...(lastModified ? { lastModified } : {}) })),
     ...articles.map((a) => ({ url: absoluteUrl(a.url), lastModified: a.updatedAt })),
-    ...tools.map((t) => ({ url: absoluteUrl(`/tools/${t.slug}`), lastModified: t.priceCheckedOn })),
-    // Landing pages built from the tool data: categories, alternatives and free tools.
-    ...categories.map((c) => ({ url: absoluteUrl(categoryPath(c)), lastModified: newestCheck(toolsInCategory(c)) })),
-    ...tools
-      .filter((t) => allAlternatives(t).length > 0)
-      .map((t) => ({ url: absoluteUrl(alternativesPath(t)), lastModified: newestCheck([t, ...allAlternatives(t)]) })),
-    { url: absoluteUrl("/tools/free"), lastModified: newestCheck(tools.filter((t) => t.freePlan)) },
+    // Tool, task and prompt pages are in the sitemap only once they have an editorial intro.
+    ...tools.filter(toolIndexable).map((t) => ({ url: absoluteUrl(`/tools/${t.slug}`), lastModified: t.priceCheckedOn })),
+    ...(toolLandingIndexable ? toolLandingPages() : []),
     // AI Tool Finder: the main page and one page per task. A task page changes when its picks' prices do.
     { url: absoluteUrl("/tool-finder"), lastModified: newestTool },
-    ...tasks.map((task) => ({
+    ...tasks.filter(taskIndexable).map((task) => ({
       url: absoluteUrl(`/tool-finder/${task.slug}`),
       lastModified: newestCheck(tools.filter((t) => task.picks.some((p) => p.tool === t.slug))),
     })),
     // Prompt Generator: the template list and one page per template.
     { url: absoluteUrl("/prompt-generator") },
-    ...prompts.map((p) => ({ url: absoluteUrl(`/prompt-generator/${p.slug}`) })),
+    ...prompts.filter(promptIndexable).map((p) => ({ url: absoluteUrl(`/prompt-generator/${p.slug}`) })),
     ...Object.values(staticPages).map((p) => ({ url: absoluteUrl(p.path), lastModified: p.updated })),
   ];
 }

@@ -106,6 +106,14 @@ export const site = {
       "lorem",
       "TODO",
     ],
+    // Pages built from data (tools, Tool Finder tasks, prompt templates) are indexed only when their
+    // "editorial" intro has at least this many hand-written words. Others get noindex, follow.
+    minEditorialWords: 150,
+    // Listing pages (blog tabs, /best, /tutorials, /urdu) with fewer live articles get noindex, follow.
+    minListingArticles: 3,
+    // Tool landing pages built only from tool data: /tools/category/*, /tools/*/alternatives and
+    // /tools/free. They have no hand-written text, so they stay out of search results until this is true.
+    indexToolLandingPages: false,
   },
 
   // ---------- Optional features. All are off while their value is empty. ----------

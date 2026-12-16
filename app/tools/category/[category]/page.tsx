@@ -7,6 +7,7 @@ import { ToolCard } from "@/components/ToolCard";
 import { ComparisonTable } from "@/components/mdx/ComparisonTable";
 import { FAQ } from "@/components/mdx/FAQ";
 import { getArticles } from "@/lib/content";
+import { toolLandingIndexable } from "@/lib/indexing";
 import { JsonLd, absoluteUrl, breadcrumbSchema, pageMetadata } from "@/lib/seo";
 import { alternativesPath, checkedYear, faqSchema, itemListSchema, metaDescription, toolsInCategory } from "@/lib/tool-seo";
 import { type Category, categories, categoryInfo, categoryPath } from "@/lib/tool-utils";
@@ -45,6 +46,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `The best ${info.plural.toLowerCase().replace(/^ai/, "AI")} to ${info.job.toLowerCase()}: ${list.map((t) => t.name).join(", ")}. Our pick is ${pick.name}. ${free.length} have a free plan. Prices, pros and guides.`,
     ),
     path: categoryPath(category),
+    noindex: !toolLandingIndexable,
   });
 }
 

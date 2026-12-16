@@ -14,6 +14,14 @@ export { type PromptCategory, type TaskCategory, promptCategories, taskCategorie
 const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, "Use lowercase letters, numbers and hyphens only");
 const text = z.string().trim().min(1, "Must not be empty");
 
+/** Hand-written notes. The page is indexed only when intro has enough words (lib/indexing.ts). */
+const editorialSchema = z
+  .strictObject({
+    intro: z.string().trim().default(""),
+    tips: z.array(text).max(8, "Use at most 8 tips").default([]),
+  })
+  .optional();
+
 const pickSchema = z.strictObject({
   tool: slug,
   rank: z.int().min(1).max(4),
@@ -29,6 +37,7 @@ const taskSchema = z.strictObject({
   picks: z.array(pickSchema).min(2, "A task needs at least 2 picks").max(4, "A task can have at most 4 picks"),
   promptTemplate: slug.optional(),
   relatedArticles: z.array(slug).max(6).default([]),
+  editorial: editorialSchema,
 });
 
 const fieldSchema = z.strictObject({
@@ -54,6 +63,7 @@ const promptSchema = z.strictObject({
   recommendedTools: z.array(slug).min(1).max(4),
   tips: z.array(text).max(5).default([]),
   relatedArticles: z.array(slug).max(6).default([]),
+  editorial: editorialSchema,
 });
 
 export type Task = z.output<typeof taskSchema>;

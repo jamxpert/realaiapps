@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ArticleGrid } from "@/components/ArticleCard";
 import { EmptyListing, ListingPage } from "@/components/ListingPage";
 import { getArticles, toSummary } from "@/lib/content";
+import { listingIndexable } from "@/lib/indexing";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
@@ -9,6 +10,7 @@ export const metadata: Metadata = pageMetadata({
   description:
     "The best AI tools for students, professionals, freelancers, teachers and businesses, and for coding, video, voice, images and more.",
   path: "/best",
+  noindex: !listingIndexable(getArticles("list").length),
 });
 
 // Lists named "best-ai-tools-for-<people>" are about who you are; every other list is about a job.

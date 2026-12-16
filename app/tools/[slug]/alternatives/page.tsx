@@ -6,6 +6,7 @@ import { Container } from "@/components/Container";
 import { ToolLinkButton } from "@/components/ToolLinkButton";
 import { ComparisonTable } from "@/components/mdx/ComparisonTable";
 import { FAQ } from "@/components/mdx/FAQ";
+import { toolLandingIndexable } from "@/lib/indexing";
 import { JsonLd, absoluteUrl, breadcrumbSchema, pageMetadata } from "@/lib/seo";
 import { allAlternatives, alternativesPath, checkedYear, faqSchema, itemListSchema, metaDescription } from "@/lib/tool-seo";
 import { categoryInfo, categoryPath } from "@/lib/tool-utils";
@@ -32,6 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `Looking for a ${tool.name} alternative? Compare ${alts.map((t) => t.name).join(", ")}${free.length > 0 ? `. ${free.length} have a free plan` : ""}. Features, prices and who each is best for.`,
     ),
     path: alternativesPath(tool),
+    noindex: !toolLandingIndexable,
   });
 }
 

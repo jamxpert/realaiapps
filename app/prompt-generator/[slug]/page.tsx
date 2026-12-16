@@ -3,10 +3,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Container } from "@/components/Container";
+import { Editorial } from "@/components/Editorial";
 import { PromptGenerator } from "@/components/PromptGenerator";
 import { ToolLinkButton } from "@/components/ToolLinkButton";
 import { getPromptTemplate, getTaskForPrompt, prompts } from "@/lib/finder-data";
 import { getArticles, typeConfig } from "@/lib/content";
+import { promptIndexable } from "@/lib/indexing";
 import { buildPrompt, promptCategoryLabels } from "@/lib/prompt-template";
 import { JsonLd, absoluteUrl, breadcrumbSchema, pageMetadata } from "@/lib/seo";
 import { metaDescription } from "@/lib/tool-seo";
@@ -29,6 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${template.title} Prompt Generator (Free)`,
     description: metaDescription(`${template.description} Free, in English, Roman Urdu or Urdu.`),
     path: `/prompt-generator/${template.slug}`,
+    noindex: !promptIndexable(template),
   });
 }
 
@@ -76,6 +79,8 @@ export default async function PromptTemplatePage({ params }: Props) {
       <h1 className="mt-1 text-3xl font-extrabold tracking-tight sm:text-4xl">{template.title} prompt generator</h1>
       <p className="mt-2 text-lg text-muted">Fill in the details, then copy your ready prompt.</p>
       <p className="mt-4 max-w-3xl">{template.description}</p>
+
+      <Editorial editorial={template.editorial} />
 
       <div className="mt-8">
         <PromptGenerator template={template} />

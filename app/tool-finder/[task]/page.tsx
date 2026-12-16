@@ -3,10 +3,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Container } from "@/components/Container";
+import { Editorial } from "@/components/Editorial";
 import { ToolFinder } from "@/components/ToolFinder";
 import { finderExtras, finderTools, getTask, popularTaskSlugs, tasks } from "@/lib/finder-data";
 import type { Task } from "@/lib/finder-validate";
 import { formatDate } from "@/lib/format";
+import { taskIndexable } from "@/lib/indexing";
 import { JsonLd, breadcrumbSchema, pageMetadata } from "@/lib/seo";
 import { taskCategoryLabels } from "@/lib/tool-finder";
 import { itemListSchema, metaDescription } from "@/lib/tool-seo";
@@ -58,6 +60,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `The best AI tools to ${lowerFirst(task.title)}: ${names}${more}. Why each one fits, free plans and prices checked ${formatDate(newestCheck(task))}.`,
     ),
     path: `/tool-finder/${task.slug}`,
+    noindex: !taskIndexable(task),
   });
 }
 
@@ -89,6 +92,8 @@ export default async function TaskPage({ params }: Props) {
         free plan.{top && ` Our top pick is ${top.tool.name}: ${top.reason}`} Prices were last checked on{" "}
         {formatDate(newestCheck(task))}.
       </p>
+
+      <Editorial editorial={task.editorial} />
 
       <div className="mt-8 max-w-4xl">
         <ToolFinder
