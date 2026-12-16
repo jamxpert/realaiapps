@@ -3,8 +3,8 @@ import { notFound } from "next/navigation";
 import { ArticleLayout } from "@/components/ArticleLayout";
 import {
   type ArticleType,
+  articleSlugParams,
   getArticle,
-  getArticles,
   getRelatedArticles,
   getTranslation,
   toSummary,
@@ -22,7 +22,7 @@ interface Props {
 export function makeArticleRoute(type: ArticleType) {
   return {
     generateStaticParams() {
-      return getArticles(type).map((article) => ({ slug: article.slug }));
+      return articleSlugParams(type);
     },
 
     async generateMetadata({ params }: Props): Promise<Metadata> {

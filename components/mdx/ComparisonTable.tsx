@@ -1,10 +1,12 @@
 import Link from "next/link";
+import { PRICE_DISCLAIMER } from "@/components/PricingTable";
 import { ToolLinkButton } from "@/components/ToolLinkButton";
+import { site } from "@/data/site";
 import { formatDate } from "@/lib/format";
 import { categoryLabels, internationalCardLabel, urduSupportLabels } from "@/lib/tool-utils";
 import type { Tool } from "@/lib/tools";
 
-const rows: [string, (tool: Tool) => string][] = [
+const allRows: [string, (tool: Tool) => string][] = [
   ["Category", (t) => categoryLabels[t.category]],
   ["Free plan", (t) => (t.freePlan ? `Yes. ${t.freePlanDetails}` : t.freePlanDetails)],
   ["Cheapest paid plan", (t) => t.cheapestPaidPlan],
@@ -13,7 +15,10 @@ const rows: [string, (tool: Tool) => string][] = [
   ["Our rating", (t) => (t.rating !== undefined ? `${t.rating}/10` : "Not reviewed yet")],
 ];
 
-export function ComparisonTable({ tools }: { tools: Tool[] }) {
+// No rating row while the reviews section is off.
+const rows = allRows.filter(([label]) => site.features.reviews || label !== "Our rating");
+
+export function ComparisonTable({ tools, showDisclaimer = true }: { tools: Tool[]; showDisclaimer?: boolean }) {
   const checked = [...new Set(tools.map((t) => t.priceCheckedOn))].sort();
   return (
     <figure className="not-prose my-8">
@@ -59,8 +64,7 @@ export function ComparisonTable({ tools }: { tools: Tool[] }) {
         </table>
       </div>
       <figcaption className="mt-2 text-sm text-muted">
-        Prices checked on {checked.map(formatDate).join(", ")}. US prices; app store prices in your country may be
-        different.
+        Prices checked on {checked.map(formatDate).join(", ")}.{showDisclaimer && ` ${PRICE_DISCLAIMER}`}
       </figcaption>
     </figure>
   );

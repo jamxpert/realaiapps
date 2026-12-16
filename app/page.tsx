@@ -7,7 +7,7 @@ import { Container } from "@/components/Container";
 import { NewsletterForm } from "@/components/NewsletterForm";
 import { ToolCard } from "@/components/ToolCard";
 import { site } from "@/data/site";
-import { getArticles, getArticlesByLanguage, toSummary } from "@/lib/content";
+import { getArticles, getArticlesByLanguage, reviewsEnabled, toSummary } from "@/lib/content";
 import { prompts } from "@/lib/finder-data";
 import { features } from "@/lib/site-config";
 import { JsonLd, organization, pageMetadata, websiteSchema } from "@/lib/seo";
@@ -57,16 +57,18 @@ function Section({
 }
 
 export default function HomePage() {
+  // Empty while the reviews section is off in data/site.ts.
   const reviews = getArticles("review").slice(0, 3).map(toSummary);
   const tutorials = getArticles("tutorial").slice(0, 3).map(toSummary);
-  const guides = [...getArticles("list"), ...getArticles("comparison")]
-    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
-    .slice(0, 3)
-    .map(toSummary);
+  const blogPosts = getArticles("blog").slice(0, 3).map(toSummary);
   // Skip Urdu guides already shown above, so no card appears twice.
-  const shown = new Set([...reviews, ...tutorials, ...guides].map((a) => a.url));
+  const shown = new Set([...reviews, ...tutorials, ...blogPosts].map((a) => a.url));
   const urdu = getArticlesByLanguage("roman-urdu")
     .filter((a) => !shown.has(a.url))
+    .slice(0, 3)
+    .map(toSummary);
+  const guides = [...getArticles("list"), ...getArticles("comparison")]
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
     .slice(0, 3)
     .map(toSummary);
   const popularTools = sortTools(tools, "rating").slice(0, 6);
@@ -103,9 +105,11 @@ export default function HomePage() {
             </button>
           </form>
           <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
-            <Link href="/reviews" className="font-semibold text-accent hover:underline">
-              Read reviews
-            </Link>
+            {reviewsEnabled && (
+              <Link href="/reviews" className="font-semibold text-accent hover:underline">
+                Read reviews
+              </Link>
+            )}
             <Link href="/best/best-ai-apps" className="font-semibold text-accent hover:underline">
               Best AI apps
             </Link>
@@ -175,8 +179,30 @@ export default function HomePage() {
           </Section>
         )}
 
+        {blogPosts.length > 0 && (
+          <Section id="latest-articles" title="Latest articles" link={{ href: "/blog/type/blog", label: "All articles" }}>
+            <ArticleGrid articles={blogPosts} />
+          </Section>
+        )}
+
+        <Section id="urdu-guides" title="Roman Urdu guides" link={{ href: "/urdu", label: "Sab Urdu guides" }}>
+          <p className="-mt-2 max-w-2xl text-muted">
+            AI tools ke asaan guides Roman Urdu mein: step by step tareeqay, copy karne wale prompts aur
+            aap ke mulk ke liye tips.
+          </p>
+          {urdu.length > 0 && (
+            <div className="mt-6">
+              <ArticleGrid articles={urdu} />
+            </div>
+          )}
+        </Section>
+
         {guides.length > 0 && (
-          <Section id="best-and-compare" title="Best tools and comparisons" link={{ href: "/best", label: "All lists" }}>
+          <Section
+            id="best-and-compare"
+            title={site.features.comparisons ? "Best tools and comparisons" : "Best tools lists"}
+            link={{ href: "/best", label: "All lists" }}
+          >
             <ArticleGrid articles={guides} />
           </Section>
         )}
@@ -189,18 +215,6 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
-        </Section>
-
-        <Section id="urdu-guides" title="Roman Urdu guides" link={{ href: "/urdu", label: "Sab Urdu guides" }}>
-          <p className="-mt-2 max-w-2xl text-muted">
-            AI tools ke asaan guides Roman Urdu mein: step by step tareeqay, copy karne wale prompts aur
-            aap ke mulk ke liye tips.
-          </p>
-          {urdu.length > 0 && (
-            <div className="mt-6">
-              <ArticleGrid articles={urdu} />
-            </div>
-          )}
         </Section>
 
         <Section id="how-we-test" title="How we test">

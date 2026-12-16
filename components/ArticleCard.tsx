@@ -18,7 +18,7 @@ export function ArticleCard({ article, headingLevel = "h3", priority = false }: 
     <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface card-hover">
       <Image
         src={article.cover.card ?? article.cover.src}
-        alt=""
+        alt={article.title}
         width={article.cover.width}
         height={article.cover.height}
         sizes="(min-width: 1024px) 384px, (min-width: 640px) 50vw, 100vw"

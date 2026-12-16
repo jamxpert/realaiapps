@@ -36,8 +36,9 @@ export function ArticleLayout({ article, content, headings, translation, related
           Draft: only visible in development. It will not be published.
         </p>
       )}
-      <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_15rem] lg:gap-12">
-        <article className="min-w-0">
+      {/* One table of contents: below the cover on mobile, in the right-hand column on desktop. */}
+      <article className="lg:grid lg:grid-cols-[minmax(0,1fr)_15rem] lg:gap-x-12">
+        <div className="min-w-0 lg:col-start-1">
           <header className="max-w-3xl">
             <Breadcrumbs
               items={[
@@ -109,21 +110,19 @@ export function ArticleLayout({ article, content, headings, translation, related
               />
             )}
           </div>
+        </div>
 
-          <div className="mt-8 max-w-3xl">
-            <TableOfContents headings={headings} variant="mobile" />
+        {headings.length >= 2 && (
+          <div className="mt-8 max-w-3xl lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-0">
+            <TableOfContents headings={headings} />
           </div>
+        )}
 
-          <div className="prose mt-8 max-w-3xl sm:prose-lg">
-            {content}
-            {showDisclosure && <AffiliateDisclosure />}
-          </div>
-        </article>
-
-        <aside className="hidden lg:block">
-          <TableOfContents headings={headings} variant="desktop" />
-        </aside>
-      </div>
+        <div className="prose mt-8 max-w-3xl min-w-0 sm:prose-lg lg:col-start-1">
+          {content}
+          {showDisclosure && <AffiliateDisclosure />}
+        </div>
+      </article>
 
       {related.length > 0 && (
         <section aria-labelledby="related-heading" className="mt-16 border-t border-line pt-10">

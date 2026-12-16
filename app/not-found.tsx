@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Container } from "@/components/Container";
+import { site } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Page not found",
@@ -8,11 +9,11 @@ export const metadata: Metadata = {
 };
 
 const popular = [
-  { href: "/reviews", label: "AI tool reviews" },
+  ...(site.features.reviews ? [{ href: "/reviews", label: "AI tool reviews" }] : []),
   { href: "/tutorials", label: "Tutorials" },
   { href: "/urdu", label: "Roman Urdu guides" },
   { href: "/tools", label: "AI tools directory" },
-  { href: "/compare", label: "Comparisons" },
+  ...(site.features.comparisons ? [{ href: "/compare", label: "Comparisons" }] : []),
   { href: "/best", label: "Best tools lists" },
 ];
 

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BlogHub, hubMetadata } from "@/components/BlogHub";
-import { getHubTab, hubTabs } from "@/lib/blog-hub";
+import { getHubTab, visibleHubTabs } from "@/lib/blog-hub";
 
 interface Props {
   params: Promise<{ tab: string }>;
@@ -11,7 +11,7 @@ export const dynamicParams = false;
 
 // "All" lives at /blog itself.
 export function generateStaticParams() {
-  return hubTabs.filter((t) => t.key !== "all").map((t) => ({ tab: t.key }));
+  return visibleHubTabs.filter((t) => t.key !== "all").map((t) => ({ tab: t.key }));
 }
 
 async function tabFrom(params: Props["params"]) {

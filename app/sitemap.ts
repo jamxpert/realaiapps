@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { type Article, getArticles, getArticlesByLanguage, typeConfig } from "@/lib/content";
+import { type Article, getArticles, getArticlesByLanguage, sectionEnabled, typeConfig } from "@/lib/content";
 import { prompts, tasks } from "@/lib/finder-data";
 import { absoluteUrl } from "@/lib/seo";
 import { staticPages } from "@/lib/static-pages";
@@ -26,10 +26,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/", lastModified: newest(articles) },
     // The blog hub lists every article, so it changes whenever any article does.
     { path: "/blog", lastModified: newest(articles) },
-    ...(["review", "list", "comparison", "tutorial"] as const).map((type) => ({
-      path: typeConfig[type].base,
-      lastModified: newest(articles.filter((a) => a.type === type)),
-    })),
+    ...(["review", "list", "comparison", "tutorial"] as const)
+      .filter((type) => sectionEnabled(type))
+      .map((type) => ({
+        path: typeConfig[type].base,
+        lastModified: newest(articles.filter((a) => a.type === type)),
+      })),
     { path: "/urdu", lastModified: newest(getArticlesByLanguage("roman-urdu").filter((a) => !a.draft)) },
     { path: "/tools", lastModified: newestTool },
   ];

@@ -9,7 +9,7 @@ import { PricingTable } from "@/components/PricingTable";
 import { ToolCard } from "@/components/ToolCard";
 import { FAQ } from "@/components/mdx/FAQ";
 import { ToolLinkButton } from "@/components/ToolLinkButton";
-import { getArticlesForTool, typeConfig } from "@/lib/content";
+import { getArticlesForTool, liveReviewUrl, reviewsEnabled, typeConfig } from "@/lib/content";
 import { getTasksForTool } from "@/lib/finder-data";
 import { formatDate } from "@/lib/format";
 import {
@@ -138,8 +138,11 @@ export default async function ToolPage({ params }: Props) {
     ["Category", categoryLabels[tool.category]],
     ["Works in Urdu", urduSupportLabels[tool.urduSupport]],
     ["Needs an international card", internationalCardLabel(tool.needsInternationalCard)],
-    ["Our rating", tool.rating !== undefined ? `${tool.rating}/10` : "Not reviewed yet"],
+    ...(reviewsEnabled
+      ? [["Our rating", tool.rating !== undefined ? `${tool.rating}/10` : "Not reviewed yet"] as [string, string]]
+      : []),
   ];
+  const reviewUrl = liveReviewUrl(tool.reviewSlug);
 
   const contents: [string, string, boolean][] = [
     ["about", `What is ${tool.name}?`, true],
@@ -189,8 +192,8 @@ export default async function ToolPage({ params }: Props) {
 
       <div className="mt-6 flex flex-wrap items-center gap-4">
         <ToolLinkButton tool={tool} />
-        {tool.reviewSlug && (
-          <Link href={`/reviews/${tool.reviewSlug}`} className="font-semibold text-accent hover:underline">
+        {reviewUrl && (
+          <Link href={reviewUrl} className="font-semibold text-accent hover:underline">
             Read our {tool.name} review
           </Link>
         )}

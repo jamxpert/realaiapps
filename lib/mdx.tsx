@@ -20,7 +20,7 @@ import { Step } from "@/components/mdx/Step";
 import { VerdictBox } from "@/components/mdx/VerdictBox";
 import { YouTube } from "@/components/mdx/YouTube";
 import { PLACEHOLDER } from "./article-schema";
-import type { Article } from "./content";
+import { type Article, hiddenArticleLink } from "./content";
 import { finderTools, getPromptTemplate, getTask, prompts, tasks } from "./finder-data";
 import { getImageInfo } from "./images";
 import { requireTool } from "./tools";
@@ -51,6 +51,25 @@ function rehypeCollectHeadings({ into }: { into: Heading[] }) {
       if ("children" in node) node.children.forEach(visit);
     };
     visit(tree);
+  };
+}
+
+// ---------- Repeated review sections ----------
+
+/** Body sections that only repeat the Pros and Cons box, which reviews already show from the frontmatter. */
+const repeatedReviewSections = new Set(["what we like", "what could be better"]);
+
+/** In reviews, leaves out those sections: the h2 and everything up to the next h2. The MDX files are not changed. */
+function rehypeDropRepeatedSections({ enabled }: { enabled: boolean }) {
+  return (tree: Root) => {
+    if (!enabled) return;
+    let skipping = false;
+    tree.children = tree.children.filter((node) => {
+      if (node.type === "element" && node.tagName === "h2") {
+        skipping = repeatedReviewSections.has(textOf(node).trim().toLowerCase());
+      }
+      return !skipping;
+    });
   };
 }
 
@@ -126,6 +145,14 @@ type MdxComponents = NonNullable<MDXRemoteProps["components"]>;
 
 function makeComponents(article: Article): MdxComponents {
   const where = (component: string) => `${article.file}: <${component}>`;
+  // The price disclaimer appears once per page: under the first price table, and not at all when
+  // the article already says it in its own words.
+  let priceDisclaimerShown = /prices?[^.\n]{0,80}(may|can) be different|may differ/i.test(article.body);
+  const takePriceDisclaimer = () => {
+    const show = !priceDisclaimerShown;
+    priceDisclaimerShown = true;
+    return show;
+  };
   const reviewOnly = (component: string) => {
     if (article.type !== "review") throw new Error(`${where(component)} only works in reviews`);
     return article;
@@ -133,12 +160,23 @@ function makeComponents(article: Article): MdxComponents {
 
   return {
     // Markdown elements
-    a: ({ href = "", ...props }: ComponentPropsWithoutRef<"a">) =>
-      href.startsWith("/") || href.startsWith("#") ? (
-        <Link href={href} {...props} />
-      ) : (
-        <a href={href} target="_blank" rel="noopener" {...props} />
-      ),
+    a: ({ href = "", children, ...props }: ComponentPropsWithoutRef<"a">) => {
+      if (!href.startsWith("/") && !href.startsWith("#")) {
+        return (
+          <a href={href} target="_blank" rel="noopener" {...props}>
+            {children}
+          </a>
+        );
+      }
+      // A link to an article that isn't published: redirect it, or show its text without a link.
+      const hidden = hiddenArticleLink(href);
+      if (hidden === null) return <>{children}</>;
+      return (
+        <Link href={hidden ?? href} {...props}>
+          {children}
+        </Link>
+      );
+    },
     img: () => {
       throw new Error(`${article.file}: use <Screenshot src="..." alt="..." /> instead of a Markdown image`);
     },
@@ -164,7 +202,9 @@ function makeComponents(article: Article): MdxComponents {
       }
       return <FAQ items={article.faq} />;
     },
-    PricingTable: ({ tool }: { tool: string }) => <PricingTable tool={requireTool(tool, where("PricingTable"))} />,
+    PricingTable: ({ tool }: { tool: string }) => (
+      <PricingTable tool={requireTool(tool, where("PricingTable"))} showDisclaimer={takePriceDisclaimer()} />
+    ),
     ToolCard: ({ tool }: { tool: string }) => (
       <div className="not-prose my-6">
         <ToolCard tool={requireTool(tool, where("ToolCard"))} />
@@ -174,7 +214,12 @@ function makeComponents(article: Article): MdxComponents {
       if (!Array.isArray(tools) || tools.length < 2 || !tools.every((t) => typeof t === "string")) {
         throw new Error(`${where("ComparisonTable")} needs tools={["slug-a", "slug-b"]} with at least two tools`);
       }
-      return <ComparisonTable tools={tools.map((t: string) => requireTool(t, where("ComparisonTable")))} />;
+      return (
+        <ComparisonTable
+          tools={tools.map((t: string) => requireTool(t, where("ComparisonTable")))}
+          showDisclaimer={takePriceDisclaimer()}
+        />
+      );
     },
     AffiliateButton: ({ tool, children }: { tool: string; children?: ReactNode }) => (
       <span className="not-prose my-4 block">
@@ -250,6 +295,7 @@ export async function renderArticle(article: Article): Promise<{ content: ReactE
         remarkPlugins: [remarkGfm],
         rehypePlugins: [
           [rehypePlaceholders, { hide: process.env.NODE_ENV === "production" }],
+          [rehypeDropRepeatedSections, { enabled: article.type === "review" }],
           rehypeSlug,
           [rehypeCollectHeadings, { into: headings }],
         ],

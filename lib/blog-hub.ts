@@ -1,4 +1,4 @@
-import { type Article, getArticles } from "./content";
+import { type Article, getArticles, sectionEnabled } from "./content";
 
 // The /blog hub lists every article of every type, newest first, 12 per page.
 // Each tab and each page is its own static page:
@@ -20,8 +20,13 @@ export const hubTabs = [
 export type HubTab = (typeof hubTabs)[number];
 export type HubTabKey = HubTab["key"];
 
+/** Tabs that are built and shown. Tabs of switched-off sections (reviews, comparisons) are left out. */
+export const visibleHubTabs: readonly HubTab[] = hubTabs.filter(
+  (t) => (t.key !== "reviews" || sectionEnabled("review")) && (t.key !== "compare" || sectionEnabled("comparison")),
+);
+
 export function getHubTab(key: string): HubTab | undefined {
-  return hubTabs.find((t) => t.key === key);
+  return visibleHubTabs.find((t) => t.key === key);
 }
 
 /** Published articles in a tab, newest first. */

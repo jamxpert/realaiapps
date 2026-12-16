@@ -5,6 +5,7 @@ import { z } from "zod";
 import { type ImageInfo, getImageInfo } from "./images";
 import type { ArticleSummary } from "./article-summary";
 import { getTool, tools } from "./tools";
+import { site } from "../data/site";
 
 // ---------- Article types ----------
 
@@ -67,11 +68,14 @@ const frontmatterSchema = z.discriminatedUnion("type", [
     ...common,
     type: z.literal("review"),
     toolSlug: slug,
+    // true only after hands-on testing. Untested reviews are never published.
+    tested: z.boolean().default(false),
     verdict: z.strictObject({
       // null = not rated yet ("Rating coming soon").
       rating: z.number().min(0).max(10).nullable(),
-      bestFor: z.string().min(1),
-      notFor: z.string().min(1),
+      // Optional: the Best for / Not for boxes only show when filled in.
+      bestFor: z.string().min(1).optional(),
+      notFor: z.string().min(1).optional(),
       summary: z.string().min(1),
     }),
     pros: z.array(z.string().min(1)).min(1),
@@ -234,7 +238,68 @@ function checkLinks(all: Article[]): void {
   }
 }
 
-const articles: Article[] = loadAll();
+const allArticles: Article[] = loadAll();
+
+/** Article types whose whole section can be switched off in data/site.ts (features). */
+const sectionFeatures: Partial<Record<ArticleType, keyof typeof site.features>> = {
+  review: "reviews",
+  comparison: "comparisons",
+};
+
+/** Whether a section (its listing page, menu link and article pages) is switched on in data/site.ts. */
+export function sectionEnabled(type: ArticleType): boolean {
+  const feature = sectionFeatures[type];
+  return feature ? site.features[feature] : true;
+}
+
+export const reviewsEnabled: boolean = sectionEnabled("review");
+
+/** Whether an article is published: its section is on, and reviews also need `tested: true`. */
+function isLive(article: Article): boolean {
+  if (!sectionEnabled(article.type)) return false;
+  if (article.type === "review") return article.tested;
+  return true;
+}
+
+/** Published articles. Every listing, route, sitemap, feed and search index reads from this. */
+const articles: Article[] = allArticles.filter(isLive);
+
+/**
+ * Static params for app/<type>/[slug] routes. A static export can't build a dynamic route with no
+ * pages, so a switched-off section gets one placeholder slug. Its page is a 404, and
+ * scripts/remove-hidden-sections.mjs deletes the whole folder from out/ after the build.
+ */
+export function articleSlugParams(type: ArticleType): { slug: string }[] {
+  const params = getArticles(type).map((article) => ({ slug: article.slug }));
+  return params.length > 0 ? params : [{ slug: "section-off" }];
+}
+
+/** The URL of a tool's review if that review is published, otherwise undefined. */
+export function liveReviewUrl(reviewSlug: string | undefined): string | undefined {
+  if (!reviewSlug) return undefined;
+  return articles.find((a) => a.type === "review" && a.slug === reviewSlug)?.url;
+}
+
+/**
+ * Where a link in an article body should point when its target is not published:
+ * a hidden review goes to its tool's page, a hidden listing page (/reviews, /compare) goes to /tools,
+ * and any other hidden article returns null, so the link is shown as plain text.
+ * Returns undefined when the link can stay as it is. The MDX files are not changed.
+ */
+export function hiddenArticleLink(href: string): string | null | undefined {
+  const target = href.replace(/[?#].*$/, "").replace(/\/$/, "");
+  for (const type of articleTypes) {
+    const base = typeConfig[type].base;
+    if (target !== base && !target.startsWith(`${base}/`)) continue;
+    const articleSlug = target.slice(base.length + 1);
+    if (!articleSlug) return sectionEnabled(type) ? undefined : "/tools";
+    if (articleSlug.includes("/") || articles.some((a) => a.type === type && a.slug === articleSlug)) return undefined;
+    const hidden = allArticles.find((a) => a.type === type && a.slug === articleSlug);
+    if (!hidden) return undefined;
+    return hidden.type === "review" ? `/tools/${hidden.toolSlug}` : null;
+  }
+  return undefined;
+}
 
 // ---------- Queries ----------
 

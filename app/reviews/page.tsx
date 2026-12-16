@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { FilteredArticles } from "@/components/FilteredArticles";
 import { EmptyListing, ListingPage } from "@/components/ListingPage";
-import { getArticles, toSummary } from "@/lib/content";
+import { getArticles, reviewsEnabled, toSummary } from "@/lib/content";
 import { categories, categoryLabels } from "@/lib/tool-utils";
 import { pageMetadata } from "@/lib/seo";
 
@@ -13,6 +14,8 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function ReviewsPage() {
+  // Switched off in data/site.ts: scripts/remove-hidden-sections.mjs deletes this page from out/ after the build.
+  if (!reviewsEnabled) notFound();
   const reviews = getArticles("review").map(toSummary);
   return (
     <ListingPage

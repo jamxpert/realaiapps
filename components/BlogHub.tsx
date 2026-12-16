@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PER_PAGE, type HubTab, hubArticles, hubPath, hubTabs, pageCount } from "@/lib/blog-hub";
+import { PER_PAGE, type HubTab, hubArticles, hubPath, pageCount, visibleHubTabs } from "@/lib/blog-hub";
 import { toSummary } from "@/lib/content";
 import { JsonLd, breadcrumbSchema, pageMetadata } from "@/lib/seo";
 import { ArticleGrid } from "./ArticleCard";
@@ -56,7 +56,7 @@ export function BlogHub({ tab, page }: { tab: HubTab; page: number }) {
 
       <nav aria-label="Filter articles" className="mt-8 -mx-4 overflow-x-auto px-4">
         <ul className="flex gap-2 pb-1">
-          {hubTabs.map((t) => {
+          {visibleHubTabs.map((t) => {
             const active = t.key === tab.key;
             return (
               <li key={t.key}>

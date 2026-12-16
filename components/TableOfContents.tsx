@@ -1,36 +1,47 @@
+"use client";
+
+import { useEffect, useRef } from "react";
 import type { Heading } from "@/lib/mdx";
 
-function Links({ headings }: { headings: Heading[] }) {
-  return (
-    <ol className="space-y-1 text-sm">
-      {headings.map((h) => (
-        <li key={h.id} className={h.level === 3 ? "pl-4" : ""}>
-          <a href={`#${h.id}`} className="block py-1 text-muted hover:text-fg hover:underline">
-            {h.text}
-          </a>
-        </li>
-      ))}
-    </ol>
-  );
-}
+/**
+ * One table of contents for every screen size: a collapsible box below the cover on mobile,
+ * and an always-open, sticky list in the right-hand column on desktop.
+ * Hidden when there are fewer than 2 headings.
+ */
+export function TableOfContents({ headings }: { headings: Heading[] }) {
+  const ref = useRef<HTMLDetailsElement>(null);
 
-/** Collapsible on mobile, sticky in the sidebar on desktop. Hidden when there are fewer than 2 headings. */
-export function TableOfContents({ headings, variant }: { headings: Heading[]; variant: "mobile" | "desktop" }) {
+  // Closed by default on mobile, always open on desktop (where the summary can't be clicked).
+  useEffect(() => {
+    const desktop = window.matchMedia("(min-width: 1024px)");
+    const sync = () => {
+      if (ref.current) ref.current.open = desktop.matches;
+    };
+    sync();
+    desktop.addEventListener("change", sync);
+    return () => desktop.removeEventListener("change", sync);
+  }, []);
+
   if (headings.length < 2) return null;
-  if (variant === "mobile") {
-    return (
-      <details className="rounded-2xl border border-line px-4 py-2 lg:hidden">
-        <summary className="cursor-pointer py-1 font-semibold">On this page</summary>
-        <nav aria-label="Table of contents" className="pt-2 pb-1">
-          <Links headings={headings} />
-        </nav>
-      </details>
-    );
-  }
   return (
-    <nav aria-label="Table of contents" className="sticky top-24 hidden max-h-[calc(100dvh-8rem)] overflow-y-auto lg:block">
-      <p className="mb-2 text-sm font-semibold">On this page</p>
-      <Links headings={headings} />
-    </nav>
+    <details
+      ref={ref}
+      className="rounded-2xl border border-line px-4 py-2 lg:sticky lg:top-24 lg:max-h-[calc(100dvh-8rem)] lg:overflow-y-auto lg:rounded-none lg:border-0 lg:p-0"
+    >
+      <summary className="cursor-pointer py-1 font-semibold lg:pointer-events-none lg:mb-2 lg:list-none lg:py-0 lg:text-sm">
+        On this page
+      </summary>
+      <nav aria-label="Table of contents" className="pt-2 pb-1 lg:p-0">
+        <ol className="space-y-1 text-sm">
+          {headings.map((h) => (
+            <li key={h.id} className={h.level === 3 ? "pl-4" : ""}>
+              <a href={`#${h.id}`} className="block py-1 text-muted hover:text-fg hover:underline">
+                {h.text}
+              </a>
+            </li>
+          ))}
+        </ol>
+      </nav>
+    </details>
   );
 }

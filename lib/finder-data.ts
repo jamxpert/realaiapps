@@ -3,7 +3,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { type Article, getArticles, typeConfig } from "./content";
+import { type Article, getArticles, liveReviewUrl, typeConfig } from "./content";
 import { type PromptTemplate, type Task, parseFinderData } from "./finder-validate";
 import { type FinderTool, hasMobileApp } from "./tool-finder";
 import { tools } from "./tools";
@@ -80,7 +80,7 @@ export const finderTools: FinderTool[] = tools.map((t) => ({
   bestForBeginners: t.bestForBeginners ?? false,
   website: t.website,
   affiliateUrl: t.affiliateUrl,
-  ...(t.reviewSlug ? { reviewSlug: t.reviewSlug } : {}),
+  ...(liveReviewUrl(t.reviewSlug) ? { reviewSlug: t.reviewSlug } : {}),
 }));
 
 export interface ArticleLink {

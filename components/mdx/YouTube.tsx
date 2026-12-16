@@ -29,7 +29,7 @@ export function YouTube({ id, title }: { id: string; title: string }) {
         >
           <Image
             src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`}
-            alt=""
+            alt={`Video thumbnail: ${title}`}
             fill
             sizes="(min-width: 1024px) 720px, 100vw"
             className="object-cover"

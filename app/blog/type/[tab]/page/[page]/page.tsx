@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BlogHub, hubMetadata, parsePage } from "@/components/BlogHub";
-import { extraPages, getHubTab, hubTabs } from "@/lib/blog-hub";
+import { extraPages, getHubTab, visibleHubTabs } from "@/lib/blog-hub";
 
 interface Props {
   params: Promise<{ tab: string; page: string }>;
@@ -10,7 +10,7 @@ interface Props {
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return hubTabs
+  return visibleHubTabs
     .filter((t) => t.key !== "all")
     .flatMap((t) => extraPages(t).map((page) => ({ tab: t.key, page: String(page) })));
 }

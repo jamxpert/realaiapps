@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { categoryLabels, type ToolSummary, toolLink } from "@/lib/tool-utils";
+import { site } from "@/data/site";
 import { ToolBadges } from "./Badge";
 import { ToolLinkButton } from "./ToolLinkButton";
 
@@ -15,7 +16,7 @@ export function ToolCard({ tool }: { tool: ToolSummary }) {
           </h3>
           <p className="text-sm text-muted">{categoryLabels[tool.category]}</p>
         </div>
-        {tool.rating !== undefined && (
+        {site.features.reviews && tool.rating !== undefined && (
           <p className="shrink-0 text-sm font-bold">
             {tool.rating}
             <span className="font-normal text-muted">/10</span>

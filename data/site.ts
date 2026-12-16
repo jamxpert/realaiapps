@@ -8,7 +8,22 @@ export interface NavItem extends NavLink {
   children?: NavLink[];
 }
 
-const nav: NavItem[] = [
+/**
+ * Site sections that can be switched off. When a section is off, its pages are not built
+ * (they return a real 404), and it disappears from menus, listings, search, RSS and the sitemap.
+ */
+const features = {
+  // Reviews stay hidden until they have hands-on testing. Even when this is true, only reviews
+  // with `tested: true` in their frontmatter are published.
+  reviews: false,
+  // Comparisons are hidden for now, to be rewritten later.
+  comparisons: false,
+};
+
+/** Menu links of sections that are switched off. */
+const hiddenHrefs = new Set([...(features.reviews ? [] : ["/reviews"]), ...(features.comparisons ? [] : ["/compare"])]);
+
+const allNav: NavItem[] = [
   { label: "Tools", href: "/tools" },
   { label: "Best Tools", href: "/best" },
   { label: "Reviews", href: "/reviews" },
@@ -25,6 +40,8 @@ const nav: NavItem[] = [
     ],
   },
 ];
+
+const nav = allNav.filter((item) => !hiddenHrefs.has(item.href));
 
 const footerNav: NavLink[] = [
   { label: "Free AI Tools", href: "/tools/free" },
@@ -55,6 +72,7 @@ export const site = {
   email: "realaiappscheck@gmail.com",
   // Change this to the real author name before publishing articles.
   author: { name: "RealAIApps", bio: "" },
+  features,
   nav,
   footerNav,
   social,

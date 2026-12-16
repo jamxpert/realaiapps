@@ -6,11 +6,12 @@
     "dev": "next dev",
     "prebuild": "node scripts/optimize-images.mjs",
     "build": "next build",
-    "postbuild": "node scripts/flatten-segments.mjs",
+    "postbuild": "node scripts/flatten-segments.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/remove-hidden-sections.mjs",
     "deploy": "npm run build && wrangler deploy",
     "preview": "wrangler dev",
     "typecheck": "next typegen && tsc --noEmit",
-    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"lib/**/*.test.ts\""
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"lib/**/*.test.ts\"",
+    "audit:content": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/content-audit.ts"
   },
   "dependencies": {
     "fuse.js": "^7.5.0",

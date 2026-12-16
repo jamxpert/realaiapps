@@ -43,15 +43,19 @@ export default function AboutPage() {
 
       <h2>What you will find here</h2>
       <ul>
-        <li>
-          <Link href="/reviews">Reviews</Link> of single tools, with real pros and cons
-        </li>
+        {site.features.reviews && (
+          <li>
+            <Link href="/reviews">Reviews</Link> of single tools, with real pros and cons
+          </li>
+        )}
         <li>
           <Link href="/best">Best tools lists</Link> for a specific job or type of user
         </li>
-        <li>
-          <Link href="/compare">Comparisons</Link> of two tools, round by round
-        </li>
+        {site.features.comparisons && (
+          <li>
+            <Link href="/compare">Comparisons</Link> of two tools, round by round
+          </li>
+        )}
         <li>
           <Link href="/tutorials">Tutorials</Link> and <Link href="/urdu">Roman Urdu guides</Link> with prompts
           you can copy

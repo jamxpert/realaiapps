@@ -58,16 +58,24 @@ function DropdownItem({ item, pathname }: { item: NavItem & { children: NavLink[
   }, [open]);
 
   return (
-    <li ref={rootRef} className="relative">
+    <li ref={rootRef} className="relative flex items-center">
+      {/* The label is a real link to the section; the arrow next to it opens the menu. */}
+      <Link
+        href={item.href}
+        aria-current={isActivePath(pathname, item.href) ? "page" : undefined}
+        className={`${linkClass(active)} pr-1`}
+      >
+        {item.label}
+      </Link>
       <button
         ref={buttonRef}
         type="button"
         aria-expanded={open}
         aria-controls={menuId}
+        aria-label={`${item.label} menu`}
         onClick={() => setOpen(!open)}
-        className={`${linkClass(active)} flex items-center gap-1`}
+        className="grid size-8 place-items-center rounded-lg text-muted hover:bg-surface hover:text-fg"
       >
-        {item.label}
         <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className={`transition-transform ${open ? "rotate-180" : ""}`}>
           <path d="m6 9 6 6 6-6" />
         </svg>
