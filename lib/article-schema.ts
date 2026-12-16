@@ -1,5 +1,5 @@
 import { site } from "@/data/site";
-import { type Article, typeConfig } from "./content";
+import { type Article, getAuthor, typeConfig } from "./content";
 import { type JsonLdObject, absoluteUrl, breadcrumbSchema, organization } from "./seo";
 import { categoryLabels } from "./tool-utils";
 import { getTool } from "./tools";
@@ -45,8 +45,17 @@ export function isoDuration(time: string): string | undefined {
   return `PT${hours > 0 ? `${hours}H` : ""}${rest > 0 ? `${rest}M` : ""}`;
 }
 
-function author(name: string): JsonLdObject {
-  return name === site.name ? { "@type": "Organization", name, url: site.url } : { "@type": "Person", name };
+function author(id: string): JsonLdObject {
+  const person = getAuthor(id);
+  if (!person) return id === site.name ? { "@type": "Organization", name: id, url: site.url } : { "@type": "Person", name: id };
+  return {
+    "@type": "Person",
+    name: person.name,
+    url: absoluteUrl("/about"),
+    ...(person.role ? { jobTitle: person.role } : {}),
+    ...(person.photo ? { image: absoluteUrl(person.photo.src) } : {}),
+    ...(person.links && person.links.length > 0 ? { sameAs: person.links } : {}),
+  };
 }
 
 /** All structured data for an article page. */

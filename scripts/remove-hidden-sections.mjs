@@ -31,3 +31,18 @@ for (const { feature, segment } of sections) {
   for (const name of targets) fs.rmSync(path.join(outDir, name), { recursive: true, force: true });
   console.log(`Section "${feature}" is off: removed ${targets.length} item(s) from out/ (${targets.join(", ") || "none"})`);
 }
+
+// A route with nothing to show gets one placeholder page, "section-off" (EMPTY_ROUTE_PARAM in
+// lib/content.ts). Delete every copy, at any depth, so its URL is a real 404.
+function removePlaceholders(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.name === "section-off" || entry.name.startsWith("section-off.")) {
+      fs.rmSync(full, { recursive: true, force: true });
+      console.log(`Removed the empty-route placeholder ${path.relative(outDir, full).replaceAll(path.sep, "/")}`);
+    } else if (entry.isDirectory()) {
+      removePlaceholders(full);
+    }
+  }
+}
+removePlaceholders(outDir);

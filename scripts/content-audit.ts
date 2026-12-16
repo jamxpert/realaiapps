@@ -1,26 +1,20 @@
-// Content audit: checks every MDX article against the publish rules and lists thin generated pages.
+// Content audit: checks every MDX article against the publish gate and lists thin generated pages.
 // Prints a summary and writes content-audit.md at the repo root. Changes nothing else.
+// The rules live in data/site.ts (contentRules) and lib/publish-gate.ts, shared with the site.
 // Run: npm run audit:content
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
+import { contentRules, countImages, countWords, findPlaceholders, publishIssues, realAuthorIds } from "../lib/publish-gate.ts";
 
 const ROOT = process.cwd();
 
-// The publish rules from the brief. Phase 2 moves these into data/site.ts (contentRules).
-const rules = {
-  minWords: { review: 1200, list: 900, comparison: 900, tutorial: 800, "tutorial:roman-urdu": 700, blog: 800 } as Record<string, number>,
-  minImages: { review: 2, tutorial: 2, other: 1 } as Record<string, number>,
-  minEditorialWords: 150,
-  minTrustPageWords: 150,
-};
+const rules = { ...contentRules, minEditorialWords: 150, minTrustPageWords: 150 };
 
-const placeholderChecks: { label: string; test: (body: string) => boolean }[] = [
-  ...["[ADD YOUR EXPERIENCE", "[SCREENSHOT", "[VERIFY", "[AFFILIATE LINK", "[INTERNAL LINK", "coming soon", "haven't finished", "will be added", "lorem"].map(
-    (p) => ({ label: p, test: (b: string) => b.toLowerCase().includes(p.toLowerCase()) }),
-  ),
-  { label: "TODO", test: (b: string) => /\bTODO\b/.test(b) },
-];
+const placeholderChecks: { label: string; test: (body: string) => boolean }[] = contentRules.placeholders.map((p) => ({
+  label: p,
+  test: (b: string) => findPlaceholders(b).includes(p),
+}));
 
 interface Row {
   file: string;
@@ -45,30 +39,12 @@ function walk(dir: string, out: string[] = []): string[] {
   return out;
 }
 
-/** Words in the body, without code blocks, comments, MDX component tags or Markdown syntax. */
-function countWords(body: string): number {
-  const text = body
-    .replace(/<!--[\s\S]*?-->/g, " ")
-    .replace(/```[\s\S]*?```/g, " ")
-    .replace(/<\/?[A-Za-z][^>]*>/g, " ")
-    .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
-    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
-    .replace(/[#>*_`|~-]/g, " ");
-  return (text.match(/[\p{L}\p{N}][\p{L}\p{N}'’.,]*/gu) ?? []).length;
-}
-
-const countImages = (body: string) => (body.match(/<Screenshot\b/g) ?? []).length + (body.match(/!\[/g) ?? []).length;
-
 function readJson(file: string): unknown {
   return JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8"));
 }
 
 const authorsFile = "data/authors.json";
-const authorIds = new Set<string>();
-if (fs.existsSync(path.join(ROOT, authorsFile))) {
-  const list = readJson(authorsFile) as { id?: string; name?: string }[];
-  for (const a of list) if (a.id && a.name && !JSON.stringify(a).includes("REPLACE_ME")) authorIds.add(a.id);
-}
+const authorIds = realAuthorIds(fs.existsSync(path.join(ROOT, authorsFile)) ? readJson(authorsFile) : []);
 
 // ---------- Articles ----------
 const rows: Row[] = [];
@@ -79,25 +55,33 @@ for (const abs of walk(path.join(ROOT, "content")).sort()) {
   const language = String(data.language ?? "?");
   const published = data.publishedAt instanceof Date ? data.publishedAt.toISOString().slice(0, 10) : String(data.publishedAt ?? "");
   const draft = data.draft === true;
-  const words = countWords(content);
-  const images = countImages(content);
-  const placeholders = placeholderChecks.filter((c) => c.test(content)).map((c) => c.label);
-
-  const reasons: string[] = [];
-  if (draft) reasons.push("draft: true");
-  if (placeholders.length) reasons.push(`placeholders: ${placeholders.join(", ")}`);
-  const minWords = rules.minWords[`${type}:${language}`] ?? rules.minWords[type] ?? 0;
-  if (words < minWords) reasons.push(`${words} words (needs ${minWords})`);
-  const minImages = rules.minImages[type] ?? rules.minImages.other ?? 1;
-  if (images < minImages) reasons.push(`${images} body images (needs ${minImages})`);
-  if (type === "review") {
-    if (data.tested !== true) reasons.push("tested is not true");
-    if (typeof data.verdict?.rating !== "number") reasons.push('no rating (page shows "Rating coming soon")');
-  }
-  const contentReasons = reasons.length;
-  if (!authorIds.has(String(data.author ?? ""))) reasons.push(`author "${String(data.author ?? "")}" is not a real author in ${authorsFile}`);
-
-  rows.push({ file, type, language, publishedAt: published, draft, words, images, placeholders, reasons, authorOnly: contentReasons === 0 && reasons.length > 0 });
+  const author = String(data.author ?? "");
+  const verdict = data.verdict as { rating?: unknown } | undefined;
+  const reasons = publishIssues(
+    {
+      type,
+      language,
+      draft,
+      body: content,
+      author,
+      tested: data.tested === true,
+      rating: typeof verdict?.rating === "number" ? verdict.rating : null,
+    },
+    authorIds,
+  );
+  const authorOnly = reasons.length === 1 && reasons[0]?.startsWith("author ") === true;
+  rows.push({
+    file,
+    type,
+    language,
+    publishedAt: published,
+    draft,
+    words: countWords(content),
+    images: countImages(content),
+    placeholders: findPlaceholders(content),
+    reasons,
+    authorOnly,
+  });
 }
 
 // ---------- Generated pages ----------

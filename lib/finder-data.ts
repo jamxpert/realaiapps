@@ -3,7 +3,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { type Article, getArticles, liveReviewUrl, typeConfig } from "./content";
+import { type Article, allArticleSlugs, getArticles, liveReviewUrl, typeConfig } from "./content";
 import { type PromptTemplate, type Task, parseFinderData } from "./finder-validate";
 import { type FinderTool, hasMobileApp } from "./tool-finder";
 import { tools } from "./tools";
@@ -22,7 +22,8 @@ const articles = getArticles();
 
 const data = parseFinderData(readJson("tasks.json"), readJson("prompts.json"), {
   tools: new Map(tools.map((t) => [t.slug, { freePlan: t.freePlan }])),
-  articles: new Set(articles.map((a) => a.slug)),
+  // Every article file counts here; links to unpublished ones are dropped when the pages are built.
+  articles: allArticleSlugs(),
 });
 
 export const tasks: Task[] = data.tasks;

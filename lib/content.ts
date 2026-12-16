@@ -6,6 +6,7 @@ import { type ImageInfo, getImageInfo } from "./images";
 import type { ArticleSummary } from "./article-summary";
 import { getTool, tools } from "./tools";
 import { site } from "../data/site";
+import { publishIssues, realAuthorIds } from "./publish-gate";
 
 // ---------- Article types ----------
 
@@ -114,12 +115,53 @@ export type Article = Frontmatter & {
   /** Every tool the article uses: frontmatter plus tools used by components in the body. */
   toolSlugs: string[];
   hasAffiliateLinks: boolean;
+  /** Why the publish gate holds this article back (lib/publish-gate.ts). Empty = ready to publish. */
+  publishIssues: string[];
 };
 
 // ---------- Loading ----------
 
 const CONTENT_DIR = path.join(process.cwd(), "content");
 const showDrafts = process.env.NODE_ENV !== "production";
+
+// ---------- Authors (data/authors.json) ----------
+
+const authorSchema = z.object({
+  id: z.string().min(1),
+  name: z.string().min(1),
+  role: z.string().min(1).optional(),
+  bio: z.string().min(1).optional(),
+  image: z.string().startsWith("/images/").optional(),
+  links: z.array(z.string().url()).optional(),
+});
+
+export type Author = Omit<z.infer<typeof authorSchema>, "image"> & { photo?: ImageInfo };
+
+const AUTHORS_FILE = path.join(process.cwd(), "data/authors.json");
+const authorsData: unknown = fs.existsSync(AUTHORS_FILE) ? JSON.parse(fs.readFileSync(AUTHORS_FILE, "utf8")) : [];
+
+/** Authors with filled-in details. Articles by anyone else don't pass the publish gate. */
+const authorIds = realAuthorIds(authorsData);
+
+const authors: Author[] = (Array.isArray(authorsData) ? authorsData : []).flatMap((entry: unknown): Author[] => {
+  const parsed = authorSchema.safeParse(entry);
+  if (!parsed.success) {
+    // Template entries still holding REPLACE_ME are skipped; a filled-in one must be valid.
+    if (JSON.stringify(entry).includes("REPLACE_ME")) return [];
+    throw new Error(`data/authors.json: ${parsed.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`).join("; ")}`);
+  }
+  if (!authorIds.has(parsed.data.id)) return [];
+  const { image, ...rest } = parsed.data;
+  return [{ ...rest, ...(image ? { photo: getImageInfo(image, "data/authors.json") } : {}) }];
+});
+
+/** The author an article's `author` field points to, if that author is filled in. */
+export function getAuthor(id: string): Author | undefined {
+  return authors.find((a) => a.id === id);
+}
+
+/** The site's main author (the first filled-in entry), shown on the About page. */
+export const mainAuthor: Author | undefined = authors[0];
 
 function fail(file: string, message: string): never {
   throw new Error(`${file}: ${message}`);
@@ -196,6 +238,17 @@ function loadFile(type: ArticleType, fileName: string): Article {
     cover: getImageInfo(fm.coverImage, `${file} (coverImage)`),
     toolSlugs,
     hasAffiliateLinks,
+    publishIssues: publishIssues(
+      {
+        type: fm.type,
+        language: fm.language,
+        draft: fm.draft,
+        body: content,
+        author: fm.author,
+        ...(fm.type === "review" ? { tested: fm.tested, rating: fm.verdict.rating } : {}),
+      },
+      authorIds,
+    ),
   };
 }
 
@@ -254,11 +307,21 @@ export function sectionEnabled(type: ArticleType): boolean {
 
 export const reviewsEnabled: boolean = sectionEnabled("review");
 
-/** Whether an article is published: its section is on, and reviews also need `tested: true`. */
+/** Whether an article is published: its section is on and it passes the publish gate. */
 function isLive(article: Article): boolean {
   if (!sectionEnabled(article.type)) return false;
-  if (article.type === "review") return article.tested;
-  return true;
+  if (article.type === "review" && !article.tested) return false;
+  // In development, unfinished articles stay visible with a red banner listing what is missing.
+  // In the live build they are left out everywhere. `npm run check:content` lists them.
+  return showDrafts || article.publishIssues.length === 0;
+}
+
+/**
+ * Slugs of every article file, published or not. Data files (tasks.json, prompts.json) are checked
+ * against these, so a link to an unfinished article is not an error; it is simply not shown.
+ */
+export function allArticleSlugs(): Set<string> {
+  return new Set(allArticles.map((a) => a.slug));
 }
 
 /** Published articles. Every listing, route, sitemap, feed and search index reads from this. */
@@ -269,9 +332,15 @@ const articles: Article[] = allArticles.filter(isLive);
  * pages, so a switched-off section gets one placeholder slug. Its page is a 404, and
  * scripts/remove-hidden-sections.mjs deletes the whole folder from out/ after the build.
  */
+/**
+ * A static export fails when generateStaticParams returns nothing, so an empty route gets this one
+ * placeholder value. Its page calls notFound(), and scripts/remove-hidden-sections.mjs deletes it from out/.
+ */
+export const EMPTY_ROUTE_PARAM = "section-off";
+
 export function articleSlugParams(type: ArticleType): { slug: string }[] {
   const params = getArticles(type).map((article) => ({ slug: article.slug }));
-  return params.length > 0 ? params : [{ slug: "section-off" }];
+  return params.length > 0 ? params : [{ slug: EMPTY_ROUTE_PARAM }];
 }
 
 /** The URL of a tool's review if that review is published, otherwise undefined. */

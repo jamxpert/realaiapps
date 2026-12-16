@@ -70,12 +70,43 @@ export const site = {
   description:
     "Honest AI tool reviews, comparisons and step-by-step tutorials in English and Roman Urdu.",
   email: "realaiappscheck@gmail.com",
-  // Change this to the real author name before publishing articles.
-  author: { name: "RealAIApps", bio: "" },
   features,
   nav,
   footerNav,
   social,
+
+  /**
+   * The publish gate (lib/publish-gate.ts). An article is published only when it passes every rule.
+   * In development, an article that fails shows a red banner listing what is missing.
+   * Check everything with `npm run check:content`.
+   */
+  contentRules: {
+    // Minimum words in the body (code blocks, component tags and Markdown syntax don't count).
+    // "tutorial:roman-urdu" overrides "tutorial" for Roman Urdu tutorials.
+    minWords: {
+      review: 1200,
+      list: 900,
+      comparison: 900,
+      tutorial: 800,
+      "tutorial:roman-urdu": 700,
+      blog: 800,
+    } as Record<string, number>,
+    // Minimum <Screenshot> images in the body, not counting the cover.
+    minImages: { review: 2, tutorial: 2, other: 1 } as Record<string, number>,
+    // Text that means the article is unfinished. Matched without case, except TODO.
+    placeholders: [
+      "[ADD YOUR EXPERIENCE",
+      "[SCREENSHOT",
+      "[VERIFY",
+      "[AFFILIATE LINK",
+      "[INTERNAL LINK",
+      "coming soon",
+      "haven't finished",
+      "will be added",
+      "lorem",
+      "TODO",
+    ],
+  },
 
   // ---------- Optional features. All are off while their value is empty. ----------
 

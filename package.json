@@ -4,14 +4,15 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/optimize-images.mjs",
+    "prebuild": "node scripts/optimize-images.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-content.ts --report",
     "build": "next build",
     "postbuild": "node scripts/flatten-segments.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/remove-hidden-sections.mjs",
     "deploy": "npm run build && wrangler deploy",
     "preview": "wrangler dev",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"lib/**/*.test.ts\"",
-    "audit:content": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/content-audit.ts"
+    "audit:content": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/content-audit.ts",
+    "check:content": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-content.ts"
   },
   "dependencies": {
     "fuse.js": "^7.5.0",

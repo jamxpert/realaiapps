@@ -1,5 +1,7 @@
 import Link from "next/link";
+import Image from "next/image";
 import { TextPage } from "@/components/TextPage";
+import { mainAuthor } from "@/lib/content";
 import { site } from "@/data/site";
 import { pageMetadata } from "@/lib/seo";
 import { staticPages } from "@/lib/static-pages";
@@ -20,14 +22,29 @@ export default function AboutPage() {
         clear comparisons and step-by-step tutorials, in English and in Roman Urdu.
       </p>
 
-      <h2>Who runs this site</h2>
+      <h2 id="author">Who runs this site</h2>
+      {/* Author details come from data/authors.json. */}
+      {mainAuthor && (
+        <div className="not-prose my-6 flex items-center gap-4">
+          {mainAuthor.photo && (
+            <Image
+              src={mainAuthor.photo.src}
+              alt={`Photo of ${mainAuthor.name}`}
+              width={96}
+              height={96}
+              className="size-24 rounded-full object-cover"
+            />
+          )}
+          <div>
+            <p className="text-lg font-bold">{mainAuthor.name}</p>
+            {mainAuthor.role && <p className="text-muted">{mainAuthor.role}, RealAIApps</p>}
+          </div>
+        </div>
+      )}
+      {mainAuthor?.bio && <p>{mainAuthor.bio}</p>}
       <p>
-        RealAIApps is run by <strong>{site.author.name}</strong>.
-      </p>
-      <p>
-        {/* Set your own bio as author.bio in data/site.ts: who you are and why readers can trust you. */}
-        {site.author.bio ||
-          "RealAIApps is an independent site. No AI company owns it or approves what we write, and we say clearly when a link is an affiliate link."}
+        RealAIApps is an independent site. No AI company owns it or approves what we write, and we say clearly
+        when a link is an affiliate link.
       </p>
 
       <h2>Why we started</h2>

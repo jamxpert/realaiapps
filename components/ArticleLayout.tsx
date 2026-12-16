@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactElement } from "react";
 import { type ArticleSummary, blogCategoryLabels } from "@/lib/article-summary";
-import { type Article, typeConfig } from "@/lib/content";
+import { type Article, getAuthor, typeConfig } from "@/lib/content";
 import { formatDate } from "@/lib/format";
 import type { Heading } from "@/lib/mdx";
 import { ArticleGrid } from "./ArticleCard";
@@ -31,10 +31,17 @@ export function ArticleLayout({ article, content, headings, translation, related
 
   return (
     <Container className="py-8 sm:py-10">
-      {article.draft && (
-        <p className="mb-6 rounded-xl border border-accent px-4 py-2 text-sm font-semibold text-accent">
-          Draft: only visible in development. It will not be published.
-        </p>
+      {/* Only reachable in development: the live build leaves out articles that fail the publish gate. */}
+      {article.publishIssues.length > 0 && (
+        <div role="alert" className="mb-8 rounded-2xl border-4 border-red-600 bg-red-50 p-5 text-red-900 dark:bg-red-950 dark:text-red-100">
+          <p className="text-lg font-extrabold">Not publishable: this article will not go live</p>
+          <p className="mt-1 text-sm">Fix these, or change the rules in data/site.ts (contentRules):</p>
+          <ul className="mt-3 list-disc space-y-1 pl-5 text-sm font-semibold">
+            {article.publishIssues.map((issue) => (
+              <li key={issue}>{issue}</li>
+            ))}
+          </ul>
+        </div>
       )}
       {/* One table of contents: below the cover on mobile, in the right-hand column on desktop. */}
       <article className="lg:grid lg:grid-cols-[minmax(0,1fr)_15rem] lg:gap-x-12">
@@ -68,7 +75,7 @@ export function ArticleLayout({ article, content, headings, translation, related
             <h1 className="mt-3 text-3xl leading-tight font-extrabold tracking-tight sm:text-5xl">{article.title}</h1>
             <p className="mt-4 text-lg text-muted sm:text-xl">{article.description}</p>
             <p className="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-sm text-muted">
-              <span>By {article.author}</span>
+              <AuthorByline id={article.author} />
               <span aria-hidden="true">·</span>
               <span>
                 Published <time dateTime={article.publishedAt}>{formatDate(article.publishedAt)}</time>
@@ -143,5 +150,30 @@ export function ArticleLayout({ article, content, headings, translation, related
 
       {features.giscus && <Comments {...features.giscus} />}
     </Container>
+  );
+}
+
+/** "By <name>" with the author's photo, linking to the About page. Falls back to the raw id. */
+function AuthorByline({ id }: { id: string }) {
+  const author = getAuthor(id);
+  if (!author) return <span>By {id}</span>;
+  return (
+    <span className="inline-flex items-center gap-2">
+      {author.photo && (
+        <Image
+          src={author.photo.src}
+          alt=""
+          width={24}
+          height={24}
+          className="size-6 rounded-full object-cover"
+        />
+      )}
+      <span>
+        By{" "}
+        <Link href="/about#author" className="font-medium underline-offset-2 hover:underline">
+          {author.name}
+        </Link>
+      </span>
+    </span>
   );
 }

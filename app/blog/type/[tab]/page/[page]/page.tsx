@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BlogHub, hubMetadata, parsePage } from "@/components/BlogHub";
 import { extraPages, getHubTab, visibleHubTabs } from "@/lib/blog-hub";
+import { EMPTY_ROUTE_PARAM } from "@/lib/content";
 
 interface Props {
   params: Promise<{ tab: string; page: string }>;
@@ -10,9 +11,10 @@ interface Props {
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return visibleHubTabs
+  const params = visibleHubTabs
     .filter((t) => t.key !== "all")
     .flatMap((t) => extraPages(t).map((page) => ({ tab: t.key, page: String(page) })));
+  return params.length > 0 ? params : [{ tab: EMPTY_ROUTE_PARAM, page: EMPTY_ROUTE_PARAM }];
 }
 
 async function resolve(params: Props["params"]) {
