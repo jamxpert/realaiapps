@@ -7,9 +7,10 @@ import { Container } from "@/components/Container";
 import { NewsletterForm } from "@/components/NewsletterForm";
 import { ToolCard } from "@/components/ToolCard";
 import { site } from "@/data/site";
-import { getArticles, getArticlesByLanguage, reviewsEnabled, toSummary } from "@/lib/content";
+import { getArticles, getArticlesByLanguage, toSummary } from "@/lib/content";
 import { prompts } from "@/lib/finder-data";
 import { features } from "@/lib/site-config";
+import { listingIndexable } from "@/lib/indexing";
 import { JsonLd, organization, pageMetadata, websiteSchema } from "@/lib/seo";
 import { sortTools } from "@/lib/tool-utils";
 import { tools } from "@/lib/tools";
@@ -22,10 +23,10 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const testingPoints = [
-  { title: "Ratings come from testing", text: "We only give a rating after we've used a tool on real tasks." },
   { title: "Prices have dates", text: "Every price shows the day we checked it, so you know how fresh it is." },
-  { title: "Real cons, always", text: "Every review lists what didn't work, not only what did." },
-  { title: "Sponsors don't buy ratings", text: "Sponsored tools are labelled, and payment never changes a verdict." },
+  { title: "Screenshots have dates", text: "Each screenshot says when it was taken, so you know how current a guide is." },
+  { title: "Real limits, always", text: "Our guides say what a free plan blocks, not only what it offers." },
+  { title: "Sponsors don't buy a place", text: "Sponsored tools are labelled, and payment never changes what we write." },
 ];
 
 function Section({
@@ -56,21 +57,23 @@ function Section({
   );
 }
 
+/** Up to 3 cards, or none: a section with fewer than 3 live articles is hidden, not shown half empty. */
+function fullRow<T>(items: T[]): T[] {
+  const row = items.slice(0, 3);
+  return listingIndexable(row.length) ? row : [];
+}
+
 export default function HomePage() {
   // Empty while the reviews section is off in data/site.ts.
-  const reviews = getArticles("review").slice(0, 3).map(toSummary);
-  const tutorials = getArticles("tutorial").slice(0, 3).map(toSummary);
-  const blogPosts = getArticles("blog").slice(0, 3).map(toSummary);
+  const reviews = fullRow(getArticles("review")).map(toSummary);
+  const tutorials = fullRow(getArticles("tutorial")).map(toSummary);
+  const blogPosts = fullRow(getArticles("blog")).map(toSummary);
   // Skip Urdu guides already shown above, so no card appears twice.
   const shown = new Set([...reviews, ...tutorials, ...blogPosts].map((a) => a.url));
-  const urdu = getArticlesByLanguage("roman-urdu")
-    .filter((a) => !shown.has(a.url))
-    .slice(0, 3)
-    .map(toSummary);
-  const guides = [...getArticles("list"), ...getArticles("comparison")]
-    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
-    .slice(0, 3)
-    .map(toSummary);
+  const urdu = fullRow(getArticlesByLanguage("roman-urdu").filter((a) => !shown.has(a.url))).map(toSummary);
+  const guides = fullRow(
+    [...getArticles("list"), ...getArticles("comparison")].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)),
+  ).map(toSummary);
   const popularTools = sortTools(tools, "rating").slice(0, 6);
 
   return (
@@ -82,9 +85,8 @@ export default function HomePage() {
         <Container className="py-16 sm:py-24">
           <h1 className="max-w-3xl text-4xl font-extrabold tracking-tight sm:text-6xl">{site.tagline}</h1>
           <p className="mt-5 max-w-2xl text-lg text-muted sm:text-xl">
-            Real AI Apps finds the best AI apps for real work: honest reviews, clear comparisons and
-            step-by-step tutorials, in English and Roman Urdu, with dated prices so you know what is worth
-            your time and money.
+            Real AI Apps helps you learn AI apps for real work: step-by-step tutorials and guides in English
+            and Roman Urdu, with dated prices so you know what is worth your time and money.
           </p>
           <form action="/search" role="search" className="mt-8 flex max-w-xl gap-2">
             <label htmlFor="home-search" className="sr-only">
@@ -104,20 +106,24 @@ export default function HomePage() {
               Search
             </button>
           </form>
-          <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
-            {reviewsEnabled && (
-              <Link href="/reviews" className="font-semibold text-accent hover:underline">
-                Read reviews
-              </Link>
-            )}
-            <Link href="/best/best-ai-apps" className="font-semibold text-accent hover:underline">
-              Best AI apps
+          <p className="mt-6 flex flex-wrap gap-3">
+            <Link
+              href="/tutorials"
+              className="inline-flex min-h-11 items-center rounded-lg bg-button px-5 font-semibold text-white hover:bg-button-hover"
+            >
+              Start learning
             </Link>
-            <Link href="/tools" className="font-semibold text-accent hover:underline">
-              Browse AI tools
-            </Link>
-            <Link href="/urdu" className="font-semibold text-accent hover:underline">
+            <Link
+              href="/urdu"
+              className="inline-flex min-h-11 items-center rounded-lg border border-line bg-surface px-5 font-semibold hover:border-accent"
+            >
               Urdu guides
+            </Link>
+            <Link
+              href="/tool-finder"
+              className="inline-flex min-h-11 items-center rounded-lg border border-line bg-surface px-5 font-semibold hover:border-accent"
+            >
+              Free AI tools
             </Link>
           </p>
         </Container>
@@ -185,17 +191,17 @@ export default function HomePage() {
           </Section>
         )}
 
-        <Section id="urdu-guides" title="Roman Urdu guides" link={{ href: "/urdu", label: "Sab Urdu guides" }}>
-          <p className="-mt-2 max-w-2xl text-muted">
-            AI tools ke asaan guides Roman Urdu mein: step by step tareeqay, copy karne wale prompts aur
-            aap ke mulk ke liye tips.
-          </p>
-          {urdu.length > 0 && (
+        {urdu.length > 0 && (
+          <Section id="urdu-guides" title="Roman Urdu guides" link={{ href: "/urdu", label: "Sab Urdu guides" }}>
+            <p className="-mt-2 max-w-2xl text-muted">
+              AI tools ke asaan guides Roman Urdu mein: step by step tareeqay, copy karne wale prompts aur
+              aap ke mulk ke liye tips.
+            </p>
             <div className="mt-6">
               <ArticleGrid articles={urdu} />
             </div>
-          )}
-        </Section>
+          </Section>
+        )}
 
         {guides.length > 0 && (
           <Section
@@ -228,7 +234,7 @@ export default function HomePage() {
           </ul>
           <p className="mt-6">
             <Link href="/how-we-test" className="font-semibold text-accent hover:underline">
-              Read our full testing method <span aria-hidden="true">→</span>
+              Read how we work <span aria-hidden="true">→</span>
             </Link>
           </p>
         </Section>

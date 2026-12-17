@@ -1,45 +1,56 @@
 ---
-# Copy this file to content/tutorials/<slug>.mdx. The file name must match "slug".
+# English tutorial. Copy this file to content/tutorials/<slug>.mdx. The file name must match "slug".
+# For a Roman Urdu tutorial, copy tutorial-roman-urdu.mdx instead.
+# It goes live only when it passes the publish gate (npm run check:content): at least 800 words,
+# at least 2 images (screenshots), no placeholder text, and draft: false.
 title: "How to [Do Something] with ToolName"
 description: "Up to 155 characters. What the reader will be able to do, and how long it takes."
 slug: how-to-do-something
 type: tutorial
-language: en                     # en or roman-urdu (Roman Urdu articles get a badge and appear on /urdu)
+language: en
 publishedAt: 2026-01-31
-updatedAt: 2026-01-31
-author: junaid-ali
+updatedAt: 2026-01-31             # change this when you update the article; readers then see "Updated"
+author: junaid-ali                # id from data/authors.json
 coverImage: /images/how-to-do-something/cover.png
 coverAlt: "Describe the cover image in a few words"
 tags: [tag-one]
-tools: [toolname]
-draft: true
-difficulty: beginner             # beginner or intermediate
-timeNeeded: "15 minutes"         # "15 minutes" or "1 hour" also sets the time in Google's data
-# videoId: dQw4w9WgXcQ           # optional: 11-character YouTube ID; shows the video at the top
-# videoUploadDate: 2026-01-30    # required with videoId: the day the video went live on YouTube
-# translationOf: other-slug      # optional: slug of the same tutorial in the other language
+tools: [toolname]                 # slugs from data/tools
+draft: true                       # change to false when it's ready to publish
+difficulty: beginner              # beginner or intermediate
+timeNeeded: "15 minutes"          # how long it really took you
+# videoId: dQw4w9WgXcQ            # optional: 11-character YouTube ID; shows your video at the top
+# videoUploadDate: 2026-01-30     # required with videoId: the day the video went live on YouTube
+# translationOf: other-slug       # optional: slug of the same tutorial in Roman Urdu
+faq:
+  - question: "A question readers really ask"
+    answer: "A short, direct answer."
 ---
 
-What you will make, and what you need before you start.
+{/* Intro, 2 to 3 short paragraphs: what the reader will make, who it is for, and the short answer.
+    Say in one line that you did this yourself, and when. */}
 
 ## What you need
 
-- A ToolName account (the free plan is enough)
+{/* A short list: account, plan (free or paid, with <PricingTable tool="..." /> for prices), device, time. */}
 
 ## Step by step
 
-<Step number={1} title="First step">
-What to do. Keep each step to one action.
-</Step>
+{/* One <Step number={1} title="..."> per action. Write what you actually did, with your own screenshot:
+    <Screenshot src="/images/<slug>/step-1.webp" alt="What the screenshot shows" caption="Screenshot taken <Month Year>" />
+    Put copyable prompts in <PromptBox>...</PromptBox>. */}
 
-<Step number={2} title="Second step">
-<PromptBox>
-A prompt the reader can copy. Use [BRACKETS] for the parts they should change.
-</PromptBox>
-</Step>
+## What went wrong for me
 
-<Step number={3} title="Check the result">
-<Callout type="tip">
-A helpful tip. Other types: warning, local.
-</Callout>
-</Step>
+{/* Real problems you hit and how you fixed them. Wrong output, limits, errors, things the free plan blocked. */}
+
+## Tips from my own use
+
+{/* 3 to 5 tips you learned by doing it yourself. <Callout type="tip"> for the most important one. */}
+
+## Is it worth it?
+
+{/* Your honest verdict: for whom this works, for whom it doesn't, and what you would try instead. */}
+
+## FAQ
+
+<FAQ />

@@ -167,7 +167,16 @@
     "priceCheckedOn": "2026-11-24",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown",
-    "reviewSlug": "capcut-review"
+    "reviewSlug": "capcut-review",
+    "editorial": {
+      "intro": "I have used CapCut mostly for social media content, short videos and YouTube Shorts. I edit on a computer, because editing and managing the timeline feels easier there than on a phone.\n\nIn my experience English auto captions are generally good. With Urdu and Roman Urdu, accuracy can be a problem: sometimes words are not detected properly and I have to correct them by hand.\n\nBasic video editing, trimming, transitions and some effects are available for free. Some premium effects, templates and advanced features need a Pro subscription.\n\nWhat I find frustrating is that some features are Pro-only, and that Urdu captions have to be corrected manually. Overall, CapCut is a good editing tool for beginners.",
+      "tips": [
+        "If you post in Urdu or Roman Urdu, check every auto caption before you publish.",
+        "Check whether an effect or template needs Pro before you build your video around it.",
+        "If timeline editing feels cramped on your phone, try CapCut on a computer."
+      ],
+      "updatedAt": "2026-12-17"
+    }
   },
   {
     "slug": "descript",

@@ -143,7 +143,15 @@
     "priceCheckedOn": "2026-11-24",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown",
-    "reviewSlug": "canva-review"
+    "reviewSlug": "canva-review",
+    "editorial": {
+      "intro": "I have used Canva mostly to make social media posts, business designs, thumbnails and promotional graphics.\n\nFor basic designing, the free plan is enough. Premium templates, the background remover and some advanced features need Pro.\n\nThe AI features are quite useful, especially when I need a design quickly. The background remover is also a good feature, but the free version has limitations.\n\nMy favorite parts of Canva are the ready-made social media templates and the drag-and-drop editor. They make the whole design experience easy.\n\nThe one mistake I would warn a new user about: don't use too many colors, fonts and elements in a single design. A simple, clean and professional design looks more attractive.",
+      "tips": [
+        "Start from a ready-made template instead of a blank page.",
+        "Keep each design to a few colors and fonts."
+      ],
+      "updatedAt": "2026-12-17"
+    }
   },
   {
     "slug": "microsoft-designer",

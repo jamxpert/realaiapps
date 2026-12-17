@@ -21,8 +21,8 @@ export default function AboutPage() {
       {mainAuthor && <AuthorCard author={mainAuthor} heading="Who runs RealAIApps" />}
 
       <p>
-        RealAIApps helps you find AI tools that are worth your time and money. We write honest reviews,
-        clear comparisons and step-by-step tutorials, in English and in Roman Urdu.
+        RealAIApps helps you find AI tools that are worth your time and money. We write step-by-step
+        tutorials, guides and best-tools lists, in English and in Roman Urdu.
       </p>
 
       <h2 id="author">Who runs this site</h2>
@@ -75,14 +75,14 @@ export default function AboutPage() {
       <p>
         Some links on this site are affiliate links: if you buy through them, we may earn a commission at
         no extra cost to you. Some tools pay for a sponsored listing, which is always labelled
-        &quot;Sponsored&quot;. Neither of these changes our ratings or reviews. Read our{" "}
+        &quot;Sponsored&quot;. Neither of these changes what we write. Read our{" "}
         <Link href="/affiliate-disclosure">affiliate disclosure</Link> and{" "}
         <Link href="/how-we-test">how we test</Link>.
       </p>
 
       <h2>Get in touch</h2>
       <p>
-        Found a mistake or an old price? Want us to review a tool? <Link href="/contact">Contact us</Link>.
+        Found a mistake or an old price? Want a guide on a tool? <Link href="/contact">Contact us</Link>.
       </p>
     </TextPage>
   );

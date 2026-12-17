@@ -278,7 +278,15 @@
     "priceCheckedOn": "2026-11-24",
     "urduSupport": "unknown",
     "needsInternationalCard": "unknown",
-    "reviewSlug": "chatgpt-review"
+    "reviewSlug": "chatgpt-review",
+    "editorial": {
+      "intro": "I use ChatGPT mostly to get information, explore business ideas, do research and improve my English communication. A real example: when I want to start an online business, I ask ChatGPT to help me with market research, a look at the competitors and investment planning.\n\nI have been using ChatGPT for a long time, and right now I am on the free plan. Where it has saved me the most time is research and writing. Collecting information on a topic used to take me a lot of time. Now the first round of research and ideas comes much faster.\n\nIt does not always get things right. Sometimes ChatGPT gives outdated or incorrect information, especially about current market prices, business statistics or anything recent. That is why I verify important information before I rely on it.\n\nMy one tip for new users: the clearer and more detailed your question, the more useful the answer. Don't use ChatGPT only to ask questions. Treat it as your assistant.",
+      "tips": [
+        "Write a clear, detailed question instead of a few keywords.",
+        "Verify prices, statistics and recent information before you use them."
+      ],
+      "updatedAt": "2026-12-17"
+    }
   },
   {
     "slug": "gemini",

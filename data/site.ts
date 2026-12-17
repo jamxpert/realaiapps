@@ -23,14 +23,14 @@ const features = {
 /** Menu links of sections that are switched off. */
 const hiddenHrefs = new Set([...(features.reviews ? [] : ["/reviews"]), ...(features.comparisons ? [] : ["/compare"])]);
 
+// Tutorials and articles first: they are the site's main content.
 const allNav: NavItem[] = [
-  { label: "Tools", href: "/tools" },
-  { label: "Best Tools", href: "/best" },
-  { label: "Reviews", href: "/reviews" },
-  { label: "Compare", href: "/compare" },
   { label: "Tutorials", href: "/tutorials" },
   { label: "Urdu Guides", href: "/urdu" },
   { label: "Blog", href: "/blog" },
+  { label: "Best Tools", href: "/best" },
+  { label: "Reviews", href: "/reviews" },
+  { label: "Compare", href: "/compare" },
   {
     label: "Free Tools",
     href: "/tool-finder",
@@ -39,6 +39,7 @@ const allNav: NavItem[] = [
       { label: "Prompt Generator", href: "/prompt-generator" },
     ],
   },
+  { label: "Tools", href: "/tools" },
 ];
 
 const nav = allNav.filter((item) => !hiddenHrefs.has(item.href));
@@ -68,7 +69,7 @@ export const site = {
   url: "https://realaiapps.com",
   tagline: "AI apps that do real work.",
   description:
-    "Honest AI tool reviews, comparisons and step-by-step tutorials in English and Roman Urdu.",
+    "Step-by-step AI tool tutorials, guides and best-tools lists in English and Roman Urdu.",
   email: "realaiappscheck@gmail.com",
   features,
   nav,

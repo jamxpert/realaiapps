@@ -8,7 +8,7 @@ const page = staticPages.contact;
 
 export const metadata = pageMetadata({
   title: page.title,
-  description: `Contact ${site.name} about a review, a wrong price, a tool to test or advertising.`,
+  description: `Contact ${site.name} about a mistake, a wrong price, a guide you would like or advertising.`,
   path: page.path,
 });
 
@@ -25,7 +25,7 @@ export default function ContactPage() {
       <ul>
         <li>A price or feature that has changed</li>
         <li>A mistake in one of our articles</li>
-        <li>A tool you would like us to review or compare</li>
+        <li>A tool you would like a guide on</li>
         <li>
           A sponsored listing for your tool (see <Link href="/advertise">Advertise</Link>)
         </li>
@@ -37,7 +37,7 @@ export default function ContactPage() {
 
       <h2>Please note</h2>
       <p>
-        We are not the makers of the tools we review. For help with your account, billing or a refund,
+        We are not the makers of the tools we write about. For help with your account, billing or a refund,
         please contact the tool&apos;s own support team.
       </p>
     </TextPage>
