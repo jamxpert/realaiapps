@@ -126,16 +126,32 @@ const showDrafts = process.env.NODE_ENV !== "production";
 
 // ---------- Authors (data/authors.json) ----------
 
-const authorSchema = z.object({
-  id: z.string().min(1),
+const authorId = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, "Use lowercase letters, numbers and hyphens (it is the URL)");
+const profileUrl = z.string().url();
+
+const authorSchema = z.strictObject({
+  id: authorId,
   name: z.string().min(1),
   role: z.string().min(1).optional(),
   bio: z.string().min(1).optional(),
-  image: z.string().startsWith("/images/").optional(),
-  links: z.array(z.string().url()).optional(),
+  photo: z.string().startsWith("/images/").optional(),
+  location: z.string().min(1).optional(),
+  expertise: z.array(z.string().min(1)).default([]),
+  links: z
+    .strictObject({
+      linkedin: profileUrl.optional(),
+      youtube: profileUrl.optional(),
+      x: profileUrl.optional(),
+      facebook: profileUrl.optional(),
+    })
+    .default({}),
 });
 
-export type Author = Omit<z.infer<typeof authorSchema>, "image"> & { photo?: ImageInfo };
+export type Author = Omit<z.output<typeof authorSchema>, "photo"> & {
+  photo?: ImageInfo;
+  /** The author page, e.g. /author/junaid-ali. */
+  url: string;
+};
 
 const AUTHORS_FILE = path.join(process.cwd(), "data/authors.json");
 const authorsData: unknown = fs.existsSync(AUTHORS_FILE) ? JSON.parse(fs.readFileSync(AUTHORS_FILE, "utf8")) : [];
@@ -144,16 +160,21 @@ const authorsData: unknown = fs.existsSync(AUTHORS_FILE) ? JSON.parse(fs.readFil
 const authorIds = realAuthorIds(authorsData);
 
 const authors: Author[] = (Array.isArray(authorsData) ? authorsData : []).flatMap((entry: unknown): Author[] => {
+  // Template entries still holding REPLACE_ME are skipped; a filled-in one must be valid.
+  if (JSON.stringify(entry).includes("REPLACE_ME")) return [];
   const parsed = authorSchema.safeParse(entry);
   if (!parsed.success) {
-    // Template entries still holding REPLACE_ME are skipped; a filled-in one must be valid.
-    if (JSON.stringify(entry).includes("REPLACE_ME")) return [];
     throw new Error(`data/authors.json: ${parsed.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`).join("; ")}`);
   }
   if (!authorIds.has(parsed.data.id)) return [];
-  const { image, ...rest } = parsed.data;
-  return [{ ...rest, ...(image ? { photo: getImageInfo(image, "data/authors.json") } : {}) }];
+  const { photo, ...rest } = parsed.data;
+  return [{ ...rest, url: `/author/${rest.id}`, ...(photo ? { photo: getImageInfo(photo, "data/authors.json") } : {}) }];
 });
+
+/** Every filled-in author, in file order. */
+export function getAuthors(): Author[] {
+  return authors;
+}
 
 /** The author an article's `author` field points to, if that author is filled in. */
 export function getAuthor(id: string): Author | undefined {
@@ -378,6 +399,11 @@ export function getArticles(type?: ArticleType): Article[] {
 
 export function getArticle(type: ArticleType, articleSlug: string): Article | undefined {
   return articles.find((a) => a.type === type && a.slug === articleSlug);
+}
+
+/** Live articles by one author, newest first. */
+export function getArticlesByAuthor(id: string): Article[] {
+  return articles.filter((a) => a.author === id);
 }
 
 export function getArticlesForTool(toolSlug: string): Article[] {

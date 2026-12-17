@@ -1,5 +1,5 @@
 import { site } from "@/data/site";
-import { type Article, getAuthor, typeConfig } from "./content";
+import { type Article, type Author, getAuthor, typeConfig } from "./content";
 import { type JsonLdObject, absoluteUrl, breadcrumbSchema, organization } from "./seo";
 import { categoryLabels } from "./tool-utils";
 import { getTool } from "./tools";
@@ -45,17 +45,28 @@ export function isoDuration(time: string): string | undefined {
   return `PT${hours > 0 ? `${hours}H` : ""}${rest > 0 ? `${rest}M` : ""}`;
 }
 
+/** Full Person data for an author page. Articles point to it by @id. */
+export function personSchema(person: Author): JsonLdObject {
+  const sameAs = Object.values(person.links).filter((v): v is string => typeof v === "string");
+  return {
+    "@type": "Person",
+    "@id": absoluteUrl(`${person.url}#person`),
+    name: person.name,
+    url: absoluteUrl(person.url),
+    ...(person.role ? { jobTitle: person.role } : {}),
+    ...(person.bio ? { description: person.bio } : {}),
+    ...(person.photo ? { image: absoluteUrl(person.photo.src) } : {}),
+    ...(person.location ? { homeLocation: { "@type": "Place", name: person.location } } : {}),
+    ...(person.expertise.length > 0 ? { knowsAbout: person.expertise } : {}),
+    ...(sameAs.length > 0 ? { sameAs } : {}),
+    worksFor: { "@id": absoluteUrl("/#organization") },
+  };
+}
+
 function author(id: string): JsonLdObject {
   const person = getAuthor(id);
   if (!person) return id === site.name ? { "@type": "Organization", name: id, url: site.url } : { "@type": "Person", name: id };
-  return {
-    "@type": "Person",
-    name: person.name,
-    url: absoluteUrl("/about"),
-    ...(person.role ? { jobTitle: person.role } : {}),
-    ...(person.photo ? { image: absoluteUrl(person.photo.src) } : {}),
-    ...(person.links && person.links.length > 0 ? { sameAs: person.links } : {}),
-  };
+  return { "@type": "Person", "@id": absoluteUrl(`${person.url}#person`), name: person.name, url: absoluteUrl(person.url) };
 }
 
 /** All structured data for an article page. */

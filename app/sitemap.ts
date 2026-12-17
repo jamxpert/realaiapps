@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { type Article, getArticles, getArticlesByLanguage, typeConfig } from "@/lib/content";
+import { type Article, getArticles, getArticlesByAuthor, getArticlesByLanguage, getAuthors, typeConfig } from "@/lib/content";
 import { prompts, tasks } from "@/lib/finder-data";
 import { listingIndexable, promptIndexable, taskIndexable, toolIndexable, toolLandingIndexable } from "@/lib/indexing";
 import { absoluteUrl } from "@/lib/seo";
@@ -52,6 +52,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...listings.map(({ path, lastModified }) => ({ url: absoluteUrl(path), ...(lastModified ? { lastModified } : {}) })),
     ...articles.map((a) => ({ url: absoluteUrl(a.url), lastModified: a.updatedAt })),
+    ...getAuthors().map((a) => {
+      const updated = newest(getArticlesByAuthor(a.id));
+      return { url: absoluteUrl(a.url), ...(updated ? { lastModified: updated } : {}) };
+    }),
     // Tool, task and prompt pages are in the sitemap only once they have an editorial intro.
     ...tools.filter(toolIndexable).map((t) => ({ url: absoluteUrl(`/tools/${t.slug}`), lastModified: t.priceCheckedOn })),
     ...(toolLandingIndexable ? toolLandingPages() : []),

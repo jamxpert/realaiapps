@@ -1,9 +1,11 @@
 [
   {
-    "id": "RealAIApps",
+    "id": "junaid-ali",
     "name": "Junaid Ali",
     "role": "Founder and editor",
     "bio": "Junaid Ali is the founder of RealAIApps. He has been using AI tools for almost five years, and he writes the guides on this site.",
-    "image": "/images/authors/junaid-ali.webp"
+    "photo": "/images/authors/junaid-ali.webp",
+    "expertise": [],
+    "links": {}
   }
 ]

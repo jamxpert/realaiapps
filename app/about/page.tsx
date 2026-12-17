@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import { AuthorCard } from "@/components/AuthorCard";
 import { TextPage } from "@/components/TextPage";
 import { mainAuthor } from "@/lib/content";
 import { site } from "@/data/site";
@@ -17,31 +17,20 @@ export const metadata = pageMetadata({
 export default function AboutPage() {
   return (
     <TextPage page={page} intro={site.tagline}>
+      {/* Author details come from data/authors.json. */}
+      {mainAuthor && <AuthorCard author={mainAuthor} heading="Who runs RealAIApps" />}
+
       <p>
         RealAIApps helps you find AI tools that are worth your time and money. We write honest reviews,
         clear comparisons and step-by-step tutorials, in English and in Roman Urdu.
       </p>
 
       <h2 id="author">Who runs this site</h2>
-      {/* Author details come from data/authors.json. */}
       {mainAuthor && (
-        <div className="not-prose my-6 flex items-center gap-4">
-          {mainAuthor.photo && (
-            <Image
-              src={mainAuthor.photo.src}
-              alt={`Photo of ${mainAuthor.name}`}
-              width={96}
-              height={96}
-              className="size-24 rounded-full object-cover"
-            />
-          )}
-          <div>
-            <p className="text-lg font-bold">{mainAuthor.name}</p>
-            {mainAuthor.role && <p className="text-muted">{mainAuthor.role}, RealAIApps</p>}
-          </div>
-        </div>
+        <p>
+          RealAIApps is run by <Link href={mainAuthor.url}>{mainAuthor.name}</Link>.
+        </p>
       )}
-      {mainAuthor?.bio && <p>{mainAuthor.bio}</p>}
       <p>
         RealAIApps is an independent site. No AI company owns it or approves what we write, and we say clearly
         when a link is an affiliate link.

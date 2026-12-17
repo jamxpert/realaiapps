@@ -14,6 +14,7 @@ import { Breadcrumbs } from "./Breadcrumbs";
 import { Container } from "./Container";
 import { TableOfContents } from "./TableOfContents";
 import { AffiliateDisclosure } from "./mdx/AffiliateDisclosure";
+import { AuthorCard } from "./AuthorCard";
 import { YouTube } from "./mdx/YouTube";
 
 interface Props {
@@ -27,6 +28,7 @@ interface Props {
 export function ArticleLayout({ article, content, headings, translation, related }: Props) {
   const config = typeConfig[article.type];
   const isUrdu = article.language === "roman-urdu";
+  const author = getAuthor(article.author);
   const showDisclosure = article.hasAffiliateLinks && !article.body.includes("<AffiliateDisclosure");
 
   return (
@@ -128,6 +130,7 @@ export function ArticleLayout({ article, content, headings, translation, related
         <div className="prose mt-8 max-w-3xl min-w-0 sm:prose-lg lg:col-start-1">
           {content}
           {showDisclosure && <AffiliateDisclosure />}
+          {author && <AuthorCard author={author} heading={isUrdu ? "Likhne wale" : "About the author"} />}
         </div>
       </article>
 
@@ -153,7 +156,7 @@ export function ArticleLayout({ article, content, headings, translation, related
   );
 }
 
-/** "By <name>" with the author's photo, linking to the About page. Falls back to the raw id. */
+/** "By <name>" with the author's photo, linking to the author page. Falls back to the raw id. */
 function AuthorByline({ id }: { id: string }) {
   const author = getAuthor(id);
   if (!author) return <span>By {id}</span>;
@@ -170,7 +173,7 @@ function AuthorByline({ id }: { id: string }) {
       )}
       <span>
         By{" "}
-        <Link href="/about#author" className="font-medium underline-offset-2 hover:underline">
+        <Link href={author.url} className="font-medium underline-offset-2 hover:underline">
           {author.name}
         </Link>
       </span>
