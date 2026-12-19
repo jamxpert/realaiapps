@@ -35,6 +35,18 @@ export default function ContactPage() {
         of them.
       </p>
 
+      <h2>What to put in your email</h2>
+      <ul>
+        <li>The link to the page you are writing about</li>
+        <li>What is wrong or out of date, and what it should say</li>
+        <li>For a price: the plan name, the price you saw and your country</li>
+        <li>A screenshot, if you have one</li>
+      </ul>
+      <p>
+        Your email is read by the founder of RealAIApps. When we fix a mistake, we correct the article and
+        change its &quot;Updated&quot; date, so you can see that it has been fixed.
+      </p>
+
       <h2>Please note</h2>
       <p>
         We are not the makers of the tools we write about. For help with your account, billing or a refund,

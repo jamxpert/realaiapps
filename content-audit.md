@@ -1,17 +1,17 @@
 # Content audit
 
-Generated 2026-12-16 by `npm run audit:content`.
+Generated 2026-12-17 by `npm run audit:content`.
 
 ## Summary
 
 | Type | Articles | PUBLISH-READY | Ready except author |
 |---|---|---|---|
-| blog | 4 | 3 | 3 |
+| blog | 4 | 4 | 4 |
 | comparison | 201 | 0 | 0 |
-| list | 26 | 1 | 1 |
+| list | 26 | 3 | 3 |
 | review | 16 | 0 | 0 |
-| tutorial | 18 | 1 | 1 |
-| **All** | 265 | 5 | 5 |
+| tutorial | 18 | 2 | 2 |
+| **All** | 265 | 9 | 9 |
 
 Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tutorial:roman-urdu":700,"blog":800}, min body images {"review":2,"tutorial":2,"other":1}, reviews need `tested: true` and a numeric rating, author must exist in `data/authors.json`.
 
@@ -22,7 +22,7 @@ Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tuto
 | blog/ai-se-paise-kaise-kamayein.mdx | blog | roman-urdu | 2026-12-05 | no | 1062 | 1 | - | PUBLISH-READY |
 | blog/ai-se-website-kaise-banayein.mdx | blog | roman-urdu | 2026-12-12 | no | 2384 | 1 | - | PUBLISH-READY |
 | blog/build-website-with-ai-vibe-coding.mdx | blog | en | 2026-12-12 | no | 2640 | 1 | - | PUBLISH-READY |
-| blog/is-chatgpt-paid-plan-worth-it.mdx | blog | en | 2026-11-29 | no | 570 | 0 | [ADD YOUR EXPERIENCE | NOT READY: placeholders: [ADD YOUR EXPERIENCE; 570 words (needs 800); 0 images in the body (needs 1) |
+| blog/is-chatgpt-paid-plan-worth-it.mdx | blog | en | 2026-11-29 | no | 803 | 1 | - | PUBLISH-READY |
 | comparisons/adobe-firefly-vs-krea-ai.mdx | comparison | en | 2026-12-03 | no | 627 | 0 | - | NOT READY: 627 words (needs 900); 0 images in the body (needs 1) |
 | comparisons/adobe-firefly-vs-recraft.mdx | comparison | en | 2026-12-03 | no | 620 | 0 | - | NOT READY: 620 words (needs 900); 0 images in the body (needs 1) |
 | comparisons/beautiful-ai-vs-napkin-ai.mdx | comparison | en | 2026-12-03 | no | 485 | 0 | - | NOT READY: 485 words (needs 900); 0 images in the body (needs 1) |
@@ -248,8 +248,8 @@ Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tuto
 | lists/best-ai-voice-over-tools.mdx | list | en | 2026-11-28 | no | 240 | 0 | - | NOT READY: 240 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-writing-tools.mdx | list | en | 2026-11-28 | no | 263 | 0 | - | NOT READY: 263 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-free-ai-tools.mdx | list | en | 2026-11-28 | no | 307 | 0 | - | NOT READY: 307 words (needs 900); 0 images in the body (needs 1) |
-| lists/freelancing-ke-liye-ai-tools.mdx | list | roman-urdu | 2026-12-05 | no | 647 | 0 | - | NOT READY: 647 words (needs 900); 0 images in the body (needs 1) |
-| lists/students-ke-liye-free-ai-tools.mdx | list | roman-urdu | 2026-12-05 | no | 706 | 0 | - | NOT READY: 706 words (needs 900); 0 images in the body (needs 1) |
+| lists/freelancing-ke-liye-ai-tools.mdx | list | roman-urdu | 2026-12-05 | no | 976 | 1 | - | PUBLISH-READY |
+| lists/students-ke-liye-free-ai-tools.mdx | list | roman-urdu | 2026-12-05 | no | 1009 | 1 | - | PUBLISH-READY |
 | reviews/canva-review.mdx | review | en | 2026-12-03 | no | 377 | 0 | haven't finished | NOT READY: placeholders: haven't finished; 377 words (needs 1200); 0 images in the body (needs 2); tested is not true; no rating |
 | reviews/capcut-review.mdx | review | en | 2026-12-03 | no | 359 | 0 | haven't finished | NOT READY: placeholders: haven't finished; 359 words (needs 1200); 0 images in the body (needs 2); tested is not true; no rating |
 | reviews/chatgpt-review.mdx | review | en | 2026-12-03 | no | 470 | 0 | haven't finished | NOT READY: placeholders: haven't finished; 470 words (needs 1200); 0 images in the body (needs 2); tested is not true; no rating |
@@ -267,7 +267,7 @@ Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tuto
 | reviews/perplexity-review.mdx | review | en | 2026-12-03 | no | 387 | 0 | haven't finished | NOT READY: placeholders: haven't finished; 387 words (needs 1200); 0 images in the body (needs 2); tested is not true; no rating |
 | reviews/suno-review.mdx | review | en | 2026-12-03 | no | 339 | 0 | haven't finished | NOT READY: placeholders: haven't finished; 339 words (needs 1200); 0 images in the body (needs 2); tested is not true; no rating |
 | tutorials/ai-se-cv-kaise-banayein.mdx | tutorial | roman-urdu | 2026-11-24 | no | 355 | 0 | - | NOT READY: 355 words (needs 700); 0 images in the body (needs 2) |
-| tutorials/chatgpt-kaise-use-karein.mdx | tutorial | roman-urdu | 2026-12-05 | no | 1084 | 0 | - | NOT READY: 0 images in the body (needs 2) |
+| tutorials/chatgpt-kaise-use-karein.mdx | tutorial | roman-urdu | 2026-12-05 | no | 1084 | 2 | - | PUBLISH-READY |
 | tutorials/how-to-automate-tasks-with-zapier.mdx | tutorial | en | 2026-12-03 | no | 270 | 0 | - | NOT READY: 270 words (needs 800); 0 images in the body (needs 2) |
 | tutorials/how-to-build-a-website-with-ai.mdx | tutorial | en | 2026-12-03 | no | 289 | 0 | - | NOT READY: 289 words (needs 800); 0 images in the body (needs 2) |
 | tutorials/how-to-create-ai-images-for-free.mdx | tutorial | en | 2026-12-03 | no | 273 | 0 | - | NOT READY: 273 words (needs 800); 0 images in the body (needs 2) |
@@ -289,7 +289,7 @@ Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tuto
 
 | Route | Pages | With 150+ word editorial intro | Generated data only |
 |---|---|---|---|
-| /tools/[slug] | 80 | 0 | 80 |
+| /tools/[slug] | 80 | 1 | 79 |
 | /tool-finder/[task] | 34 | 0 | 34 |
 | /prompt-generator/[slug] | 12 | 0 | 12 |
 
@@ -300,10 +300,8 @@ app/about/page.tsx:54  <Link href="/reviews">Reviews</Link> of single tools, wit
 app/feed.xml/route.ts:25  const articles = getArticles()
 app/llms.txt/route.ts:14  const articles = getArticles().filter((a) => !a.draft);
 app/not-found.tsx:12  ...(site.features.reviews ? [{ href: "/reviews", label: "AI tool reviews" }] : []),
-app/page.tsx:61  const reviews = getArticles("review").slice(0, 3).map(toSummary);
-app/page.tsx:109  <Link href="/reviews" className="font-semibold text-accent hover:underline">
-app/page.tsx:110  Read reviews
-app/page.tsx:171  <Section id="latest-reviews" title="Latest reviews" link={{ href: "/reviews", label: "All reviews" }}>
+app/page.tsx:68  const reviews = fullRow(getArticles("review")).map(toSummary);
+app/page.tsx:177  <Section id="latest-reviews" title="Latest reviews" link={{ href: "/reviews", label: "All reviews" }}>
 app/prompt-generator/[slug]/page.tsx:46  const articles = getArticles();
 app/reviews/[slug]/opengraph-image.tsx:4  const og = makeArticleOgImage("review");
 app/reviews/[slug]/page.tsx:3  const route = makeArticleRoute("review");
@@ -320,7 +318,7 @@ components/FinderResultCard.tsx:54  {tool.reviewSlug && (
 components/FinderResultCard.tsx:56  href={`/reviews/${tool.reviewSlug}`}
 components/FinderResultCard.tsx:59  Read review<span className="sr-only"> of {tool.name}</span>
 data/site.ts:24  const hiddenHrefs = new Set([...(features.reviews ? [] : ["/reviews"]), ...(features.comparisons ? [] : ["/com
-data/site.ts:29  { label: "Reviews", href: "/reviews" },
+data/site.ts:32  { label: "Reviews", href: "/reviews" },
 lib/article-route.tsx:21  /** Shared static params, metadata and page for /reviews, /best, /compare and /tutorials. */
 lib/article-schema.ts:104  if (article.type === "review" && article.verdict.rating !== null) {
 lib/article-summary.ts:5  export type ArticleKind = "blog" | "review" | "list" | "comparison" | "tutorial";
@@ -380,13 +378,12 @@ Tools with a reviewSlug (linked from tool pages and Tool Finder cards): 16
 
 | Page | Words | Placeholders |
 |---|---|---|
-| /about | 297 | - |
-| /contact | 104 (under 150) | - |
+| /about | 296 | - |
+| /contact | 181 | - |
 | /privacy-policy | 597 | - |
 | /terms | 289 | - |
 
 ## Built pages with "coming soon" style text
 
-1 pages
+0 pages
 
-- /how-we-test
