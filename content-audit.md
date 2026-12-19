@@ -1,6 +1,6 @@
 # Content audit
 
-Generated 2026-12-17 by `npm run audit:content`.
+Generated 2026-12-19 by `npm run audit:content`.
 
 ## Summary
 
@@ -8,10 +8,10 @@ Generated 2026-12-17 by `npm run audit:content`.
 |---|---|---|---|
 | blog | 4 | 4 | 4 |
 | comparison | 201 | 0 | 0 |
-| list | 26 | 3 | 3 |
+| list | 26 | 6 | 6 |
 | review | 16 | 0 | 0 |
-| tutorial | 18 | 2 | 2 |
-| **All** | 265 | 9 | 9 |
+| tutorial | 18 | 4 | 4 |
+| **All** | 265 | 14 | 14 |
 
 Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tutorial:roman-urdu":700,"blog":800}, min body images {"review":2,"tutorial":2,"other":1}, reviews need `tested: true` and a numeric rating, author must exist in `data/authors.json`.
 
@@ -228,20 +228,20 @@ Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tuto
 | lists/best-ai-apps.mdx | list | en | 2026-12-09 | no | 1145 | 1 | - | PUBLISH-READY |
 | lists/best-ai-automation-tools.mdx | list | en | 2026-11-28 | no | 227 | 0 | - | NOT READY: 227 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-chatbots.mdx | list | en | 2026-11-28 | no | 301 | 0 | - | NOT READY: 301 words (needs 900); 0 images in the body (needs 1) |
-| lists/best-ai-coding-tools.mdx | list | en | 2026-11-28 | no | 519 | 0 | - | NOT READY: 519 words (needs 900); 0 images in the body (needs 1) |
+| lists/best-ai-coding-tools.mdx | list | en | 2026-11-28 | no | 1025 | 1 | - | PUBLISH-READY |
 | lists/best-ai-image-generators.mdx | list | en | 2026-11-28 | no | 282 | 0 | - | NOT READY: 282 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-meeting-and-transcription-tools.mdx | list | en | 2026-11-28 | no | 217 | 0 | - | NOT READY: 217 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-music-generators.mdx | list | en | 2026-11-28 | no | 250 | 0 | - | NOT READY: 250 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-presentation-makers.mdx | list | en | 2026-11-28 | no | 231 | 0 | - | NOT READY: 231 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-prompting-tools.mdx | list | en | 2026-11-28 | no | 232 | 0 | - | NOT READY: 232 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-research-tools.mdx | list | en | 2026-11-28 | no | 263 | 0 | - | NOT READY: 263 words (needs 900); 0 images in the body (needs 1) |
-| lists/best-ai-tools-for-content-creators.mdx | list | en | 2026-11-28 | no | 410 | 0 | - | NOT READY: 410 words (needs 900); 0 images in the body (needs 1) |
+| lists/best-ai-tools-for-content-creators.mdx | list | en | 2026-11-28 | no | 932 | 1 | - | PUBLISH-READY |
 | lists/best-ai-tools-for-designers.mdx | list | en | 2026-11-28 | no | 284 | 0 | - | NOT READY: 284 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-tools-for-freelancers.mdx | list | en | 2026-11-28 | no | 336 | 0 | - | NOT READY: 336 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-tools-for-professionals.mdx | list | en | 2026-11-28 | no | 395 | 0 | - | NOT READY: 395 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-tools-for-small-business.mdx | list | en | 2026-11-28 | no | 278 | 0 | - | NOT READY: 278 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-tools-for-social-media-marketing.mdx | list | en | 2026-11-28 | no | 239 | 0 | - | NOT READY: 239 words (needs 900); 0 images in the body (needs 1) |
-| lists/best-ai-tools-for-students.mdx | list | en | 2026-11-24 | no | 406 | 0 | - | NOT READY: 406 words (needs 900); 0 images in the body (needs 1) |
+| lists/best-ai-tools-for-students.mdx | list | en | 2026-11-24 | no | 913 | 1 | - | PUBLISH-READY |
 | lists/best-ai-tools-for-teachers.mdx | list | en | 2026-11-28 | no | 326 | 0 | - | NOT READY: 326 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-video-editing-tools.mdx | list | en | 2026-11-28 | no | 295 | 0 | - | NOT READY: 295 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-video-generators.mdx | list | en | 2026-11-28 | no | 354 | 0 | - | NOT READY: 354 words (needs 900); 0 images in the body (needs 1) |
@@ -266,7 +266,7 @@ Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tuto
 | reviews/otter-ai-review.mdx | review | en | 2026-12-03 | no | 321 | 0 | haven't finished | NOT READY: placeholders: haven't finished; 321 words (needs 1200); 0 images in the body (needs 2); tested is not true; no rating |
 | reviews/perplexity-review.mdx | review | en | 2026-12-03 | no | 387 | 0 | haven't finished | NOT READY: placeholders: haven't finished; 387 words (needs 1200); 0 images in the body (needs 2); tested is not true; no rating |
 | reviews/suno-review.mdx | review | en | 2026-12-03 | no | 339 | 0 | haven't finished | NOT READY: placeholders: haven't finished; 339 words (needs 1200); 0 images in the body (needs 2); tested is not true; no rating |
-| tutorials/ai-se-cv-kaise-banayein.mdx | tutorial | roman-urdu | 2026-11-24 | no | 355 | 0 | - | NOT READY: 355 words (needs 700); 0 images in the body (needs 2) |
+| tutorials/ai-se-cv-kaise-banayein.mdx | tutorial | roman-urdu | 2026-11-24 | no | 916 | 2 | - | PUBLISH-READY |
 | tutorials/chatgpt-kaise-use-karein.mdx | tutorial | roman-urdu | 2026-12-05 | no | 1084 | 2 | - | PUBLISH-READY |
 | tutorials/how-to-automate-tasks-with-zapier.mdx | tutorial | en | 2026-12-03 | no | 270 | 0 | - | NOT READY: 270 words (needs 800); 0 images in the body (needs 2) |
 | tutorials/how-to-build-a-website-with-ai.mdx | tutorial | en | 2026-12-03 | no | 289 | 0 | - | NOT READY: 289 words (needs 800); 0 images in the body (needs 2) |
@@ -280,7 +280,7 @@ Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tuto
 | tutorials/how-to-summarize-a-pdf-with-ai.mdx | tutorial | en | 2026-12-03 | no | 236 | 0 | - | NOT READY: 236 words (needs 800); 0 images in the body (needs 2) |
 | tutorials/how-to-transcribe-audio-to-text-with-ai.mdx | tutorial | en | 2026-12-03 | no | 222 | 0 | - | NOT READY: 222 words (needs 800); 0 images in the body (needs 2) |
 | tutorials/how-to-turn-long-videos-into-shorts-with-ai.mdx | tutorial | en | 2026-12-03 | no | 229 | 0 | - | NOT READY: 229 words (needs 800); 0 images in the body (needs 2) |
-| tutorials/how-to-write-a-cv-with-chatgpt.mdx | tutorial | en | 2026-12-03 | no | 334 | 0 | - | NOT READY: 334 words (needs 800); 0 images in the body (needs 2) |
+| tutorials/how-to-write-a-cv-with-chatgpt.mdx | tutorial | en | 2026-12-03 | no | 910 | 2 | - | PUBLISH-READY |
 | tutorials/how-to-write-a-youtube-script-with-ai.mdx | tutorial | en | 2026-12-03 | no | 301 | 0 | - | NOT READY: 301 words (needs 800); 0 images in the body (needs 2) |
 | tutorials/how-to-write-better-ai-prompts.mdx | tutorial | en | 2026-12-03 | no | 322 | 0 | - | NOT READY: 322 words (needs 800); 0 images in the body (needs 2) |
 | tutorials/mobile-se-ai-video-kaise-banayein.mdx | tutorial | roman-urdu | 2026-12-05 | no | 931 | 2 | - | PUBLISH-READY |

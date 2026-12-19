@@ -5,7 +5,7 @@ slug: ai-se-cv-kaise-banayein
 type: tutorial
 language: roman-urdu
 publishedAt: 2026-11-24
-updatedAt: 2026-11-28
+updatedAt: 2026-12-19
 author: junaid-ali
 coverImage: /images/ai-se-cv-kaise-banayein/cover.png
 coverAlt: "Cover image jis par likha hai: AI se CV kaise banayein"
@@ -41,9 +41,19 @@ Apna naam, contact, taleem, kaam ka tajurba, skills aur certificates ek note mei
 
 <Step number={2} title="ChatGPT kholein">
 [chatgpt.com](https://chatgpt.com) par jayein aur login karein. Free plan is kaam ke liye kaafi hai. Neeche "Ask anything" wale box mein aap prompt paste karenge.
+
+<Screenshot src="/images/chatgpt-kaise-use-karein/chatgpt-ask-anything.webp" alt="ChatGPT ka home screen jis ke beech mein Ask anything wala box hai" caption="Prompt isi Ask anything box mein paste karna hai. Screenshot December 2026 mein liya gaya." />
 </Step>
 
-<Step number={3} title="Yeh prompt copy karke paste karein">
+<Step number={3} title="Purana CV ho to upload karein (zaroori nahi)">
+Agar aap ke paas pehle se koi CV hai, to box ke saath "+" button dabayein aur "Add photos & files" chun kar apna purana CV (PDF ya Word) upload kar dein. Phir ChatGPT se kahein ke isi maloomat se naya CV banaye.
+
+<Screenshot src="/images/chatgpt-kaise-use-karein/chatgpt-plus-upload.webp" alt="ChatGPT mein + button dabane par khulne wala menu jis mein Add photos and files option nishan zada hai" caption="+ button se apna purana CV upload karein. Screenshot December 2026 mein liya gaya." />
+
+Upload se pehle CV se CNIC number, ghar ka poora address aur aisi koi bhi private maloomat hata dein jis ki CV mein zaroorat nahi. Free plan mein uploads ki roz ki limit hai, lekin ek CV ke liye kaafi hai.
+</Step>
+
+<Step number={4} title="Yeh prompt copy karke paste karein">
 Neeche wala prompt copy karein. Brackets wali jagah apni maloomat likhein.
 
 <PromptBox>
@@ -54,7 +64,7 @@ My details:
 </PromptBox>
 </Step>
 
-<Step number={4} title="Natija dhyan se check karein">
+<Step number={5} title="Natija dhyan se check karein">
 AI kabhi kabhi ghalat ya bana hua kaam likh deta hai. Har line parhein aur jo cheez sach nahi, use hata dein.
 
 <Callout type="warning">
@@ -62,19 +72,70 @@ Apna CNIC number, bank details ya ghar ka poora address AI ko na dein. CV ke liy
 </Callout>
 </Step>
 
-<Step number={5} title="Canva mein design karein">
+<Step number={6} title="Canva mein design karein">
 [canva.com](https://www.canva.com) par search box mein "Resume" likhein aur ek saada, professional template chunein. Phir ChatGPT wala text us mein paste kar dein.
 
 Simple template behtar hai: ek ya do rang, saaf font aur koi bhaari design nahi. Kai companies CV ko software (ATS) se parhti hain, aur bohat zyada design wala CV software theek se nahi parh pata.
+
+Canva ki free plan CV ke liye kaafi hai. Premium templates aur kuch AI features ke liye Pro chahiye hota hai, aur free plan mein mahine ke 20 AI uses milte hain (checked: November 2026). Ek baat yaad rakhein: CV mein bohat zyada rang, fonts aur cheezein na daalein. Saada aur saaf design zyada professional lagta hai.
 </Step>
 
-<Step number={6} title="PDF mein save karein">
+<Step number={7} title="Har job ke liye CV thora badlein">
+Ek hi CV har jagah bhejne se behtar hai ke har job ad ke mutabiq use thora badlein. Job ad copy karein aur yeh prompt use karein:
+
+<PromptBox>
+Yeh job ad hai. Mera CV is tarah update karo ke job ad ke keywords wahan istemaal hon jahan woh mere liye sach hain. Koi aisi cheez mat likhna jo main ne nahi ki. Aakhir mein un skills ki list do jo job ad mein hain lekin mere CV mein nahi.
+
+Job ad:
+[JOB AD YAHAN PASTE KAREIN]
+</PromptBox>
+
+Jo skills list mein aayen, unhein CV mein tab hi likhein jab woh sach mein aap ke paas hon.
+</Step>
+
+<Step number={8} title="PDF mein save karein">
 CV ko PDF mein download karein, taa ke har computer par wohi design nazar aaye.
 </Step>
 
 <Callout type="local">
 Job portals par apply karte waqt CV hamesha PDF mein upload karein. File ka naam saaf rakhein, jaise "Ali-Khan-CV.pdf", aur har job ke liye job ad ke keywords CV mein shamil karein. ChatGPT se kahein: "Is job ad ke mutabiq mera CV update karo", aur job ad paste kar dein.
 </Callout>
+
+## CV mein kya likhein, kya nahi
+
+**Zaroor likhein:**
+- Naam, phone number, email aur shehar
+- 2 line ka profile: aap kaun hain aur kis kaam ke liye apply kar rahe hain
+- Taleem: degree, idara aur saal
+- Tajurba: har job ke saath 2 se 4 bullet points, jin mein kaam aur natija ho. Numbers hon to zaroor likhein, jaise kitne customers, kitne projects
+- Skills aur certificates
+
+**Na likhein:**
+- CNIC number, bank details ya ghar ka poora address
+- Koi aisi degree, job ya skill jo aap ke paas nahi. Interview mein yeh foran pakri jaati hai
+- Lambe paragraph. Recruiter har CV ko chand second dekhta hai
+
+## Aam ghaltiyan
+
+- **AI ka text bina parhe bhej dena.** ChatGPT kabhi kabhi bana hua tajurba ya ghalat saal likh deta hai. Har line khud check karein.
+- **Har job ke liye ek hi CV.** Har job ad ke keywords alag hote hain.
+- **Bohat zyada design.** ATS software tables, icons aur tasveeron ke andar likha text aksar theek se nahi parhta.
+- **Do page se lamba CV.** Fresh graduates ke liye ek page kaafi hai.
+
+<Callout type="tip">
+ChatGPT ko jitni saaf aur poori maloomat denge, CV utna behtar banega. Sawal ko sirf "CV bana do" na likhein: job title, apna tajurba aur kis tarah ka CV chahiye, sab bataayein.
+</Callout>
+
+## Bhejne se pehle aakhri check
+
+- Naam, phone number aur email do dafa check karein. Ek ghalat number se call kabhi nahi aayegi.
+- Har saal aur har job title sahi ho.
+- File ka naam saaf ho aur woh PDF mein ho.
+- CV apne phone par khol kar dekhein ke design theek nazar aa raha hai.
+
+## Cover letter bhi chahiye?
+
+Kai jobs CV ke saath cover letter bhi maangti hain. Hamare [Cover Letter prompt generator](/prompt-generator/cover-letter) mein chand fields bharein aur ChatGPT ke liye tayyar prompt copy kar lein. CV ke liye bhi aisa hi template [CV and Resume](/prompt-generator/cv-resume) par hai. English mein yahi guide [How to write a CV with ChatGPT](/tutorials/how-to-write-a-cv-with-chatgpt) par parhein.
 
 ## Aksar pooche jane wale sawal
 

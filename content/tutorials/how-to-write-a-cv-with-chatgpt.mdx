@@ -5,7 +5,7 @@ slug: how-to-write-a-cv-with-chatgpt
 type: tutorial
 language: en
 publishedAt: 2026-12-03
-updatedAt: 2026-12-03
+updatedAt: 2026-12-19
 author: junaid-ali
 coverImage: /images/how-to-write-a-cv-with-chatgpt/cover.png
 coverAlt: "Cover image with the title How to Write a CV with ChatGPT"
@@ -39,10 +39,20 @@ Put your name, contact details, education, jobs, skills and certificates in one 
 </Step>
 
 <Step number={2} title="Open ChatGPT">
-Go to [chatgpt.com](https://chatgpt.com) and log in. You'll paste the prompt into the message box.
+Go to [chatgpt.com](https://chatgpt.com) and log in. You'll paste the prompt into the "Ask anything" box.
+
+<Screenshot src="/images/chatgpt-kaise-use-karein/chatgpt-ask-anything.webp" alt="The ChatGPT home screen with the Ask anything message box in the middle" caption="You paste the prompt into the Ask anything box. Screenshot taken December 2026." />
 </Step>
 
-<Step number={3} title="Paste this prompt">
+<Step number={3} title="Upload your old CV (optional)">
+If you already have a CV, click the "+" button next to the message box, choose "Add photos & files" and upload it as a PDF or Word file. Then ask ChatGPT to use it as the source for your new CV.
+
+<Screenshot src="/images/chatgpt-kaise-use-karein/chatgpt-plus-upload.webp" alt="The ChatGPT + menu open, with Add photos and files highlighted" caption="Use the + button to upload your old CV. Screenshot taken December 2026." />
+
+Before you upload, remove your ID number, full home address and anything else a CV doesn't need. The free plan has a daily upload limit, but one CV is well within it.
+</Step>
+
+<Step number={4} title="Paste this prompt">
 Copy the prompt and replace the parts in brackets.
 
 <PromptBox>
@@ -53,7 +63,7 @@ My details:
 </PromptBox>
 </Step>
 
-<Step number={4} title="Match the CV to a job ad">
+<Step number={5} title="Match the CV to a job ad">
 For each job you apply to, paste the job ad and ask ChatGPT to adjust your CV.
 
 <PromptBox>
@@ -64,7 +74,7 @@ Job ad:
 </PromptBox>
 </Step>
 
-<Step number={5} title="Check every line">
+<Step number={6} title="Check every line">
 AI sometimes adds things that aren't true. Read every line and delete anything that isn't accurate.
 
 <Callout type="warning">
@@ -72,13 +82,68 @@ Don't share your ID number, bank details or full home address with any AI tool. 
 </Callout>
 </Step>
 
-<Step number={6} title="Design it in Canva and save as PDF">
+<Step number={7} title="Design it in Canva and save as PDF">
 On [canva.com](https://www.canva.com), search for "Resume" and pick a simple template: one or two colours, a clean font, no heavy graphics. Paste in your text, then download it as a PDF so it looks the same on every computer.
 
 <Callout type="tip">
 Many companies read CVs with software (an ATS). Simple layouts without tables, icons or text inside images are read best.
 </Callout>
+
+Canva's free plan is enough for a CV. Premium templates and some AI features need Canva Pro, and the free plan includes 20 AI uses a month (checked: November 2026). Keep it simple: too many colours, fonts and elements make a CV look less professional, not more.
 </Step>
+
+## What to include, and what to leave out
+
+**Include:**
+- Your name, phone number, email and city
+- A 2-line profile: who you are and what kind of role you want
+- Education: degree, institution and year
+- Experience: 2 to 4 bullet points per job, each with what you did and the result. Use numbers where you have them, such as customers served or projects finished
+- Skills and certificates
+
+**Leave out:**
+- Your ID number, bank details and full home address
+- Any degree, job or skill you don't have. It will come up in the interview
+- Long paragraphs. Recruiters look at each CV for only a few seconds
+
+## Common mistakes
+
+- **Sending AI text without reading it.** ChatGPT can invent experience or get a year wrong. Check every line yourself.
+- **One CV for every job.** Each job ad uses different keywords, so adjust your CV each time with the prompt in step 5.
+- **Too much design.** ATS software often misreads tables, icons and text inside images.
+- **More than two pages.** For a fresh graduate, one page is enough.
+
+<Callout type="tip">
+The clearer and more detailed your request, the better the CV. Don't just type "make my CV": give ChatGPT the job title, your experience and the kind of CV you want.
+</Callout>
+
+## Turn weak bullet points into strong ones
+
+A bullet point that only names a duty tells the reader very little. A strong one says what you did and what came of it. For example:
+
+- **Weak:** "Responsible for social media."
+- **Stronger:** "Planned and posted 3 Instagram posts a week for a local bakery."
+
+Only use numbers that are true for you. You can ask ChatGPT to help with this step:
+
+<PromptBox>
+Rewrite these CV bullet points so each one starts with an action verb and shows a result. Use only the facts I give you. If a bullet has no result, ask me a question about it instead of inventing one.
+
+[PASTE YOUR BULLET POINTS]
+</PromptBox>
+
+## A final check before you send it
+
+- Check your name, phone number and email twice. One wrong digit and the call never comes.
+- Make sure every year and job title is correct.
+- Give the file a clear name, such as "Ali-Khan-CV.pdf", and send it as a PDF.
+- Open the PDF on your phone to check that the layout still looks right.
+- Read it out loud once. Mistakes you miss on screen are easier to hear.
+- If you can, ask a friend to read it too.
+
+## Need a cover letter too?
+
+Many jobs ask for a cover letter with your CV. Fill in a few fields in our [Cover Letter prompt generator](/prompt-generator/cover-letter) and copy a ready prompt for ChatGPT. There is a similar template for [CVs and resumes](/prompt-generator/cv-resume). Prefer Roman Urdu? Read [AI se CV kaise banayein](/tutorials/ai-se-cv-kaise-banayein).
 
 ## Frequently asked questions
 

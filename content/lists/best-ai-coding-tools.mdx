@@ -5,7 +5,7 @@ slug: best-ai-coding-tools
 type: list
 language: en
 publishedAt: 2026-11-28
-updatedAt: 2026-11-29
+updatedAt: 2026-12-19
 author: junaid-ali
 coverImage: /images/best-ai-coding-tools/cover.png
 coverAlt: "Cover image with the title Best AI Coding Tools"
@@ -32,11 +32,18 @@ AI coding tools fall into two groups. Some help developers write and fix code fa
 
 Cursor is a code editor built around AI. It can explain a whole project, write new features across many files and fix errors. It looks like VS Code, so switching is easy.
 
+- **Free plan:** limited use of Cursor's own models. Outside models like Claude or GPT are not included.
+- **Paid from:** Plus at $8/month. Paid plans use credits, and heavy use of the strongest models can run out fast.
+
 ## 2. GitHub Copilot: the best value inside your current editor
 
 <ToolCard tool="github-copilot" />
 
 Copilot adds AI suggestions and chat to VS Code, JetBrains and other editors you already use. The free plan is enough to try it, and Pro is one of the cheapest paid options.
+
+- **Free plan:** up to 2,000 code completions a month and limited chat. Verified students and teachers get it free.
+- **Paid from:** Pro at $10/month or $100/year.
+- **Watch out:** suggestions can be outdated or insecure, so review them like code from a stranger.
 
 ## 3. Devin Desktop (Windsurf): a strong alternative to Cursor
 
@@ -44,11 +51,17 @@ Copilot adds AI suggestions and chat to VS Code, JetBrains and other editors you
 
 Devin Desktop, the editor formerly called Windsurf, is another AI code editor based on VS Code. Its built-in Devin agent plans a change and edits many files for you. Try both free plans and keep the one you like.
 
+- **Free plan:** limited AI use per day and per week.
+- **Paid from:** Pro at about $20/month.
+
 ## 4. Claude Code: for handing bigger tasks to an AI agent
 
 <ToolCard tool="claude-code" />
 
 Claude Code works in your terminal. You describe a task, and it reads your project, edits files and runs tests. It's best for developers who are comfortable reviewing changes.
+
+- **Free plan:** none. Claude Code is included in paid Claude plans, and its use counts against your plan's limits.
+- **Paid from:** Claude Pro at $20/month ($17/month billed yearly).
 
 ## 5. Replit: for building and hosting an app in the browser
 
@@ -56,11 +69,19 @@ Claude Code works in your terminal. You describe a task, and it reads your proje
 
 Replit lets you write code, run it and put it online from your browser, with nothing to install. Its AI agent can build a first version of an app for you.
 
+- **Free plan:** the Starter plan, with limited Agent use and public apps.
+- **Paid from:** Core at $20/month. Agent work uses credits, so a big project can cost more than the plan price.
+
 ## 6. Bolt.new: for building and launching an app from a prompt
 
 <ToolCard tool="bolt" />
 
 Bolt.new builds a full web app from a description, shows a live preview and puts it online with one click, all in your browser.
+
+<Screenshot src="/images/build-website-with-ai-vibe-coding/bolt-new-home.webp" alt="The Bolt.new home page with a box to describe the app you want to build" caption="The Bolt.new home page. Screenshot taken December 2026." />
+
+- **Free plan:** 1 million tokens a month, with a daily limit.
+- **Paid from:** Pro at $25/month, about 10 million tokens. Big or complex apps use tokens quickly.
 
 ## 7. Lovable: for non-coders who want a working web app
 
@@ -68,15 +89,38 @@ Bolt.new builds a full web app from a description, shows a live preview and puts
 
 Describe the app you want in plain words and Lovable builds it, including the database and login. Good for testing a business idea quickly.
 
+- **Free plan:** 5 credits a day, up to 30 a month. Every message uses a credit, so plan your prompts.
+- **Paid from:** Pro at $25/month for 100 credits.
+
 ## 8. v0: for good-looking web pages and UI
 
 <ToolCard tool="v0" />
 
 v0 turns a prompt or a screenshot into a clean web page or component. It's great for landing pages and dashboards.
 
+- **Free plan:** $5 of credits a month, with a daily message limit.
+- **Paid from:** Plus at $30/month. It works best with Next.js and React; other frameworks need more work.
+
 <Callout type="warning">
 Always read and test AI-written code before you use it. AI tools can add bugs or security problems that look fine at first.
 </Callout>
+
+## What the free plans really let you do
+
+The free plans differ more than the price tables suggest. Copilot's 2,000 completions a month is enough for a student or a side project. Cursor's free plan lets you try the editor, but not with the outside models many people come to it for. The app builders (Bolt.new, Lovable and v0) give you enough to build one small page or prototype and see whether the idea works, not to run a real product every day. Claude Code has no free plan at all.
+
+A practical way to start: build your first version on a free plan, write down every place where you hit a limit, and only then pick the paid plan that removes that limit.
+
+## Before you put an AI-built app online
+
+AI can get you to a working first version quickly, but a working demo is not a safe product. Before real people use it:
+
+1. **Read the code, or have someone read it.** AI code can look right and still have bugs or security holes.
+2. **Check logins and data.** If the app stores passwords, payments or private details, get a developer to review it.
+3. **Test the boring cases.** Wrong inputs, empty fields, a slow connection, a phone screen.
+4. **Keep a copy of your code** outside the tool, so you are not stuck if you change plans.
+
+Our step-by-step guide [How to build a website with AI](/blog/build-website-with-ai-vibe-coding) compares Bolt.new, Lovable and v0 and walks you through building a first landing page.
 
 ## Which one should you choose?
 
