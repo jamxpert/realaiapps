@@ -8,10 +8,10 @@ Generated 2026-12-19 by `npm run audit:content`.
 |---|---|---|---|
 | blog | 4 | 4 | 4 |
 | comparison | 201 | 0 | 0 |
-| list | 26 | 6 | 6 |
+| list | 26 | 11 | 11 |
 | review | 16 | 0 | 0 |
 | tutorial | 18 | 4 | 4 |
-| **All** | 265 | 14 | 14 |
+| **All** | 265 | 19 | 19 |
 
 Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tutorial:roman-urdu":700,"blog":800}, min body images {"review":2,"tutorial":2,"other":1}, reviews need `tested: true` and a numeric rating, author must exist in `data/authors.json`.
 
@@ -224,7 +224,7 @@ Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tuto
 | comparisons/wordtune-vs-jasper.mdx | comparison | en | 2026-12-03 | no | 484 | 0 | - | NOT READY: 484 words (needs 900); 0 images in the body (needs 1) |
 | comparisons/zapier-vs-make.mdx | comparison | en | 2026-12-03 | no | 628 | 0 | - | NOT READY: 628 words (needs 900); 0 images in the body (needs 1) |
 | comparisons/zapier-vs-n8n.mdx | comparison | en | 2026-12-03 | no | 589 | 0 | - | NOT READY: 589 words (needs 900); 0 images in the body (needs 1) |
-| lists/best-ai-agents.mdx | list | en | 2026-11-28 | no | 412 | 0 | - | NOT READY: 412 words (needs 900); 0 images in the body (needs 1) |
+| lists/best-ai-agents.mdx | list | en | 2026-11-28 | no | 922 | 1 | - | PUBLISH-READY |
 | lists/best-ai-apps.mdx | list | en | 2026-12-09 | no | 1145 | 1 | - | PUBLISH-READY |
 | lists/best-ai-automation-tools.mdx | list | en | 2026-11-28 | no | 227 | 0 | - | NOT READY: 227 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-chatbots.mdx | list | en | 2026-11-28 | no | 301 | 0 | - | NOT READY: 301 words (needs 900); 0 images in the body (needs 1) |
@@ -237,14 +237,14 @@ Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tuto
 | lists/best-ai-research-tools.mdx | list | en | 2026-11-28 | no | 263 | 0 | - | NOT READY: 263 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-tools-for-content-creators.mdx | list | en | 2026-11-28 | no | 932 | 1 | - | PUBLISH-READY |
 | lists/best-ai-tools-for-designers.mdx | list | en | 2026-11-28 | no | 284 | 0 | - | NOT READY: 284 words (needs 900); 0 images in the body (needs 1) |
-| lists/best-ai-tools-for-freelancers.mdx | list | en | 2026-11-28 | no | 336 | 0 | - | NOT READY: 336 words (needs 900); 0 images in the body (needs 1) |
-| lists/best-ai-tools-for-professionals.mdx | list | en | 2026-11-28 | no | 395 | 0 | - | NOT READY: 395 words (needs 900); 0 images in the body (needs 1) |
+| lists/best-ai-tools-for-freelancers.mdx | list | en | 2026-11-28 | no | 918 | 1 | - | PUBLISH-READY |
+| lists/best-ai-tools-for-professionals.mdx | list | en | 2026-11-28 | no | 917 | 1 | - | PUBLISH-READY |
 | lists/best-ai-tools-for-small-business.mdx | list | en | 2026-11-28 | no | 278 | 0 | - | NOT READY: 278 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-tools-for-social-media-marketing.mdx | list | en | 2026-11-28 | no | 239 | 0 | - | NOT READY: 239 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-tools-for-students.mdx | list | en | 2026-11-24 | no | 913 | 1 | - | PUBLISH-READY |
-| lists/best-ai-tools-for-teachers.mdx | list | en | 2026-11-28 | no | 326 | 0 | - | NOT READY: 326 words (needs 900); 0 images in the body (needs 1) |
+| lists/best-ai-tools-for-teachers.mdx | list | en | 2026-11-28 | no | 913 | 1 | - | PUBLISH-READY |
 | lists/best-ai-video-editing-tools.mdx | list | en | 2026-11-28 | no | 295 | 0 | - | NOT READY: 295 words (needs 900); 0 images in the body (needs 1) |
-| lists/best-ai-video-generators.mdx | list | en | 2026-11-28 | no | 354 | 0 | - | NOT READY: 354 words (needs 900); 0 images in the body (needs 1) |
+| lists/best-ai-video-generators.mdx | list | en | 2026-11-28 | no | 916 | 1 | - | PUBLISH-READY |
 | lists/best-ai-voice-over-tools.mdx | list | en | 2026-11-28 | no | 240 | 0 | - | NOT READY: 240 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-writing-tools.mdx | list | en | 2026-11-28 | no | 263 | 0 | - | NOT READY: 263 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-free-ai-tools.mdx | list | en | 2026-11-28 | no | 307 | 0 | - | NOT READY: 307 words (needs 900); 0 images in the body (needs 1) |
