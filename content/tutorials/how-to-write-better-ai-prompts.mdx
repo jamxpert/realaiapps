@@ -5,7 +5,7 @@ slug: how-to-write-better-ai-prompts
 type: tutorial
 language: en
 publishedAt: 2026-12-03
-updatedAt: 2026-12-03
+updatedAt: 2026-12-19
 author: junaid-ali
 coverImage: /images/how-to-write-better-ai-prompts/cover.png
 coverAlt: "Cover image with the title How to Write Better AI Prompts"
@@ -40,7 +40,13 @@ Most bad AI answers come from vague prompts. The AI doesn't know who you are, wh
 ## Step by step
 
 <Step number={1} title="Compare a weak prompt with a strong one">
+Open your chatbot and find the message box. In ChatGPT it is the "Ask anything" box in the middle of the screen.
+
+<Screenshot src="/images/chatgpt-kaise-use-karein/chatgpt-ask-anything.webp" alt="The ChatGPT home screen with the Ask anything message box" caption="Your prompt goes in the Ask anything box. Screenshot taken December 2026." />
+
 Weak: "Write a post about my bakery."
+
+The weak prompt leaves the AI to guess everything: which platform, which product, who the customers are, how long the post should be. It will guess something generic. The strong prompt below answers all of those questions in advance, so the first answer is already close to usable.
 
 <PromptBox>
 You are a social media copywriter for small food businesses. Write 3 Instagram captions for my home bakery's new chocolate cake. Context: we're in [CITY], our customers are young families, the cake costs [PRICE] and orders are by WhatsApp. Format: under 60 words each, friendly tone, 3 hashtags each. Rules: no exaggerated health claims, end each with a clear call to order.
@@ -48,7 +54,13 @@ You are a social media copywriter for small food businesses. Write 3 Instagram c
 </Step>
 
 <Step number={2} title="Give examples of what you like">
-If you have a style in mind, paste an example and say "Write in the same style as this." Examples work better than describing a tone.
+If you have a style in mind, paste an example and say "Write in the same style as this." Examples work better than describing a tone. Words like "professional" or "friendly" mean different things to different people, but an example shows the AI exactly what you mean.
+
+If your example is in a file, such as an old report, a CV or a document from work, you don't need to copy and paste it. Click the "+" next to the message box and choose "Add photos & files".
+
+<Screenshot src="/images/chatgpt-kaise-use-karein/chatgpt-plus-upload.webp" alt="The ChatGPT + menu open, with Add photos and files highlighted" caption="Attach a file as an example with the + button. Screenshot taken December 2026." />
+
+Remove private details before you upload. The free plan has a daily limit on uploads, so attach only the files that really help.
 </Step>
 
 <Step number={3} title="Ask the AI to ask you questions">
@@ -76,6 +88,43 @@ AI can sound confident and still be wrong. Check facts, numbers, quotes and link
 <Step number={6} title="Save your best prompts">
 Keep prompts that work in a note so you can reuse them, changing only the brackets. ChatGPT, Claude and Gemini also let you save instructions or projects so you don't repeat your context every time.
 </Step>
+
+## Five more before-and-after examples
+
+The same formula works for almost any task. Here is what changes when you add the missing parts:
+
+- **Email to a boss.** Weak: "Write an email asking for leave." Better: say who it is for, how many days, the dates, the reason in one line, and that the tone should be polite and short.
+- **Studying.** Weak: "Explain photosynthesis." Better: say your class level, that you want simple words, one everyday example, and 3 practice questions at the end.
+- **Business idea.** Weak: "Give me business ideas." Better: give your city, your budget, the skills you have and the time you can spend each week, and ask for 5 ideas with the main risk of each.
+- **CV.** Weak: "Make my CV." Better: give the job title, your real experience and education, and tell it not to invent anything.
+- **Translation.** Weak: "Translate this." Better: say which language, who will read it, and whether it should sound formal or everyday.
+
+## When the answer is still wrong
+
+| Problem | What to type next |
+|---|---|
+| Too long | "Cut this to half the length. Keep the main points." |
+| Too generic | "Make it specific to [your situation]. Remove anything that would fit anyone." |
+| Wrong tone | "Rewrite this so it sounds like the example I gave you." |
+| It ignored a rule | Repeat the rule and say which part broke it. |
+| Facts look wrong | "Which of these facts are you unsure about?" Then check them yourself. |
+
+## From my own use
+
+I use ChatGPT mostly for research, business ideas and improving my English. The single habit that made the biggest difference is the one in this guide: the clearer and more detailed my question, the more useful the answer. I treat ChatGPT as an assistant I brief properly, not as a search box. It still sometimes gives outdated or wrong information, especially current prices and statistics, so I check anything important before I use it.
+
+## Save your context once
+
+If you use AI for the same kind of work every week, write a short paragraph about yourself: what you do, who you write for, the tone you like and the things you never want. Paste it at the start of a new chat, or save it in your chatbot's custom instructions or a project. It saves you from typing the same context again and again, and the answers get better straight away.
+
+## Mistakes to avoid
+
+- **Asking several unrelated things in one prompt.** Split them into separate messages.
+- **Starting a new chat for every small change.** Stay in the same chat, so the AI keeps your context.
+- **Pasting private data.** Passwords, ID numbers, bank details and other people's information don't belong in a prompt.
+- **Trusting the first answer.** Read it, question it and improve it.
+
+If you want a head start, our free [Prompt Generator](/prompt-generator) builds ready prompts for CVs, cover letters, client emails and more.
 
 ## Frequently asked questions
 
