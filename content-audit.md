@@ -1,6 +1,6 @@
 # Content audit
 
-Generated 2026-12-19 by `npm run audit:content`.
+Generated 2026-12-24 by `npm run audit:content`.
 
 ## Summary
 
@@ -10,8 +10,8 @@ Generated 2026-12-19 by `npm run audit:content`.
 | comparison | 201 | 0 | 0 |
 | list | 26 | 11 | 11 |
 | review | 16 | 0 | 0 |
-| tutorial | 18 | 4 | 4 |
-| **All** | 265 | 19 | 19 |
+| tutorial | 18 | 7 | 7 |
+| **All** | 265 | 22 | 22 |
 
 Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tutorial:roman-urdu":700,"blog":800}, min body images {"review":2,"tutorial":2,"other":1}, reviews need `tested: true` and a numeric rating, author must exist in `data/authors.json`.
 
@@ -277,12 +277,12 @@ Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tuto
 | tutorials/how-to-make-an-ai-voiceover-with-elevenlabs.mdx | tutorial | en | 2026-12-03 | no | 224 | 0 | - | NOT READY: 224 words (needs 800); 0 images in the body (needs 2) |
 | tutorials/how-to-remove-image-background-with-ai.mdx | tutorial | en | 2026-12-03 | no | 246 | 0 | - | NOT READY: 246 words (needs 800); 0 images in the body (needs 2) |
 | tutorials/how-to-research-with-perplexity.mdx | tutorial | en | 2026-12-03 | no | 221 | 0 | - | NOT READY: 221 words (needs 800); 0 images in the body (needs 2) |
-| tutorials/how-to-summarize-a-pdf-with-ai.mdx | tutorial | en | 2026-12-03 | no | 236 | 0 | - | NOT READY: 236 words (needs 800); 0 images in the body (needs 2) |
+| tutorials/how-to-summarize-a-pdf-with-ai.mdx | tutorial | en | 2026-12-03 | no | 911 | 2 | - | PUBLISH-READY |
 | tutorials/how-to-transcribe-audio-to-text-with-ai.mdx | tutorial | en | 2026-12-03 | no | 222 | 0 | - | NOT READY: 222 words (needs 800); 0 images in the body (needs 2) |
 | tutorials/how-to-turn-long-videos-into-shorts-with-ai.mdx | tutorial | en | 2026-12-03 | no | 229 | 0 | - | NOT READY: 229 words (needs 800); 0 images in the body (needs 2) |
 | tutorials/how-to-write-a-cv-with-chatgpt.mdx | tutorial | en | 2026-12-03 | no | 910 | 2 | - | PUBLISH-READY |
-| tutorials/how-to-write-a-youtube-script-with-ai.mdx | tutorial | en | 2026-12-03 | no | 301 | 0 | - | NOT READY: 301 words (needs 800); 0 images in the body (needs 2) |
-| tutorials/how-to-write-better-ai-prompts.mdx | tutorial | en | 2026-12-03 | no | 322 | 0 | - | NOT READY: 322 words (needs 800); 0 images in the body (needs 2) |
+| tutorials/how-to-write-a-youtube-script-with-ai.mdx | tutorial | en | 2026-12-03 | no | 920 | 2 | - | PUBLISH-READY |
+| tutorials/how-to-write-better-ai-prompts.mdx | tutorial | en | 2026-12-03 | no | 953 | 2 | - | PUBLISH-READY |
 | tutorials/mobile-se-ai-video-kaise-banayein.mdx | tutorial | roman-urdu | 2026-12-05 | no | 931 | 2 | - | PUBLISH-READY |
 
 ## Generated pages
@@ -309,8 +309,8 @@ app/reviews/page.tsx:13  path: "/reviews",
 app/reviews/page.tsx:19  const reviews = getArticles("review").map(toSummary);
 app/reviews/page.tsx:23  path="/reviews"
 app/reviews/page.tsx:30  noun={["review", "reviews"]}
-app/sitemap.ts:34  const articles = getArticles().filter((a) => !a.draft);
-app/sitemap.ts:45  ...(["review", "list", "comparison", "tutorial"] as const).flatMap((type) =>
+app/sitemap.ts:35  const articles = getArticles().filter((a) => !a.draft);
+app/sitemap.ts:46  ...(["review", "list", "comparison", "tutorial"] as const).flatMap((type) =>
 app/tools/[slug]/page.tsx:148  const reviewUrl = liveReviewUrl(tool.reviewSlug);
 app/tools/category/[category]/page.tsx:61  const guides = getArticles().filter((a) => !a.draft && a.toolSlugs.filter((s) => slugs.has(s)).length >= 2).sl
 components/FilteredArticles.tsx:21  /** Singular and plural nouns for the result count, e.g. ["review", "reviews"]. */
@@ -323,8 +323,11 @@ lib/article-route.tsx:21  /** Shared static params, metadata and page for /revie
 lib/article-schema.ts:104  if (article.type === "review" && article.verdict.rating !== null) {
 lib/article-summary.ts:5  export type ArticleKind = "blog" | "review" | "list" | "comparison" | "tutorial";
 lib/blog-hub.ts:13  { key: "reviews", label: "Reviews", title: "Reviews", match: (a: Article) => a.type === "review" },
-lib/blog-hub.ts:25  (t) => (t.key !== "reviews" || sectionEnabled("review")) && (t.key !== "compare" || sectionEnabled("comparison
-lib/blog-hub.ts:34  return getArticles().filter((a) => !a.draft && tab.match(a));
+lib/blog-hub.ts:28  reviews: "/reviews",
+lib/blog-hub.ts:37  (t) => (t.key !== "reviews" || sectionEnabled("review")) && (t.key !== "compare" || sectionEnabled("comparison
+lib/blog-hub.ts:46  return getArticles().filter((a) => !a.draft && tab.match(a));
+lib/canonical-host.ts:14  "/reviews/chatgpt-review": "/blog/is-chatgpt-paid-plan-worth-it",
+lib/canonical-host.ts:15  "/reviews/lovable-review": "/blog/build-website-with-ai-vibe-coding",
 lib/content.ts:13  export const articleTypes = ["blog", "review", "list", "comparison", "tutorial"] as const;
 lib/content.ts:19  review: { folder: "reviews", base: "/reviews", label: "Review", plural: "Reviews" },
 lib/content.ts:70  type: z.literal("review"),

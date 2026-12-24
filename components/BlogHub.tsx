@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PER_PAGE, type HubTab, hubArticles, hubPath, pageCount, visibleHubTabs } from "@/lib/blog-hub";
+import { PER_PAGE, type HubTab, hubArticles, hubPath, hubTabSectionPage, pageCount, visibleHubTabs } from "@/lib/blog-hub";
 import { toSummary } from "@/lib/content";
 import { listingIndexable } from "@/lib/indexing";
 import { JsonLd, breadcrumbSchema, pageMetadata } from "@/lib/seo";
@@ -17,7 +17,8 @@ export function hubMetadata(tab: HubTab, page: number): Metadata {
   return pageMetadata({
     title: page > 1 ? `${name} (Page ${page})` : name,
     description: DESCRIPTION,
-    path: hubPath(tab.key, page),
+    // A tab that repeats a section page (for example /blog/type/best and /best) names that page as canonical.
+    path: page === 1 ? (hubTabSectionPage[tab.key] ?? hubPath(tab.key)) : hubPath(tab.key, page),
     // Page 2 and later only repeat page 1's job; a tab with few articles is too thin to index.
     noindex: page > 1 || !listingIndexable(hubArticles(tab).length),
   });

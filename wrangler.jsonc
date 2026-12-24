@@ -1,12 +1,17 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   // The site on realaiapps.com. `npm run build` writes every page into out/,
-  // and this Worker serves those files. There is no server code.
+  // and this Worker serves those files. Its only code (worker/index.ts) sends www and
+  // http requests to https://realaiapps.com with one redirect before a file is served.
   "name": "realaiapps",
+  "main": "worker/index.ts",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "./out",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // Needed so www and http requests reach the redirect instead of being served directly.
+    "run_worker_first": true
   },
   "workers_dev": false,
   "preview_urls": false,

@@ -12,7 +12,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"lib/**/*.test.ts\"",
     "audit:content": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/content-audit.ts",
-    "check:content": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-content.ts"
+    "check:content": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-content.ts",
+    "audit:indexing": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/indexing-audit.ts"
   },
   "dependencies": {
     "fuse.js": "^7.5.0",

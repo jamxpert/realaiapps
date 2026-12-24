@@ -222,8 +222,10 @@ Put every image for an article in `public/images/<article-slug>/`, for example
 ## 5. Put it online: Cloudflare and realaiapps.com
 
 The site runs on Cloudflare Workers (free plan), as the Worker **realaiapps**. `npm run build` writes every
-page as a plain file into `out/`, and the Worker serves those files on realaiapps.com and www.realaiapps.com.
-There is no server code, no database and no environment variables. Settings are in `wrangler.jsonc`;
+page as a plain file into `out/`, and the Worker serves those files on realaiapps.com. Requests to
+www.realaiapps.com or plain http are sent to https://realaiapps.com with one permanent redirect
+(`worker/index.ts`, rule in `lib/canonical-host.ts`). There is no other server code, no database and
+no environment variables. Settings are in `wrangler.jsonc`;
 security headers are in `public/_headers`.
 
 ### Automatic deploy when you push from this computer (already on)

@@ -20,6 +20,18 @@ export const hubTabs = [
 export type HubTab = (typeof hubTabs)[number];
 export type HubTabKey = HubTab["key"];
 
+/**
+ * Tabs that list the same articles as a section page. Their first page points its canonical
+ * tag at that section page, so Google sees one address for the list instead of two.
+ */
+export const hubTabSectionPage: Partial<Record<HubTabKey, string>> = {
+  reviews: "/reviews",
+  best: "/best",
+  compare: "/compare",
+  tutorials: "/tutorials",
+  urdu: "/urdu",
+};
+
 /** Tabs that are built and shown. Tabs of switched-off sections (reviews, comparisons) are left out. */
 export const visibleHubTabs: readonly HubTab[] = hubTabs.filter(
   (t) => (t.key !== "reviews" || sectionEnabled("review")) && (t.key !== "compare" || sectionEnabled("comparison")),

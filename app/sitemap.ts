@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { type Article, getArticles, getArticlesByAuthor, getArticlesByLanguage, getAuthors, typeConfig } from "@/lib/content";
+import { hubArticles, hubPath, hubTabSectionPage, visibleHubTabs } from "@/lib/blog-hub";
 import { prompts, tasks } from "@/lib/finder-data";
 import { listingIndexable, promptIndexable, taskIndexable, toolIndexable, toolLandingIndexable } from "@/lib/indexing";
 import { absoluteUrl } from "@/lib/seo";
@@ -46,6 +47,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       listing(typeConfig[type].base, articles.filter((a) => a.type === type)),
     ),
     ...listing("/urdu", getArticlesByLanguage("roman-urdu").filter((a) => !a.draft)),
+    // Blog tabs with no section page of their own (the others point their canonical at it).
+    ...visibleHubTabs
+      .filter((t) => t.key !== "all" && !hubTabSectionPage[t.key])
+      .flatMap((t) => listing(hubPath(t.key), hubArticles(t))),
     { path: "/tools", lastModified: newestTool },
   ];
 
