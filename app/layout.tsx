@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Sora } from "next/font/google";
+import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import type { ReactNode } from "react";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
@@ -9,7 +10,16 @@ import { features } from "@/lib/site-config";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const sora = Sora({ subsets: ["latin"], variable: "--font-sora", display: "swap" });
+// Sora is only used for headings, the logo and step numbers, all at weight 600 to 800.
+// next/font/google can't load a part of its weight range, so this is the Latin, 600 to 800 cut
+// from Google Fonts, saved locally: 25 KB instead of 34 KB. Licence: app/fonts/Sora-OFL.txt.
+const sora = localFont({
+  src: "./fonts/sora-latin-600-800.woff2",
+  weight: "600 800",
+  variable: "--font-sora",
+  display: "swap",
+  fallback: ["system-ui", "sans-serif"],
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
