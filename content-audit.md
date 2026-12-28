@@ -1,6 +1,6 @@
 # Content audit
 
-Generated 2026-12-24 by `npm run audit:content`.
+Generated 2026-12-28 by `npm run audit:content`.
 
 ## Summary
 
@@ -8,10 +8,10 @@ Generated 2026-12-24 by `npm run audit:content`.
 |---|---|---|---|
 | blog | 4 | 4 | 4 |
 | comparison | 201 | 0 | 0 |
-| list | 26 | 11 | 11 |
+| list | 26 | 14 | 14 |
 | review | 16 | 0 | 0 |
 | tutorial | 18 | 7 | 7 |
-| **All** | 265 | 22 | 22 |
+| **All** | 265 | 25 | 25 |
 
 Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tutorial:roman-urdu":700,"blog":800}, min body images {"review":2,"tutorial":2,"other":1}, reviews need `tested: true` and a numeric rating, author must exist in `data/authors.json`.
 
@@ -227,7 +227,7 @@ Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tuto
 | lists/best-ai-agents.mdx | list | en | 2026-11-28 | no | 922 | 1 | - | PUBLISH-READY |
 | lists/best-ai-apps.mdx | list | en | 2026-12-09 | no | 1145 | 1 | - | PUBLISH-READY |
 | lists/best-ai-automation-tools.mdx | list | en | 2026-11-28 | no | 227 | 0 | - | NOT READY: 227 words (needs 900); 0 images in the body (needs 1) |
-| lists/best-ai-chatbots.mdx | list | en | 2026-11-28 | no | 301 | 0 | - | NOT READY: 301 words (needs 900); 0 images in the body (needs 1) |
+| lists/best-ai-chatbots.mdx | list | en | 2026-11-28 | no | 1206 | 1 | - | PUBLISH-READY |
 | lists/best-ai-coding-tools.mdx | list | en | 2026-11-28 | no | 1025 | 1 | - | PUBLISH-READY |
 | lists/best-ai-image-generators.mdx | list | en | 2026-11-28 | no | 282 | 0 | - | NOT READY: 282 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-meeting-and-transcription-tools.mdx | list | en | 2026-11-28 | no | 217 | 0 | - | NOT READY: 217 words (needs 900); 0 images in the body (needs 1) |
@@ -243,11 +243,11 @@ Rules: min words {"review":1200,"list":900,"comparison":900,"tutorial":800,"tuto
 | lists/best-ai-tools-for-social-media-marketing.mdx | list | en | 2026-11-28 | no | 239 | 0 | - | NOT READY: 239 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-tools-for-students.mdx | list | en | 2026-11-24 | no | 913 | 1 | - | PUBLISH-READY |
 | lists/best-ai-tools-for-teachers.mdx | list | en | 2026-11-28 | no | 913 | 1 | - | PUBLISH-READY |
-| lists/best-ai-video-editing-tools.mdx | list | en | 2026-11-28 | no | 295 | 0 | - | NOT READY: 295 words (needs 900); 0 images in the body (needs 1) |
+| lists/best-ai-video-editing-tools.mdx | list | en | 2026-11-28 | no | 993 | 1 | - | PUBLISH-READY |
 | lists/best-ai-video-generators.mdx | list | en | 2026-11-28 | no | 916 | 1 | - | PUBLISH-READY |
 | lists/best-ai-voice-over-tools.mdx | list | en | 2026-11-28 | no | 240 | 0 | - | NOT READY: 240 words (needs 900); 0 images in the body (needs 1) |
 | lists/best-ai-writing-tools.mdx | list | en | 2026-11-28 | no | 263 | 0 | - | NOT READY: 263 words (needs 900); 0 images in the body (needs 1) |
-| lists/best-free-ai-tools.mdx | list | en | 2026-11-28 | no | 307 | 0 | - | NOT READY: 307 words (needs 900); 0 images in the body (needs 1) |
+| lists/best-free-ai-tools.mdx | list | en | 2026-11-28 | no | 1149 | 1 | - | PUBLISH-READY |
 | lists/freelancing-ke-liye-ai-tools.mdx | list | roman-urdu | 2026-12-05 | no | 976 | 1 | - | PUBLISH-READY |
 | lists/students-ke-liye-free-ai-tools.mdx | list | roman-urdu | 2026-12-05 | no | 1009 | 1 | - | PUBLISH-READY |
 | reviews/canva-review.mdx | review | en | 2026-12-03 | no | 377 | 0 | haven't finished | NOT READY: placeholders: haven't finished; 377 words (needs 1200); 0 images in the body (needs 2); tested is not true; no rating |

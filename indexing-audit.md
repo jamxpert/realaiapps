@@ -1,15 +1,15 @@
 # Indexing audit
 
-Generated 2026-12-24 by `npm run audit:indexing` from the build in out/. Canonical origin: https://realaiapps.com.
+Generated 2026-12-28 by `npm run audit:indexing` from the build in out/. Canonical origin: https://realaiapps.com.
 
 ## Summary
 
 | Group | Pages |
 |---|---|
-| Live and indexable | 40 |
+| Live and indexable | 43 |
 | Canonical points to another page | 3 |
-| Noindex | 224 |
-| Not built (404) | 243 |
+| Noindex | 226 |
+| Not built (404) | 240 |
 | Warnings | 0 |
 
 ## Warnings
@@ -28,13 +28,16 @@ None. Every important page is live and indexable.
 | /best | yes | /best |
 | /best/best-ai-agents | yes | /best/best-ai-agents |
 | /best/best-ai-apps | yes | /best/best-ai-apps |
+| /best/best-ai-chatbots | yes | /best/best-ai-chatbots |
 | /best/best-ai-coding-tools | yes | /best/best-ai-coding-tools |
 | /best/best-ai-tools-for-content-creators | yes | /best/best-ai-tools-for-content-creators |
 | /best/best-ai-tools-for-freelancers | yes | /best/best-ai-tools-for-freelancers |
 | /best/best-ai-tools-for-professionals | yes | /best/best-ai-tools-for-professionals |
 | /best/best-ai-tools-for-students | yes | /best/best-ai-tools-for-students |
 | /best/best-ai-tools-for-teachers | yes | /best/best-ai-tools-for-teachers |
+| /best/best-ai-video-editing-tools | yes | /best/best-ai-video-editing-tools |
 | /best/best-ai-video-generators | yes | /best/best-ai-video-generators |
+| /best/best-free-ai-tools | yes | /best/best-free-ai-tools |
 | /best/freelancing-ke-liye-ai-tools | yes | /best/freelancing-ke-liye-ai-tools |
 | /best/students-ke-liye-free-ai-tools | yes | /best/students-ke-liye-free-ai-tools |
 | /blog | yes | /blog |
@@ -84,7 +87,7 @@ Every www and http address also redirects (301) to the same path on the canonica
 
 | Rule | Pages | Examples |
 |---|---|---|
-| Blog page 2 or later: listing pages after the first are noindex | 1 | /blog/page/2 |
+| Blog page 2 or later: listing pages after the first are noindex | 3 | /blog/page/2, /blog/page/3, /blog/type/best/page/2 |
 | data/prompts.json entry "…" has too few words of editorial intro (needs 150) | 12 | /prompt-generator/blog-article-outline, /prompt-generator/client-email, /prompt-generator/cover-letter, /prompt-generator/cv-resume, … |
 | Search results page: always noindex | 1 | /search |
 | data/tasks.json entry "…" has too few words of editorial intro (needs 150) | 34 | /tool-finder/ai-image, /tool-finder/assignment-help, /tool-finder/blog-outline, /tool-finder/build-website, … |
@@ -96,6 +99,8 @@ Every www and http address also redirects (301) to the same path on the canonica
 | Page | Reason |
 |---|---|
 | /blog/page/2 | Blog page 2 or later: listing pages after the first are noindex |
+| /blog/page/3 | Blog page 2 or later: listing pages after the first are noindex |
+| /blog/type/best/page/2 | Blog page 2 or later: listing pages after the first are noindex |
 | /prompt-generator/blog-article-outline | data/prompts.json entry "blog-article-outline" has 0 words of editorial intro (needs 150) |
 | /prompt-generator/client-email | data/prompts.json entry "client-email" has 0 words of editorial intro (needs 150) |
 | /prompt-generator/cover-letter | data/prompts.json entry "cover-letter" has 0 words of editorial intro (needs 150) |
@@ -330,7 +335,6 @@ Every www and http address also redirects (301) to the same path on the canonica
 | Page | Reason |
 |---|---|
 | /best/best-ai-automation-tools | Publish gate: 227 words (needs 900); 0 images in the body (needs 1) |
-| /best/best-ai-chatbots | Publish gate: 301 words (needs 900); 0 images in the body (needs 1) |
 | /best/best-ai-image-generators | Publish gate: 282 words (needs 900); 0 images in the body (needs 1) |
 | /best/best-ai-meeting-and-transcription-tools | Publish gate: 217 words (needs 900); 0 images in the body (needs 1) |
 | /best/best-ai-music-generators | Publish gate: 250 words (needs 900); 0 images in the body (needs 1) |
@@ -340,10 +344,8 @@ Every www and http address also redirects (301) to the same path on the canonica
 | /best/best-ai-tools-for-designers | Publish gate: 284 words (needs 900); 0 images in the body (needs 1) |
 | /best/best-ai-tools-for-small-business | Publish gate: 278 words (needs 900); 0 images in the body (needs 1) |
 | /best/best-ai-tools-for-social-media-marketing | Publish gate: 239 words (needs 900); 0 images in the body (needs 1) |
-| /best/best-ai-video-editing-tools | Publish gate: 295 words (needs 900); 0 images in the body (needs 1) |
 | /best/best-ai-voice-over-tools | Publish gate: 240 words (needs 900); 0 images in the body (needs 1) |
 | /best/best-ai-writing-tools | Publish gate: 263 words (needs 900); 0 images in the body (needs 1) |
-| /best/best-free-ai-tools | Publish gate: 307 words (needs 900); 0 images in the body (needs 1) |
 | /tutorials/how-to-automate-tasks-with-zapier | Publish gate: 270 words (needs 800); 0 images in the body (needs 2) |
 | /tutorials/how-to-build-a-website-with-ai | Publish gate: 289 words (needs 800); 0 images in the body (needs 2) |
 | /tutorials/how-to-create-ai-images-for-free | Publish gate: 273 words (needs 800); 0 images in the body (needs 2) |
