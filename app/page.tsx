@@ -16,8 +16,12 @@ import { sortTools } from "@/lib/tool-utils";
 import { tools } from "@/lib/tools";
 
 export const metadata: Metadata = pageMetadata({
-  title: `${site.name} (Real AI Apps): Best AI Apps, Tools, Prices and Guides`,
-  description: `Real AI Apps helps you find the best AI apps for any job: ${tools.length} AI tools with dated prices, free plans and how-to guides in English and Roman Urdu.`,
+  // 50 to 60 characters, so Google shows it in full. The "Real AI Apps" spelling stays in the
+  // WebSite schema (site.alternateNames), so brand searches still match.
+  title: `${site.name}: Best AI Tools, Real Prices & Free Guides`,
+  // Under 155 characters. Name only free tools that exist on the site.
+  description:
+    "Step-by-step AI tutorials, Roman Urdu guides and free tools like Tool Finder and Prompt Generator, with dated prices and honest free-plan limits.",
   path: "/",
   absoluteTitle: true,
 });

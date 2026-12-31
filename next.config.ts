@@ -5,11 +5,9 @@ const nextConfig: NextConfig = {
   // (see wrangler.jsonc). No server runs, so security headers live in public/_headers.
   output: "export",
   poweredByHeader: false,
-  experimental: {
-    // Put the CSS (about 8 KB compressed, thanks to Tailwind) in the HTML, so the first paint
-    // doesn't wait for a separate stylesheet download. Faster for first-time visitors on mobile.
-    inlineCss: true,
-  },
+  // inlineCss is off on purpose. It copied the whole stylesheet (about 57 KB) into every page three
+  // times (a <style> tag plus twice in the React payload), which made the home page HTML about
+  // 285 KB. As a normal file the CSS is downloaded once and then cached for every page.
   images: {
     // A static site has no image server, so images are served as they are.
     // Keep cover images small (WebP or compressed PNG, about 1200px wide).

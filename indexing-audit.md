@@ -1,6 +1,6 @@
 # Indexing audit
 
-Generated 2026-12-28 by `npm run audit:indexing` from the build in out/. Canonical origin: https://realaiapps.com.
+Generated 2026-12-31 by `npm run audit:indexing` from the build in out/. Canonical origin: https://realaiapps.com.
 
 ## Summary
 
